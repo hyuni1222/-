@@ -1,11 +1,19 @@
 [
   {
-    "date": "2026-11-28",
-    "title": "[10월 GA 생보사 실적 M/S] 에이플러스에셋어드바이저…AIA생명 1위, IBK연금보험·메트라이프생명 12%대 경쟁",
+    "date": "2026-11-29",
+    "title": "[10월 GA 생보사 실적 M/S] 인카금융서비스…메트라이프생명 2위로, 라이나생명 7계단 상승",
     "count": 5,
-    "file": "data/editions/2026-11-28.json",
+    "file": "data/editions/2026-11-29.json",
     "backfilled": false,
-    "collected_at": "2026-11-28T08:40:56+09:00"
+    "collected_at": "2026-11-29T08:29:34+09:00"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "[10월 GA 생보사 실적 M/S] 인카금융서비스…메트라이프생명 2위로, 라이나생명 7계단 상승",
+    "count": 4,
+    "file": "data/editions/2026-11-28.json",
+    "backfilled": true,
+    "collected_at": "2026-11-29T08:29:29+09:00"
   },
   {
     "date": "2026-11-27",

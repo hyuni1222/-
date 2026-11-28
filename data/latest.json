@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "summary_version": 2,
-  "updated_at": "2026-11-28T08:40:56+09:00",
-  "title": "[10월 GA 생보사 실적 M/S] 에이플러스에셋어드바이저…AIA생명 1위, IBK연금보험·메트라이프생명 12%대 경쟁",
+  "updated_at": "2026-11-29T08:29:34+09:00",
+  "title": "[10월 GA 생보사 실적 M/S] 인카금융서비스…메트라이프생명 2위로, 라이나생명 7계단 상승",
   "demo": false,
   "mode": "rss",
   "sources": [
@@ -18,6 +18,24 @@
   "warnings": [],
   "articles": [
     {
+      "title": "[10월 GA 생보사 실적 M/S] 인카금융서비스…메트라이프생명 2위로, 라이나생명 7계단 상승",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34099",
+      "source": "보험저널",
+      "published_at": "2026-11-28T08:30:00+00:00",
+      "source_group": "specialist",
+      "id": "246ea5f9f934",
+      "category": "채널",
+      "summary_parts": {
+        "intro": "인카금융서비스의 2026년 10월 생보사 실적은 약 30억 352만원으로 전월 약 45억 9,231만원보다 감소했다.",
+        "body": "신한라이프는 점유율 17.1%, 약 5억 1,244만원의 실적으로 1위를 지켰다.",
+        "conclusion": "다만 점유율은 전월 18.8%보다 낮아졌으며, 비중을 키운 메트라이프생명과의 격차도 좁아졌다."
+      },
+      "summary": "인카금융서비스의 2026년 10월 생보사 실적은 약 30억 352만원으로 전월 약 45억 9,231만원보다 감소했다.",
+      "source_digest": "7b183e639d25f716",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
       "title": "[10월 GA 생보사 실적 M/S] 에이플러스에셋어드바이저…AIA생명 1위, IBK연금보험·메트라이프생명 12%대 경쟁",
       "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34097",
       "source": "보험저널",
@@ -32,24 +50,6 @@
       },
       "summary": "에이플러스에셋어드바이저의 2026년 10월 생보사 실적은 약 18억 6,644만원으로 전월 약 21억 4,249만원보다 감소했다.",
       "source_digest": "39cfd16dfe97fbc9",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "[10월 GA 생보사 실적 M/S] 스카이블루에셋…DB생명·한화생명 1·2위 맞바꿔",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34088",
-      "source": "보험저널",
-      "published_at": "2026-11-27T08:30:00+00:00",
-      "source_group": "specialist",
-      "id": "6f4412595759",
-      "category": "채널",
-      "summary_parts": {
-        "intro": "스카이블루에셋의 2026년 10월 생보사 실적은 약 16억 9,268만원으로 전월 약 24억 2,993만원보다 감소했다.",
-        "body": "DB생명은 약 6억 2,114만원의 실적을 거두며 점유율을 전월 30.4%에서 36.7%로 높였다.",
-        "conclusion": "순위도 한 계단 올라 전월 선두였던 한화생명을 제치고 1위를 차지했다."
-      },
-      "summary": "스카이블루에셋의 2026년 10월 생보사 실적은 약 16억 9,268만원으로 전월 약 24억 2,993만원보다 감소했다.",
-      "source_digest": "d7bb66c5724d5d19",
       "summary_kind": "rss",
       "implication": ""
     },
@@ -91,20 +91,20 @@
       "implication": ""
     },
     {
-      "title": "▨보험GA 준법·내부통제 체크리스트 북▨-판매유형별 내부통제",
-      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73090",
-      "source": "보험신보",
-      "published_at": "2026-11-23T00:00:00+00:00",
-      "source_group": "specialist",
-      "id": "0e5e72658184",
-      "category": "채널",
+      "title": "[데스크 칼럼] 명분·실리 놓친 '증시 구원투수' 국민연금",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=644099",
+      "source": "서울파이낸스",
+      "published_at": "2026-11-28T10:30:00+00:00",
+      "source_group": "general",
+      "id": "8d02931881ec",
+      "category": "상품",
       "summary_parts": {
-        "intro": "GA는 보험상품 판매를 위해 방문판매, 브리핑영업, 전화권유판매 등 다양한 영업채널을 활용한다.",
-        "body": "다양한 판매 방식에서 발생할 수 있는 불완전판매의 방지와 금융소비자보호를 위해 ‘금융소비자보호내부통제기준’은 GA가 판매유형별 판매준칙을 마련하고 이를 준수할 것을 요구하고 있다.",
-        "conclusion": "방문판매란 보험모집인이 회사의 사업장(영업소, 지점, 고객센터 등) 외의 장소에서 고객에 보험상품을 권유하거나, 청약을 받거나, 계약을 체결하는 영업 형태를 말한다."
+        "intro": "2008년 금융위기 당시 연기금은 9~10월 두 달 동안 5조2400억원어치 주식을 사들였다.",
+        "body": "한국거래소에 따르면 지난 10월 1일~11월 26일 기간 외국인은 유가증권시장에서 37조6951억원을 순매도했다.",
+        "conclusion": "연기금은 10월 한 달은 8192억원을 샀지만 이달 들어서는 매수 규모가 줄어 2879억원 순매수했다."
       },
-      "summary": "GA는 보험상품 판매를 위해 방문판매, 브리핑영업, 전화권유판매 등 다양한 영업채널을 활용한다.",
-      "source_digest": "e0c23610686b3d6d",
+      "summary": "2008년 금융위기 당시 연기금은 9~10월 두 달 동안 5조2400억원어치 주식을 사들였다.",
+      "source_digest": "d301745966efb216",
       "summary_kind": "rss",
       "implication": ""
     }
