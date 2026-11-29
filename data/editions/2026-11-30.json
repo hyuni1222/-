@@ -1,0 +1,111 @@
+{
+  "date": "2026-11-30",
+  "summary_version": 2,
+  "updated_at": "2026-11-30T08:32:20+09:00",
+  "title": "[10월 GA 생보사 실적 M/S] 인카금융서비스…메트라이프생명 2위로, 라이나생명 7계단 상승",
+  "demo": false,
+  "mode": "rss",
+  "sources": [
+    "뉴시스",
+    "매일경제",
+    "보험신보",
+    "보험저널",
+    "서울파이낸스",
+    "서울파이낸스",
+    "연합뉴스",
+    "한국보험신문"
+  ],
+  "warnings": [],
+  "articles": [
+    {
+      "title": "[10월 GA 생보사 실적 M/S] 인카금융서비스…메트라이프생명 2위로, 라이나생명 7계단 상승",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34099",
+      "source": "보험저널",
+      "published_at": "2026-11-28T08:30:00+00:00",
+      "source_group": "specialist",
+      "id": "246ea5f9f934",
+      "category": "채널",
+      "summary_parts": {
+        "intro": "인카금융서비스의 2026년 10월 생보사 실적은 약 30억 352만원으로 전월 약 45억 9,231만원보다 감소했다.",
+        "body": "신한라이프는 점유율 17.1%, 약 5억 1,244만원의 실적으로 1위를 지켰다.",
+        "conclusion": "다만 점유율은 전월 18.8%보다 낮아졌으며, 비중을 키운 메트라이프생명과의 격차도 좁아졌다."
+      },
+      "summary": "인카금융서비스의 2026년 10월 생보사 실적은 약 30억 352만원으로 전월 약 45억 9,231만원보다 감소했다.",
+      "source_digest": "7b183e639d25f716",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "[10월 생보사 GA M/S] 서울법인금융센터…3개월 연속 비중 키운 푸본현대생명 56.0% 독주, 라이나 2위 유지",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34140",
+      "source": "보험저널",
+      "published_at": "2026-11-28T07:44:00+00:00",
+      "source_group": "specialist",
+      "id": "8cc46899608c",
+      "category": "채널",
+      "summary_parts": {
+        "intro": "서울법인금융센터의 2026년 10월 생명보험사 전체 실적은 약 4억 7,196만원으로 집계됐다.",
+        "body": "전월 약 4억 4,788만원과 비교해 전체 시장 외형이 늘어난 가운데, 상위 4개사가 전월과 동일한 순위를 유지했으나 선두 보험사로의 실적 쏠림 현상이 한층 심화됐다.",
+        "conclusion": "당월 약 2억 6,409만원의 실적을 거두며 점유율 56.0%를 기록해 전월에 이어 부동의 선두를 지켰다."
+      },
+      "summary": "서울법인금융센터의 2026년 10월 생명보험사 전체 실적은 약 4억 7,196만원으로 집계됐다.",
+      "source_digest": "a6f7f9351b88d227",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "푸본현대생명, ‘턴어라운드의 해’ 성과 가시화… 3분기 보험손익 128% 증가",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94069",
+      "source": "한국보험신문",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "source_group": "specialist",
+      "id": "a7753628b5d7",
+      "category": "영업전략",
+      "summary_parts": {
+        "intro": "푸본현대생명이 올해 초 내건 ‘흑자경영 전환’ 목표를 향해 수익성 개선 흐름을 이어가고 있다.",
+        "body": "이재원 푸본현대생명 사장은 지난 1월 진행한 공개회의에서 2026년을 ‘턴어라운드의 해’로 제시했다.",
+        "conclusion": "영업의 지속 성장과 수익성 관리, 투자 전략 고도화를 통해 성장을 실현하고 고객의 요구와 경험을 우선해 회사 경쟁력을 높이겠다는 방향도 함께 밝혔다."
+      },
+      "summary": "푸본현대생명이 올해 초 내건 ‘흑자경영 전환’ 목표를 향해 수익성 개선 흐름을 이어가고 있다.",
+      "source_digest": "628e453f7edb3ad5",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "[제10회 대학생 아이디어 공모전―생명보험협회장상] 해협 봉쇄로 물류 차질 시 신속 보상",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94026",
+      "source": "한국보험신문",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "source_group": "specialist",
+      "id": "c9ed7efd298c",
+      "category": "영업전략",
+      "summary_parts": {
+        "intro": "선박 통항 지수에 따라 물류 차질을 보장하는‘해상 초크포인트 보험’▶생명보험협회장상(우수상) ― ‘보송타로’(한양대학교 ERICA 송현서·장선우)“이름이 불린 순간 가장 먼저 든 생각은 ‘끝까지 하길 잘했다’였습니다.",
+        "body": "올해 호르무즈 해협이 실제로 봉쇄되는 모습을 보며 떠올린 아이디어가 보장 사각지대를 메울 수 있다는 평가를 받은 것 같아 기쁩니다.",
+        "conclusion": "”‘제10회 대학생 아이디어 공모전’에서 생명보험협회장상(우수상)을 받은 ‘보송타로’ 팀이 수상 소감을 전했다."
+      },
+      "summary": "선박 통항 지수에 따라 물류 차질을 보장하는‘해상 초크포인트 보험’▶생명보험협회장상(우수상) ― ‘보송타로’(한양대학교 ERICA 송현서·장선우)“이름이 불린 순간 가장 먼저 든 생각은 ‘끝까지 하길 잘했다’였습니다.",
+      "source_digest": "d98f03ae48edaa66",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "그래도 여전히 나는 보험을 잘 판매하고 싶다-연금전환특약 효과적 활용방법 상세하게 설명",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73161",
+      "source": "보험신보",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "source_group": "specialist",
+      "id": "7f176929ce41",
+      "category": "상품",
+      "summary_parts": {
+        "intro": "연금보험을 가입하지 않아도 연금을 받을 수 있는 방법이 있다.",
+        "body": "제도성 특약인 연금전환특약을 이용하는 방법이다.",
+        "conclusion": "물론 연금보험을 가입하는 것이 연금으로서의 혜택을 가장 잘 받을 수 있는 방법이다."
+      },
+      "summary": "연금보험을 가입하지 않아도 연금을 받을 수 있는 방법이 있다.",
+      "source_digest": "5fb84e7c8b8941d0",
+      "summary_kind": "rss",
+      "implication": ""
+    }
+  ]
+}
