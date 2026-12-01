@@ -1,0 +1,29 @@
+[
+  {
+    "company": "메트라이프",
+    "source_url": "https://brand.metlife.co.kr/pn/tsmmInttr/retrieveTsmmInttrPop_1.do",
+    "rows": 0,
+    "status": "당월 확인 필요",
+    "reason": "HTTPError"
+  },
+  {
+    "company": "메트라이프",
+    "source_url": "https://brand.metlife.co.kr/pn/tsmmInttr/retrieveTsmmInttrMain.do",
+    "rows": 0,
+    "status": "당월 확인 필요",
+    "reason": "HTTPError"
+  },
+  {
+    "company": "AIA생명",
+    "source_url": "https://mypage.aia.co.kr/AIAHomepage/disclosure/our-products/interest-rate/interest-rate-linked.do",
+    "rows": 35,
+    "status": "당월 수집 완료"
+  },
+  {
+    "company": "NH농협생명",
+    "source_url": "https://www.nhlife.co.kr/ho/on/HOON0038M00.nhl",
+    "rows": 0,
+    "status": "당월 확인 필요",
+    "reason": "URLError"
+  }
+]
