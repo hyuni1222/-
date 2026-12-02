@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-02",
+  "summary_version": 2,
+  "updated_at": "2026-12-02T09:27:08+09:00",
+  "title": "[10월 GA 생보사 실적 M/S] 삼성금융파트너스…푸본현대생명 31.0%로 1위 등극, 신한·한화 뒤이어 상위권 재편",
+  "demo": false,
+  "mode": "rss",
+  "sources": [
+    "뉴시스",
+    "매일경제",
+    "보험신보",
+    "보험저널",
+    "서울파이낸스",
+    "서울파이낸스",
+    "연합뉴스",
+    "한국보험신문"
+  ],
+  "warnings": [],
+  "articles": [
+    {
+      "title": "[10월 GA 생보사 실적 M/S] 삼성금융파트너스…푸본현대생명 31.0%로 1위 등극, 신한·한화 뒤이어 상위권 재편",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34125",
+      "source": "보험저널",
+      "published_at": "2026-11-30T08:20:00+00:00",
+      "source_group": "specialist",
+      "id": "c959f85bb5d6",
+      "category": "채널",
+      "summary_parts": {
+        "intro": "삼성금융파트너스의 2026년 10월 생명보험사 전체 실적은 약 6억 8,312만원으로 집계됐다.",
+        "body": "전월 약 15억 2,213만원과 비교해 전체 시장 외형이 절반 이하로 축소된 가운데, 선두 주자가 교체되고 기존 상위사들이 중하위권으로 밀려나며 순위표가 크게 요동쳤다.",
+        "conclusion": "푸본현대생명은 당월 약 2억 1,177만원의 실적을 거두며 점유율 31.0%를 기록, 전월보다 한 계단 올라서며 1위에 등극했다."
+      },
+      "summary": "삼성금융파트너스의 2026년 10월 생명보험사 전체 실적은 약 6억 8,312만원으로 집계됐다.",
+      "source_digest": "bd00fff7ed160290",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "GA협회, \"판매수수료 추가 규제 저지ㆍ설계사 생존권 확보를 위한 비상대책위원회\" 확대 개편 추진",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34206",
+      "source": "보험저널",
+      "published_at": "2026-12-01T16:03:04+00:00",
+      "source_group": "specialist",
+      "id": "3b00c2b027b6",
+      "category": "제도·정책",
+      "summary_parts": {
+        "intro": "보험 판매수수료 분급제 시행을 불과 한 달 앞두고 금융당국이 수수료 지급한도 산정 기준을 추가로 강화하자 법인보험대리점(GA) 업계가 전면 대응에 나서기로 했다.",
+        "body": "비상대책위원회를 재구성하고 규제개혁위원회 심의 요청과 헌법소원, 대통령실·국회 청원은 물론 대규모 집회까지 검토하는 등 제도적·사법적 대응과 집단행동을 병행한다는 방침이다.",
+        "conclusion": "RSS에서 확인되는 내용은 위와 같으며, 추가 영향은 원문 확인이 필요합니다."
+      },
+      "summary": "보험 판매수수료 분급제 시행을 불과 한 달 앞두고 금융당국이 수수료 지급한도 산정 기준을 추가로 강화하자 법인보험대리점(GA) 업계가 전면 대응에 나서기로 했다.",
+      "source_digest": "3ada28c933dd5b66",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "iM라이프, GA 영업총괄이사에 한수현 전 영업전략부장",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=644458",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-01T17:18:52+00:00",
+      "source_group": "general",
+      "id": "800ae61c8aa6",
+      "category": "채널",
+      "summary_parts": {
+        "intro": "iM라이프는 한수현 전 영업전략부장을 GA영업총괄이사로 위촉했다고 1일 밝혔다.",
+        "body": "그는 2011년 우리아비바생명(현 iM라이프)에 입사해 법인영업부와 GA영업부 지점장, 영업단장 등을 거쳤다.",
+        "conclusion": "이후 GA영업부장과 제휴사업부장, 영업전략부장을 맡으며 GA 채널 영업과 마케팅·영업 전략 업무를 담당했다."
+      },
+      "summary": "iM라이프는 한수현 전 영업전략부장을 GA영업총괄이사로 위촉했다고 1일 밝혔다.",
+      "source_digest": "21b0251df0f7c652",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "푸본현대생명, ‘턴어라운드의 해’ 성과 가시화… 3분기 보험손익 128% 증가",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94069",
+      "source": "한국보험신문",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "source_group": "specialist",
+      "id": "a7753628b5d7",
+      "category": "영업전략",
+      "summary_parts": {
+        "intro": "푸본현대생명이 올해 초 내건 ‘흑자경영 전환’ 목표를 향해 수익성 개선 흐름을 이어가고 있다.",
+        "body": "이재원 푸본현대생명 사장은 지난 1월 진행한 공개회의에서 2026년을 ‘턴어라운드의 해’로 제시했다.",
+        "conclusion": "영업의 지속 성장과 수익성 관리, 투자 전략 고도화를 통해 성장을 실현하고 고객의 요구와 경험을 우선해 회사 경쟁력을 높이겠다는 방향도 함께 밝혔다."
+      },
+      "summary": "푸본현대생명이 올해 초 내건 ‘흑자경영 전환’ 목표를 향해 수익성 개선 흐름을 이어가고 있다.",
+      "source_digest": "628e453f7edb3ad5",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "증안펀드 투자관리위원장에 강면욱 전 국민연금 기금운용본부장",
+      "url": "https://www.yna.co.kr/view/AKR20261201192000002",
+      "source": "연합뉴스",
+      "published_at": "2026-12-02T06:05:00+09:00",
+      "source_group": "general",
+      "id": "49f058d330c9",
+      "category": "상품",
+      "summary_parts": {
+        "intro": "(서울=연합뉴스) 김지연 기자 = 증권시장안정펀드(증안펀드) 출자기관의 투자의사결정기구인 투자관리위원회 사령탑 역할을 국민연금 출신의 강면욱 전...",
+        "body": "RSS에서 확인할 수 있는 추가 근거가 부족합니다.",
+        "conclusion": "세부 내용과 후속 전망은 기사 원문에서 확인하세요."
+      },
+      "summary": "(서울=연합뉴스) 김지연 기자 = 증권시장안정펀드(증안펀드) 출자기관의 투자의사결정기구인 투자관리위원회 사령탑 역할을 국민연금 출신의 강면욱 전...",
+      "source_digest": "e0bfb58361c5250f",
+      "summary_kind": "rss",
+      "implication": ""
+    }
+  ]
+}
