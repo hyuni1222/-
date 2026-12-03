@@ -1,11 +1,19 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "보험GA협회·손해사정사회, 소비자보호인증설계사 70명 첫 배출",
+    "count": 5,
+    "file": "data/editions/2026-12-03.json",
+    "backfilled": false,
+    "collected_at": "2026-12-03T09:44:59+09:00"
+  },
+  {
     "date": "2026-12-02",
-    "title": "[10월 GA 생보사 실적 M/S] 삼성금융파트너스…푸본현대생명 31.0%로 1위 등극, 신한·한화 뒤이어 상위권 재편",
+    "title": "보험GA협회·손해사정사회, 소비자보호인증설계사 70명 첫 배출",
     "count": 5,
     "file": "data/editions/2026-12-02.json",
-    "backfilled": false,
-    "collected_at": "2026-12-02T09:27:08+09:00"
+    "backfilled": true,
+    "collected_at": "2026-12-03T09:44:47+09:00"
   },
   {
     "date": "2026-12-01",

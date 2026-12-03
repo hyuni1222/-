@@ -1,111 +1,134 @@
 {
   "date": "2026-12-02",
+  "updated_at": "2026-12-03T09:44:47+09:00",
+  "collected_at": "2026-12-03T09:44:47+09:00",
   "summary_version": 2,
-  "updated_at": "2026-12-02T09:27:08+09:00",
-  "title": "[10월 GA 생보사 실적 M/S] 삼성금융파트너스…푸본현대생명 31.0%로 1위 등극, 신한·한화 뒤이어 상위권 재편",
+  "title": "보험GA협회·손해사정사회, 소비자보호인증설계사 70명 첫 배출",
   "demo": false,
   "mode": "rss",
+  "backfilled": true,
+  "collection_method": "publisher_archive_calendar_day",
+  "article_window": {
+    "start": "2026-12-02T00:00:00+09:00",
+    "end": "2026-12-03T00:00:00+09:00"
+  },
   "sources": [
-    "뉴시스",
-    "매일경제",
     "보험신보",
     "보험저널",
     "서울파이낸스",
-    "서울파이낸스",
-    "연합뉴스",
     "한국보험신문"
   ],
   "warnings": [],
   "articles": [
     {
-      "title": "[10월 GA 생보사 실적 M/S] 삼성금융파트너스…푸본현대생명 31.0%로 1위 등극, 신한·한화 뒤이어 상위권 재편",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34125",
-      "source": "보험저널",
-      "published_at": "2026-11-30T08:20:00+00:00",
-      "source_group": "specialist",
-      "id": "c959f85bb5d6",
-      "category": "채널",
-      "summary_parts": {
-        "intro": "삼성금융파트너스의 2026년 10월 생명보험사 전체 실적은 약 6억 8,312만원으로 집계됐다.",
-        "body": "전월 약 15억 2,213만원과 비교해 전체 시장 외형이 절반 이하로 축소된 가운데, 선두 주자가 교체되고 기존 상위사들이 중하위권으로 밀려나며 순위표가 크게 요동쳤다.",
-        "conclusion": "푸본현대생명은 당월 약 2억 1,177만원의 실적을 거두며 점유율 31.0%를 기록, 전월보다 한 계단 올라서며 1위에 등극했다."
-      },
-      "summary": "삼성금융파트너스의 2026년 10월 생명보험사 전체 실적은 약 6억 8,312만원으로 집계됐다.",
-      "source_digest": "bd00fff7ed160290",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "GA협회, \"판매수수료 추가 규제 저지ㆍ설계사 생존권 확보를 위한 비상대책위원회\" 확대 개편 추진",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34206",
-      "source": "보험저널",
-      "published_at": "2026-12-01T16:03:04+00:00",
-      "source_group": "specialist",
-      "id": "3b00c2b027b6",
-      "category": "제도·정책",
-      "summary_parts": {
-        "intro": "보험 판매수수료 분급제 시행을 불과 한 달 앞두고 금융당국이 수수료 지급한도 산정 기준을 추가로 강화하자 법인보험대리점(GA) 업계가 전면 대응에 나서기로 했다.",
-        "body": "비상대책위원회를 재구성하고 규제개혁위원회 심의 요청과 헌법소원, 대통령실·국회 청원은 물론 대규모 집회까지 검토하는 등 제도적·사법적 대응과 집단행동을 병행한다는 방침이다.",
-        "conclusion": "RSS에서 확인되는 내용은 위와 같으며, 추가 영향은 원문 확인이 필요합니다."
-      },
-      "summary": "보험 판매수수료 분급제 시행을 불과 한 달 앞두고 금융당국이 수수료 지급한도 산정 기준을 추가로 강화하자 법인보험대리점(GA) 업계가 전면 대응에 나서기로 했다.",
-      "source_digest": "3ada28c933dd5b66",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "iM라이프, GA 영업총괄이사에 한수현 전 영업전략부장",
-      "url": "https://www.seoulfn.com/news/articleView.html?idxno=644458",
-      "source": "서울파이낸스",
-      "published_at": "2026-12-01T17:18:52+00:00",
-      "source_group": "general",
-      "id": "800ae61c8aa6",
-      "category": "채널",
-      "summary_parts": {
-        "intro": "iM라이프는 한수현 전 영업전략부장을 GA영업총괄이사로 위촉했다고 1일 밝혔다.",
-        "body": "그는 2011년 우리아비바생명(현 iM라이프)에 입사해 법인영업부와 GA영업부 지점장, 영업단장 등을 거쳤다.",
-        "conclusion": "이후 GA영업부장과 제휴사업부장, 영업전략부장을 맡으며 GA 채널 영업과 마케팅·영업 전략 업무를 담당했다."
-      },
-      "summary": "iM라이프는 한수현 전 영업전략부장을 GA영업총괄이사로 위촉했다고 1일 밝혔다.",
-      "source_digest": "21b0251df0f7c652",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "푸본현대생명, ‘턴어라운드의 해’ 성과 가시화… 3분기 보험손익 128% 증가",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94069",
+      "title": "보험GA협회·손해사정사회, 소비자보호인증설계사 70명 첫 배출",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94186",
       "source": "한국보험신문",
-      "published_at": "2026-11-30T00:00:00+00:00",
       "source_group": "specialist",
-      "id": "a7753628b5d7",
-      "category": "영업전략",
+      "published_at": "2026-12-02T17:26:00+09:00",
+      "id": "7d5cc8760eff",
+      "category": "채널",
       "summary_parts": {
-        "intro": "푸본현대생명이 올해 초 내건 ‘흑자경영 전환’ 목표를 향해 수익성 개선 흐름을 이어가고 있다.",
-        "body": "이재원 푸본현대생명 사장은 지난 1월 진행한 공개회의에서 2026년을 ‘턴어라운드의 해’로 제시했다.",
-        "conclusion": "영업의 지속 성장과 수익성 관리, 투자 전략 고도화를 통해 성장을 실현하고 고객의 요구와 경험을 우선해 회사 경쟁력을 높이겠다는 방향도 함께 밝혔다."
+        "intro": "보험GA협회·손해사정사회, 소비자보호인증설계사 70명 첫 배출",
+        "body": "RSS에 상세 사실·수치가 제공되지 않았습니다.",
+        "conclusion": "추가 내용과 영향은 기사 원문에서 확인하세요."
       },
-      "summary": "푸본현대생명이 올해 초 내건 ‘흑자경영 전환’ 목표를 향해 수익성 개선 흐름을 이어가고 있다.",
-      "source_digest": "628e453f7edb3ad5",
+      "summary": "보험GA협회·손해사정사회, 소비자보호인증설계사 70명 첫 배출",
+      "source_digest": "a407239554e6b847",
       "summary_kind": "rss",
       "implication": ""
     },
     {
-      "title": "증안펀드 투자관리위원장에 강면욱 전 국민연금 기금운용본부장",
-      "url": "https://www.yna.co.kr/view/AKR20261201192000002",
-      "source": "연합뉴스",
-      "published_at": "2026-12-02T06:05:00+09:00",
-      "source_group": "general",
-      "id": "49f058d330c9",
+      "title": "보험GA협회·손해사정사회, ‘소비자보호인증설계사’ 인증서 수여식 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73212",
+      "source": "보험신보",
+      "source_group": "specialist",
+      "published_at": "2026-12-02T16:28:00+09:00",
+      "id": "88024c54d943",
+      "category": "채널",
+      "summary_parts": {
+        "intro": "보험GA협회·손해사정사회, ‘소비자보호인증설계사’ 인증서 수여식 개최",
+        "body": "RSS에 상세 사실·수치가 제공되지 않았습니다.",
+        "conclusion": "추가 내용과 영향은 기사 원문에서 확인하세요."
+      },
+      "summary": "보험GA협회·손해사정사회, ‘소비자보호인증설계사’ 인증서 수여식 개최",
+      "source_digest": "6a5a9152ec98f161",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "[26년 11월 생보 GA채널] 주포 ‘700종신’ 빠진 뒤 한 달 만에 6% 반등… 동양·ABL, 나란히 6계단 상승",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34211",
+      "source": "보험저널",
+      "source_group": "specialist",
+      "published_at": "2026-12-02T08:18:00+09:00",
+      "id": "9d233c2daf4d",
       "category": "상품",
       "summary_parts": {
-        "intro": "(서울=연합뉴스) 김지연 기자 = 증권시장안정펀드(증안펀드) 출자기관의 투자의사결정기구인 투자관리위원회 사령탑 역할을 국민연금 출신의 강면욱 전...",
-        "body": "RSS에서 확인할 수 있는 추가 근거가 부족합니다.",
-        "conclusion": "세부 내용과 후속 전망은 기사 원문에서 확인하세요."
+        "intro": "지난 11월 생명보험사 GA채널 판매실적이 466.4억원으로 전월보다 6.0% 늘어난 것으로 추정된다.",
+        "body": "10월부터 단기납종신과 통합건강 등 다른 상품군의 판매가 늘며 공백을 일부 메웠지만, 11월에 되찾은 실적은 10월 감소분의 약 17%에 그쳤다.",
+        "conclusion": "보험사별로는 동양생명과 ABL생명이 증가액 1·2위를 기록하며 나란히 6계단 상승했다."
       },
-      "summary": "(서울=연합뉴스) 김지연 기자 = 증권시장안정펀드(증안펀드) 출자기관의 투자의사결정기구인 투자관리위원회 사령탑 역할을 국민연금 출신의 강면욱 전...",
-      "source_digest": "e0bfb58361c5250f",
+      "summary": "지난 11월 생명보험사 GA채널 판매실적이 466.4억원으로 전월보다 6.0% 늘어난 것으로 추정된다.",
+      "source_digest": "a5ce7777f1db9aef",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "내년 생보 상품, 적어도 \"3가지는 바뀐다\"… 12월 막바지, 상품·담보별 판매 종료 일정에 촉각",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34222",
+      "source": "보험저널",
+      "source_group": "specialist",
+      "published_at": "2026-12-02T09:56:00+09:00",
+      "id": "1a4c55b4e743",
+      "category": "영업전략",
+      "summary_parts": {
+        "intro": "2027년 생명보험 상품 개편을 앞두고 GA(법인보험대리점) 채널의 관심이 보험사별 상품·담보 개정 일정에 쏠린다.",
+        "body": "건강보험은 산정특례 대상 중증질환을 제외한 수술·치료비 담보의 보장한도를 실제 치료비 이내로 다시 산정할 것으로 보인다.",
+        "conclusion": "단기납 종신보험은 새 판매수수료 지급한도 적용과 평균공시이율 하락으로 수수료와 해약환급률이 함께 낮아질 전망이다."
+      },
+      "summary": "2027년 생명보험 상품 개편을 앞두고 GA(법인보험대리점) 채널의 관심이 보험사별 상품·담보 개정 일정에 쏠린다.",
+      "source_digest": "60d1fb44ec0ec5e1",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "화재보험협회, 비상방송설비 기준 개선 모색… 음량보다 전달력에 초점",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94195",
+      "source": "한국보험신문",
+      "source_group": "specialist",
+      "published_at": "2026-12-02T21:33:00+09:00",
+      "id": "16472be390d6",
+      "category": "영업전략",
+      "summary_parts": {
+        "intro": "화재보험협회, 비상방송설비 기준 개선 모색… 음량보다 전달력에 초점",
+        "body": "RSS에 상세 사실·수치가 제공되지 않았습니다.",
+        "conclusion": "추가 내용과 영향은 기사 원문에서 확인하세요."
+      },
+      "summary": "화재보험협회, 비상방송설비 기준 개선 모색… 음량보다 전달력에 초점",
+      "source_digest": "b09720f4a65f6442",
       "summary_kind": "rss",
       "implication": ""
     }
-  ]
+  ],
+  "collection": {
+    "configured": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "succeeded": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "selected": [
+      "보험신보",
+      "보험저널",
+      "한국보험신문"
+    ],
+    "items_received": 151
+  }
 }
