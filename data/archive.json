@@ -1,11 +1,19 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "수수료 분급제 시행 한 달 앞두고 '보험설계사 권익보호' 국민청원…‘제도 전면 재검토’ 요구",
+    "count": 5,
+    "file": "data/editions/2026-12-05.json",
+    "backfilled": false,
+    "collected_at": "2026-12-05T08:45:31+09:00"
+  },
+  {
     "date": "2026-12-04",
-    "title": "보험GA협회·손해사정사회, 소비자보호인증설계사 70명 첫 배출",
+    "title": "수수료 분급제 시행 한 달 앞두고 '보험설계사 권익보호' 국민청원…‘제도 전면 재검토’ 요구",
     "count": 5,
     "file": "data/editions/2026-12-04.json",
-    "backfilled": false,
-    "collected_at": "2026-12-04T09:40:16+09:00"
+    "backfilled": true,
+    "collected_at": "2026-12-05T08:45:21+09:00"
   },
   {
     "date": "2026-12-03",
