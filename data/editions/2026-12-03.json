@@ -1,112 +1,134 @@
 {
   "date": "2026-12-03",
+  "updated_at": "2026-12-04T09:40:02+09:00",
+  "collected_at": "2026-12-04T09:40:02+09:00",
   "summary_version": 2,
-  "updated_at": "2026-12-03T09:44:59+09:00",
-  "title": "보험GA협회·손해사정사회, 소비자보호인증설계사 70명 첫 배출",
+  "title": "12월엔 7년납보다 5년납 시책 더 올렸다… 수수료·환급률 조정 앞둔 단기납 종신 ‘막판 스퍼트’",
   "demo": false,
   "mode": "rss",
+  "backfilled": true,
+  "collection_method": "publisher_archive_calendar_day",
+  "article_window": {
+    "start": "2026-12-03T00:00:00+09:00",
+    "end": "2026-12-04T00:00:00+09:00"
+  },
   "sources": [
-    "뉴시스",
-    "매일경제",
     "보험신보",
     "보험저널",
     "서울파이낸스",
-    "서울파이낸스",
-    "연합뉴스",
     "한국보험신문"
   ],
   "warnings": [],
   "articles": [
     {
-      "title": "보험GA협회·손해사정사회, 소비자보호인증설계사 70명 첫 배출",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94186",
-      "source": "한국보험신문",
-      "published_at": "2026-12-02T17:26:30+00:00",
-      "source_group": "specialist",
-      "id": "7d5cc8760eff",
-      "category": "채널",
-      "summary_parts": {
-        "intro": "한국보험대리점협회(보험GA협회)와 한국손해사정사회가 소비자 권익 보호 역량을 갖춘 설계사 70명을 첫 인증자로 배출했다.",
-        "body": "보험GA협회와 한국손해사정사회는 2일 서울 종로구 광화문GA인재개발센터에서 ‘제1기 소비자보호인증설계사’ 인증서 수여식을 개최하고 제2기 정규교육과정을 개강했다고 밝혔다.",
-        "conclusion": "소비자보호인증설계사는 보험계약 체결부터 계약 유지·관리, 보험금 청구에 필요한 안내와 지원까지 보험계약 전 과정에서 소비자 권익을 보호할 책임성과 전문성을 갖춘 설계사를 육성·인증하는 제도다."
-      },
-      "summary": "한국보험대리점협회(보험GA협회)와 한국손해사정사회가 소비자 권익 보호 역량을 갖춘 설계사 70명을 첫 인증자로 배출했다.",
-      "source_digest": "fc51dd35be31a454",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "보험GA협회·손해사정사회, ‘소비자보호인증설계사’ 인증서 수여식 개최",
-      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73212",
-      "source": "보험신보",
-      "published_at": "2026-12-02T16:28:29+00:00",
-      "source_group": "specialist",
-      "id": "88024c54d943",
-      "category": "채널",
-      "summary_parts": {
-        "intro": "보험GA협회는 손해사정사회와 서울 종로구에 위치한 광화문GA인재개발센터에서 ‘소비자보호인증설계사’ 제1기 인증서 수여식을 개최하고 제2기 정규교육과정을 개강했다고 2일 밝혔다.",
-        "body": "소비자보호인증설계사는 보험계약 체결부터 계약 유지·관리 보험금 청구에 필요한 안내와 지원 등 보험계약 전 과정에서 소비자 권익을 보호하는 책임성과 전문성을 갖춘 보험설계사를 육성·인증하기 위해 보험GA협회와 손해사정사회가…",
-        "conclusion": "RSS에서 확인되는 내용은 위와 같으며, 추가 영향은 원문 확인이 필요합니다."
-      },
-      "summary": "보험GA협회는 손해사정사회와 서울 종로구에 위치한 광화문GA인재개발센터에서 ‘소비자보호인증설계사’ 제1기 인증서 수여식을 개최하고 제2기 정규교육과정을 개강했다고 2일 밝혔다.",
-      "source_digest": "dd424088cc940fee",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "[26년 11월 생보 GA채널] 주포 ‘700종신’ 빠진 뒤 한 달 만에 6% 반등… 동양·ABL, 나란히 6계단 상승",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34211",
+      "title": "12월엔 7년납보다 5년납 시책 더 올렸다… 수수료·환급률 조정 앞둔 단기납 종신 ‘막판 스퍼트’",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34248",
       "source": "보험저널",
-      "published_at": "2026-12-02T08:18:04+00:00",
       "source_group": "specialist",
-      "id": "9d233c2daf4d",
-      "category": "상품",
-      "summary_parts": {
-        "intro": "지난 11월 생명보험사 GA채널 판매실적이 466.4억원으로 전월보다 6.0% 늘어난 것으로 추정된다.",
-        "body": "10월부터 단기납종신과 통합건강 등 다른 상품군의 판매가 늘며 공백을 일부 메웠지만, 11월에 되찾은 실적은 10월 감소분의 약 17%에 그쳤다.",
-        "conclusion": "보험사별로는 동양생명과 ABL생명이 증가액 1·2위를 기록하며 나란히 6계단 상승했다."
-      },
-      "summary": "지난 11월 생명보험사 GA채널 판매실적이 466.4억원으로 전월보다 6.0% 늘어난 것으로 추정된다.",
-      "source_digest": "a5ce7777f1db9aef",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "GA협회, \"판매수수료 추가 규제 저지ㆍ설계사 생존권 확보를 위한 비상대책위원회\" 확대 개편 추진",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34206",
-      "source": "보험저널",
-      "published_at": "2026-12-01T16:03:04+00:00",
-      "source_group": "specialist",
-      "id": "3b00c2b027b6",
+      "published_at": "2026-12-03T14:37:00+09:00",
+      "id": "8274645723bb",
       "category": "제도·정책",
       "summary_parts": {
-        "intro": "보험 판매수수료 분급제 시행을 불과 한 달 앞두고 금융당국이 수수료 지급한도 산정 기준을 추가로 강화하자 법인보험대리점(GA) 업계가 전면 대응에 나서기로 했다.",
-        "body": "비상대책위원회를 재구성하고 규제개혁위원회 심의 요청과 헌법소원, 대통령실·국회 청원은 물론 대규모 집회까지 검토하는 등 제도적·사법적 대응과 집단행동을 병행한다는 방침이다.",
-        "conclusion": "RSS에서 확인되는 내용은 위와 같으며, 추가 영향은 원문 확인이 필요합니다."
+        "intro": "2026년 연간 영업 마감을 앞두고 저해지형 단기납 종신보험의 GA 시책이 보험사별로 엇갈렸다.",
+        "body": "12월 5년납 평균 시책률은 498%로 전월보다 50%포인트(p) 올랐지만, 일부 보험사는 오히려 시책을 낮췄다.",
+        "conclusion": "올해 판매 목표까지 남은 실적에 따라 회사별 연말 시책 운용이 달라질 수 있다는 게 현장의 시각이다."
       },
-      "summary": "보험 판매수수료 분급제 시행을 불과 한 달 앞두고 금융당국이 수수료 지급한도 산정 기준을 추가로 강화하자 법인보험대리점(GA) 업계가 전면 대응에 나서기로 했다.",
-      "source_digest": "3ada28c933dd5b66",
+      "summary": "2026년 연간 영업 마감을 앞두고 저해지형 단기납 종신보험의 GA 시책이 보험사별로 엇갈렸다.",
+      "source_digest": "f1398071f009678a",
       "summary_kind": "rss",
       "implication": ""
     },
     {
-      "title": "“국민연금만 믿다간 큰일 나겠네”…노후 공백 덮치는 ‘삼중고’",
-      "url": "https://www.mk.co.kr/news/economy/12223755",
-      "source": "매일경제",
-      "published_at": "2026-12-02T10:55:37+00:00",
+      "title": "\"집토끼 지키고 산토끼 잡아라\"···은행권, 퇴직연금 수수료 낮추고 우대 확대",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=644689",
+      "source": "서울파이낸스",
       "source_group": "general",
-      "id": "33e66ba88da2",
+      "published_at": "2026-12-03T15:58:00+09:00",
+      "id": "48b7998390c6",
+      "category": "제도·정책",
+      "summary_parts": {
+        "intro": "은행권이 퇴직연금 시장에서 고객 이탈을 막기 위해 영업 전략을 재정비하고 있다.",
+        "body": "3일 금융권에 따르면 KB국민·신한·하나은행은 지난달 27일부터 기업형 퇴직연금 수수료 체계를 개편했다.",
+        "conclusion": "증권사로의 자금 이탈이 현실화한 데다 퇴직급여 사외적립 의무화로 신규 시장까지 열릴 예정이어서 기존 고객 방어와 신규 고객 확보라는 두 과제를 동시에 추진해야 하는 상황이다."
+      },
+      "summary": "은행권이 퇴직연금 시장에서 고객 이탈을 막기 위해 영업 전략을 재정비하고 있다.",
+      "source_digest": "bed975ebb111ee9f",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "12월 '단기납 종신보험' 7년납 환급률…10년 시점 메트라이프 124.8%·처브 120.0%·동양 등 6개사 117.6% (영상+)",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34239",
+      "source": "보험저널",
+      "source_group": "specialist",
+      "published_at": "2026-12-03T21:00:00+09:00",
+      "id": "ddc21e19cbec",
       "category": "상품",
       "summary_parts": {
-        "intro": "53세에 퇴직하는데 84세까지 산다…70세 이후 ‘소득 절벽’ 어쩌나 53세에 퇴직하는데 84세까지 산다…70세 이후 ‘소득 절벽’ 어쩌나 취재 = 류영상 / 편집 = 박나영 / 그래픽 = 매경AX / 2026-12-02…",
-        "body": "일하는 세대(생산연령인구) 100명이 부양해야 할 고령자를 뜻하는 노년부양비 역시 올해 31.3명 에서 2066년 100.8명 으로 급증해 1명이 노인 1명을 책임지는 구조로 바뀐다.",
-        "conclusion": "이어 “은퇴 초기 소득 공백을 메우는 확정기간형과 평생 안정적인 소득을 확보할 수 있는 종신형을 적절히 조합하는 것이 효과적”이라며 “다만 확정기간형은 10년 이내 수령 시 비과세 대상에서 제외될 수 있으므로 은퇴 시점과…"
+        "intro": "12월 주요 생명보험사 14곳의 단기납 종신보험(일반심사형 7년납)을 분석한 결과, 10년 시점 해약환급률은 달러종신보험인 메트라이프생명이 124.8%로 가장 높은 것으로 확인됐다.",
+        "body": "원화 상품 중에서는 체감납입형인 처브라이프가 120.0%를 기록했으며, 일반 원화 상품군에서는 동양생명·라이나생명·하나생명 등 6개사가 117.6%로 공동 최고치를 나타냈다.",
+        "conclusion": "RSS에서 확인되는 내용은 위와 같으며, 추가 영향은 원문 확인이 필요합니다."
       },
-      "summary": "53세에 퇴직하는데 84세까지 산다…70세 이후 ‘소득 절벽’ 어쩌나 53세에 퇴직하는데 84세까지 산다…70세 이후 ‘소득 절벽’ 어쩌나 취재 = 류영상 / 편집 = 박나영 / 그래픽 = 매경AX / 2026-12-02…",
-      "source_digest": "12b7099285b6c14f",
+      "summary": "12월 주요 생명보험사 14곳의 단기납 종신보험(일반심사형 7년납)을 분석한 결과, 10년 시점 해약환급률은 달러종신보험인 메트라이프생명이 124.8%로 가장 높은 것으로 확인됐다.",
+      "source_digest": "e0e2797265a92548",
       "summary_kind": "rss",
-      "implication": "",
-      "summary_basis": "public_article_excerpt"
+      "implication": ""
+    },
+    {
+      "title": "한화생명, 퇴직연금 저위험 디폴트옵션 1년 수익률 1위",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73225",
+      "source": "보험신보",
+      "source_group": "specialist",
+      "published_at": "2026-12-03T17:20:00+09:00",
+      "id": "027838a36111",
+      "category": "상품",
+      "summary_parts": {
+        "intro": "한화생명, 퇴직연금 저위험 디폴트옵션 1년 수익률 1위",
+        "body": "RSS에 상세 사실·수치가 제공되지 않았습니다.",
+        "conclusion": "추가 내용과 영향은 기사 원문에서 확인하세요."
+      },
+      "summary": "한화생명, 퇴직연금 저위험 디폴트옵션 1년 수익률 1위",
+      "source_digest": "7f3a5750f52f11f7",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "KB손해보험, 고령층 대상 '금융범죄ㆍ디지털 문해력 교육' 진행",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73221",
+      "source": "보험신보",
+      "source_group": "specialist",
+      "published_at": "2026-12-03T17:20:00+09:00",
+      "id": "8dc6c25ecafb",
+      "category": "영업전략",
+      "summary_parts": {
+        "intro": "KB손해보험, 고령층 대상 '금융범죄ㆍ디지털 문해력 교육' 진행",
+        "body": "RSS에 상세 사실·수치가 제공되지 않았습니다.",
+        "conclusion": "추가 내용과 영향은 기사 원문에서 확인하세요."
+      },
+      "summary": "KB손해보험, 고령층 대상 '금융범죄ㆍ디지털 문해력 교육' 진행",
+      "source_digest": "277106b3fc4eda7d",
+      "summary_kind": "rss",
+      "implication": ""
     }
-  ]
+  ],
+  "collection": {
+    "configured": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "succeeded": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "selected": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스"
+    ],
+    "items_received": 181
+  }
 }

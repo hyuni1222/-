@@ -1,11 +1,19 @@
 [
   {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "title": "보험GA협회·손해사정사회, 소비자보호인증설계사 70명 첫 배출",
     "count": 5,
-    "file": "data/editions/2026-12-03.json",
+    "file": "data/editions/2026-12-04.json",
     "backfilled": false,
-    "collected_at": "2026-12-03T09:44:59+09:00"
+    "collected_at": "2026-12-04T09:40:16+09:00"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "12월엔 7년납보다 5년납 시책 더 올렸다… 수수료·환급률 조정 앞둔 단기납 종신 ‘막판 스퍼트’",
+    "count": 5,
+    "file": "data/editions/2026-12-03.json",
+    "backfilled": true,
+    "collected_at": "2026-12-04T09:40:02+09:00"
   },
   {
     "date": "2026-12-02",
