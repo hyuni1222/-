@@ -1,11 +1,19 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "2026-12-06 · 확인된 보험 관련 기사 없음",
+    "count": 0,
+    "file": "data/editions/2026-12-06.json",
+    "backfilled": true,
+    "collected_at": "2026-12-06T08:31:29+09:00"
+  },
+  {
     "date": "2026-12-05",
-    "title": "수수료 분급제 시행 한 달 앞두고 '보험설계사 권익보호' 국민청원…‘제도 전면 재검토’ 요구",
-    "count": 5,
+    "title": "2026-12-05 · 확인된 보험 관련 기사 없음",
+    "count": 0,
     "file": "data/editions/2026-12-05.json",
-    "backfilled": false,
-    "collected_at": "2026-12-05T08:45:31+09:00"
+    "backfilled": true,
+    "collected_at": "2026-12-06T08:31:29+09:00"
   },
   {
     "date": "2026-12-04",
