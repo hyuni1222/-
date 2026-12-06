@@ -1,16 +1,16 @@
 {
   "date": "2026-12-06",
-  "updated_at": "2026-12-06T08:31:29+09:00",
-  "collected_at": "2026-12-06T08:31:29+09:00",
+  "updated_at": "2026-12-07T08:31:21+09:00",
+  "collected_at": "2026-12-07T08:31:21+09:00",
   "summary_version": 2,
-  "title": "2026-12-06 · 확인된 보험 관련 기사 없음",
+  "title": "GA 이사회 회의록까지 보겠다고?… 보험사 판매위탁 점검표, 지사 모집계약 비중도 살핀다",
   "demo": false,
   "mode": "rss",
   "backfilled": true,
   "collection_method": "publisher_archive_calendar_day",
   "article_window": {
     "start": "2026-12-06T00:00:00+09:00",
-    "end": "2026-12-06T08:31:29.303333+09:00"
+    "end": "2026-12-07T00:00:00+09:00"
   },
   "sources": [
     "보험신보",
@@ -19,7 +19,44 @@
     "한국보험신문"
   ],
   "warnings": [],
-  "articles": [],
+  "articles": [
+    {
+      "title": "GA 이사회 회의록까지 보겠다고?… 보험사 판매위탁 점검표, 지사 모집계약 비중도 살핀다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34274",
+      "source": "보험저널",
+      "source_group": "specialist",
+      "published_at": "2026-12-06T20:51:00+09:00",
+      "id": "1b7b8e48339a",
+      "category": "채널",
+      "summary_parts": {
+        "intro": "대형 A보험사가 GA(법인보험대리점) 판매위탁 이행평가 점검표에 이사회 안건·회의록과 지사별 모집계약 현황을 증빙자료로 명시했다.",
+        "body": "주요 의사결정 사항이 이사회나 경영진에 실제로 보고됐는지, 독립채산제형 지사 등에서 모집계약의 50% 이상이 발생하는지를 살피기 위해서다.",
+        "conclusion": "점검표를 받은 GA 측은 내부 의사결정 기록과 지사별 영업자료까지 요구하면 경영 자율성을 침해할 소지가 있다고 우려했다."
+      },
+      "summary": "대형 A보험사가 GA(법인보험대리점) 판매위탁 이행평가 점검표에 이사회 안건·회의록과 지사별 모집계약 현황을 증빙자료로 명시했다.",
+      "source_digest": "43818278973af912",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "경영권 대신 ‘지분 15.7%’…日 다이이치, 유럽 보험·자산운용시장 공략",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34270",
+      "source": "보험저널",
+      "source_group": "specialist",
+      "published_at": "2026-12-06T12:00:00+09:00",
+      "id": "aaaed6e51272",
+      "category": "영업전략",
+      "summary_parts": {
+        "intro": "일본 다이이치생명그룹이 경영권 인수 대신 소수지분 투자와 전략적 제휴를 결합해 유럽 보험·자산운용시장으로 사업 영역을 넓히고 있다.",
+        "body": "대규모 인수에 따른 자본투입과 조직통합 부담을 줄이면서 투자수익과 경영 참여권을 확보하고, 현지 금융회사의 자산운용·연금사업 역량까지 활용하는 전략이다.",
+        "conclusion": "성장동력 확보를 위해 해외시장으로 눈을 돌리고 있는 국내 생명보험회사에도 경영권 인수 중심의 해외 진출에서 벗어나 투자방식을 다변화할 필요가 있다는 분석이 나온다."
+      },
+      "summary": "일본 다이이치생명그룹이 경영권 인수 대신 소수지분 투자와 전략적 제휴를 결합해 유럽 보험·자산운용시장으로 사업 영역을 넓히고 있다.",
+      "source_digest": "2da09f4cd6f6b695",
+      "summary_kind": "rss",
+      "implication": ""
+    }
+  ],
   "collection": {
     "configured": [
       "보험신보",
@@ -33,7 +70,9 @@
       "서울파이낸스",
       "한국보험신문"
     ],
-    "selected": [],
-    "items_received": 1
+    "selected": [
+      "보험저널"
+    ],
+    "items_received": 23
   }
 }

@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-06T08:31:31+09:00",
+  "checked_at": "2026-12-07T08:31:26+09:00",
   "warnings": [],
-  "new_edition": false,
+  "new_edition": true,
   "collection": {
     "configured": [
       "뉴시스",
@@ -24,9 +24,8 @@
     "selected": [
       "보험신보",
       "보험저널",
-      "연합뉴스",
-      "한국보험신문"
+      "연합뉴스"
     ],
-    "items_received": 450
+    "items_received": 462
   }
 }

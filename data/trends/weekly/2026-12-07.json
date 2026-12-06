@@ -1,0 +1,1148 @@
+{
+  "id": "2026-12-07",
+  "kind": "weekly",
+  "label": "12월 7일 ~ 12월 7일",
+  "period_start": "2026-12-07",
+  "period_end": "2026-12-13",
+  "start": "2026-12-07",
+  "end": "2026-12-07",
+  "in_progress": true,
+  "partial": true,
+  "article_count": 40,
+  "source_count": 4,
+  "sources": {
+    "보험신보": 21,
+    "한국보험신문": 17,
+    "보험저널": 1,
+    "연합뉴스": 1
+  },
+  "coverage_days": 1,
+  "expected_days": 1,
+  "warning_days": [],
+  "summary_parts": {
+    "intro": "12월 7일 ~ 12월 7일에는 종신·연금·상품 경쟁 · GA·설계사·영업조직 관련 보도를 중심으로 흐름을 정리했습니다. 분석 대상은 4개 매체의 40건입니다.",
+    "body": "2027년 보장금액한도 산정 가이드라인 개정과 판매수수료 지급체계 변화를 앞두고 손보사들의 상품 및 인수전략에 변화가 나타나고 있다. “보험계약은 장기간 이어지는 만큼 판매 단계를 넘어 고객의 권익을 실질적으로 지키는 체계가 중요하다.",
+    "conclusion": "신상품의 가입 조건·보장 범위·유동성 기능을 비교하고, 고객 상황에 맞는 설명 포인트를 정리할 필요가 있습니다."
+  },
+  "themes": [
+    {
+      "id": "strategy",
+      "title": "보험사·시장 동향",
+      "count": 19,
+      "summary_parts": {
+        "intro": "보험사의 경영과 시장 대응 관련 보도가 1일에 걸쳐 19건 수집됐습니다.",
+        "body": "12/07 ‘일본의 금융·보험 전문 교육기관 세미나인포는 지난 10월 23일 일본 도쿄도 주오구에 있는 자사 컨퍼런스룸에서 ‘보험업계 고객 중심 업무운영의 실현과 향후 전망’을 주제로 임원 심포지엄(EXECUTIVE…’ 소식이 보도됐습니다. 12/07 일본 보험업계에서 사이버 공격에 따른 개인정보 유출 사고가 잇따르고 있다.",
+        "conclusion": "보험사의 경영·서비스 변화가 상담과 고객관리 과정에 어떤 영향을 주는지 확인할 필요가 있습니다."
+      },
+      "evidence": [
+        {
+          "id": "9e99cb61102a",
+          "title": "일본보험업계, 고객 중심으로 사업모델 전환 과제",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94131",
+          "source": "한국보험신문",
+          "published_at": "2026-12-07T00:00:00+09:00",
+          "fact": "‘일본의 금융·보험 전문 교육기관 세미나인포는 지난 10월 23일 일본 도쿄도 주오구에 있는 자사 컨퍼런스룸에서 ‘보험업계 고객 중심 업무운영의 실현과 향후 전망’을 주제로 임원 심포지엄(EXECUTIVE…’ 소식이 보도됐습니다."
+        },
+        {
+          "id": "44ea50630f45",
+          "title": "현장컨설팅-‘나 홀로 가구’의 생존을 지키는 보험컨설팅[1]",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73266",
+          "source": "보험신보",
+          "published_at": "2026-12-07T00:00:00+09:00",
+          "fact": "‘현장컨설팅-‘나 홀로 가구’의 생존을 지키는 보험컨설팅[1]’ 소식이 보도됐습니다."
+        },
+        {
+          "id": "5fe4c7eb8f2c",
+          "title": "일본 사이버 공격 확산… 위탁업체발 보험사 정보유출 잇따라",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94132",
+          "source": "한국보험신문",
+          "published_at": "2026-12-07T00:00:00+09:00",
+          "fact": "일본 보험업계에서 사이버 공격에 따른 개인정보 유출 사고가 잇따르고 있다."
+        }
+      ],
+      "sources": [
+        "보험신보",
+        "한국보험신문"
+      ]
+    },
+    {
+      "id": "product",
+      "title": "종신·연금·상품 경쟁",
+      "count": 9,
+      "summary_parts": {
+        "intro": "상품 구성과 고객 보장 수요 관련 보도가 1일에 걸쳐 9건 수집됐습니다.",
+        "body": "12/07 ‘중국 혜민보험, 보장 확대·보험료 차등화로 지속가능성 모색’ 소식이 보도됐습니다. 12/07 2027년 보장금액한도 산정 가이드라인 개정과 판매수수료 지급체계 변화를 앞두고 손보사들의 상품 및 인수전략에 변화가 나타나고 있다.",
+        "conclusion": "신상품의 가입 조건·보장 범위·유동성 기능을 비교하고, 고객 상황에 맞는 설명 포인트를 정리할 필요가 있습니다."
+      },
+      "evidence": [
+        {
+          "id": "3610ba38faf8",
+          "title": "중국 혜민보험, 보장 확대·보험료 차등화로 지속가능성 모색",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94188",
+          "source": "한국보험신문",
+          "published_at": "2026-12-07T00:00:00+09:00",
+          "fact": "‘중국 혜민보험, 보장 확대·보험료 차등화로 지속가능성 모색’ 소식이 보도됐습니다."
+        },
+        {
+          "id": "03bea0a817b4",
+          "title": "하나손해보험, 장기 보장성상품 ‘우선’",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73241",
+          "source": "보험신보",
+          "published_at": "2026-12-07T00:00:00+09:00",
+          "fact": "하나손해보험이 이달부터 ‘하나더스타트 어린이보험’의 인수심사 기준을 완화했다."
+        },
+        {
+          "id": "5830f09b7279",
+          "title": "내년 손보시장, 보장한도·인수조건 조정 예고… DB손보, 12월 '9가지' 미리 손봤다",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34275",
+          "source": "보험저널",
+          "published_at": "2026-12-07T08:22:00+09:00",
+          "fact": "2027년 보장금액한도 산정 가이드라인 개정과 판매수수료 지급체계 변화를 앞두고 손보사들의 상품 및 인수전략에 변화가 나타나고 있다."
+        }
+      ],
+      "sources": [
+        "보험신보",
+        "보험저널",
+        "한국보험신문"
+      ]
+    },
+    {
+      "id": "channel",
+      "title": "GA·설계사·영업조직",
+      "count": 5,
+      "summary_parts": {
+        "intro": "판매채널과 영업조직의 운영 관련 보도가 1일에 걸쳐 5건 수집됐습니다.",
+        "body": "12/07 법인보험대리점(GA) 업계가 금융당국의 잇따른 판매수수료 규제와 제도 개편에 반발하고 있다. 12/07 “보험계약은 장기간 이어지는 만큼 판매 단계를 넘어 고객의 권익을 실질적으로 지키는 체계가 중요하다.",
+        "conclusion": "조직 규모와 인당 생산성, 계약 유지 수준을 함께 확인해 교육·활동관리의 우선순위를 정할 필요가 있습니다."
+      },
+      "evidence": [
+        {
+          "id": "104b24b13876",
+          "title": "제도 정착하기 전 또 규제… GA 업계 “시장 혼란 가중”",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94154",
+          "source": "한국보험신문",
+          "published_at": "2026-12-07T00:00:00+09:00",
+          "fact": "법인보험대리점(GA) 업계가 금융당국의 잇따른 판매수수료 규제와 제도 개편에 반발하고 있다."
+        },
+        {
+          "id": "e5ef9982ada6",
+          "title": "GA, ‘연말을 이웃과 더 따뜻하게’",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73258",
+          "source": "보험신보",
+          "published_at": "2026-12-07T00:00:00+09:00",
+          "fact": "‘GA, ‘연말을 이웃과 더 따뜻하게’’ 소식이 보도됐습니다."
+        },
+        {
+          "id": "cc55cb777bc7",
+          "title": "피플-김용태 보험GA협회 회장",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73227",
+          "source": "보험신보",
+          "published_at": "2026-12-07T00:00:00+09:00",
+          "fact": "“보험계약은 장기간 이어지는 만큼 판매 단계를 넘어 고객의 권익을 실질적으로 지키는 체계가 중요하다."
+        }
+      ],
+      "sources": [
+        "보험신보",
+        "한국보험신문"
+      ]
+    },
+    {
+      "id": "control",
+      "title": "소비자보호·내부통제",
+      "count": 4,
+      "summary_parts": {
+        "intro": "판매 과정의 설명 책임과 관리 기준 관련 보도가 1일에 걸쳐 4건 수집됐습니다.",
+        "body": "12/07 ‘유튜브 보험 영업광고도 금소법 적용… 소비자보호 책임 확인’ 소식이 보도됐습니다. 12/07 ▲ 금융감독원이 오는 15일까지 겨울방학 금융과목 교사 연수 프로그램 신청을 받는다고 7일 밝혔다.",
+        "conclusion": "모집·광고·계약관리 단계의 준수 항목을 점검하고, 고객 안내와 현장 교육을 함께 보완할 필요가 있습니다."
+      },
+      "evidence": [
+        {
+          "id": "8b2a6865da36",
+          "title": "유튜브 보험 영업광고도 금소법 적용… 소비자보호 책임 확인",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94175",
+          "source": "한국보험신문",
+          "published_at": "2026-12-07T00:00:00+09:00",
+          "fact": "‘유튜브 보험 영업광고도 금소법 적용… 소비자보호 책임 확인’ 소식이 보도됐습니다."
+        },
+        {
+          "id": "1cc967c42a4f",
+          "title": "▨보험GA 준법·내부통제 체크리스트 북▨-정보통신망을 통한 불법적인 접근 및 침해사고 방지",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73263",
+          "source": "보험신보",
+          "published_at": "2026-12-07T00:00:00+09:00",
+          "fact": "▨보험GA 준법·내부통제 체크리스트 북▨-정보통신망을 통한 불법적인 접근 및 침해사고 방지 RSS에 상세 사실·수치가 제공되지 않았습니다."
+        },
+        {
+          "id": "41747b0d30a9",
+          "title": "[게시판] 금감원, 겨울방학 금융과목 교사 연수…15일까지 신청",
+          "url": "https://www.yna.co.kr/view/AKR20261206025300002",
+          "source": "연합뉴스",
+          "published_at": "2026-12-07T06:00:10+09:00",
+          "fact": "▲ 금융감독원이 오는 15일까지 겨울방학 금융과목 교사 연수 프로그램 신청을 받는다고 7일 밝혔다."
+        }
+      ],
+      "sources": [
+        "보험신보",
+        "연합뉴스",
+        "한국보험신문"
+      ]
+    },
+    {
+      "id": "results",
+      "title": "보험사 실적·건전성",
+      "count": 2,
+      "summary_parts": {
+        "intro": "보험사의 수익성과 자본 관리 관련 보도가 1일에 걸쳐 2건 수집됐습니다.",
+        "body": "12/07 ‘[금융이슈 Summary] 기본자본비율 규제 앞둔 보험사 ‘무상감자’ 결정’ 소식이 보도됐습니다. 12/07 보험계리사회는 오는 21~22일 ‘CSM과 K-ICS 관리’ 교육을 진행한다.",
+        "conclusion": "판매 확대와 수익성·건전성 지표를 함께 살펴보고, 기사 속 실적 수치의 기준 기간과 산정 범위를 구분할 필요가 있습니다."
+      },
+      "evidence": [
+        {
+          "id": "f2fcd382c542",
+          "title": "[금융이슈 Summary] 기본자본비율 규제 앞둔 보험사 ‘무상감자’ 결정",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94214",
+          "source": "한국보험신문",
+          "published_at": "2026-12-07T00:00:00+09:00",
+          "fact": "‘[금융이슈 Summary] 기본자본비율 규제 앞둔 보험사 ‘무상감자’ 결정’ 소식이 보도됐습니다."
+        },
+        {
+          "id": "7da877b34391",
+          "title": "보험계리사회, ‘CSM과 K-ICS 관리’ 교육",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73233",
+          "source": "보험신보",
+          "published_at": "2026-12-07T00:00:00+09:00",
+          "fact": "보험계리사회는 오는 21~22일 ‘CSM과 K-ICS 관리’ 교육을 진행한다."
+        }
+      ],
+      "sources": [
+        "보험신보",
+        "한국보험신문"
+      ]
+    },
+    {
+      "id": "fees",
+      "title": "수수료·제도 변화",
+      "count": 1,
+      "summary_parts": {
+        "intro": "수수료 체계와 판매 제도의 변화 관련 보도가 1일에 걸쳐 1건 수집됐습니다.",
+        "body": "12/07 금융당국, 판매수수료 추가 규제방안··· GA업계, ‘전방위로 강력 대응’ RSS에 상세 사실·수치가 제공되지 않았습니다.",
+        "conclusion": "적용 시점·대상 채널·환수 조건을 나눠 확인하고, 설계사 교육과 보상 안내에 반영할 필요가 있습니다."
+      },
+      "evidence": [
+        {
+          "id": "88f8d1a2c66c",
+          "title": "금융당국, 판매수수료 추가 규제방안··· GA업계, ‘전방위로 강력 대응’",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73264",
+          "source": "보험신보",
+          "published_at": "2026-12-07T00:00:00+09:00",
+          "fact": "금융당국, 판매수수료 추가 규제방안··· GA업계, ‘전방위로 강력 대응’ RSS에 상세 사실·수치가 제공되지 않았습니다."
+        }
+      ],
+      "sources": [
+        "보험신보"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "5830f09b7279",
+      "title": "내년 손보시장, 보장한도·인수조건 조정 예고… DB손보, 12월 '9가지' 미리 손봤다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34275",
+      "source": "보험저널",
+      "published_at": "2026-12-07T08:22:00+09:00"
+    },
+    {
+      "id": "41747b0d30a9",
+      "title": "[게시판] 금감원, 겨울방학 금융과목 교사 연수…15일까지 신청",
+      "url": "https://www.yna.co.kr/view/AKR20261206025300002",
+      "source": "연합뉴스",
+      "published_at": "2026-12-07T06:00:10+09:00"
+    },
+    {
+      "id": "69a40b167ca2",
+      "title": "성공적 영업위한 고객관리시장 확대-연금보험의 진화",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73267",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "44ea50630f45",
+      "title": "현장컨설팅-‘나 홀로 가구’의 생존을 지키는 보험컨설팅[1]",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73266",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "88f8d1a2c66c",
+      "title": "금융당국, 판매수수료 추가 규제방안··· GA업계, ‘전방위로 강력 대응’",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73264",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "1cc967c42a4f",
+      "title": "▨보험GA 준법·내부통제 체크리스트 북▨-정보통신망을 통한 불법적인 접근 및 침해사고 방지",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73263",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "e5ef9982ada6",
+      "title": "GA, ‘연말을 이웃과 더 따뜻하게’",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73258",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "e6c785249155",
+      "title": "KFG, ‘단기납 종신보험 영업전략’ 교육",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73257",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "dbc9c78483d5",
+      "title": "한화생명금융서비스, ‘FP 성장프로그램 Vision 과정’",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73256",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "81b9b2ec1f3c",
+      "title": "DB생명, ‘백년친구 더블업 암치료 보장보험’ 치료·회복 집중 설계",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73253",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "86fa9c75748e",
+      "title": "특집-소비자보호인증설계사 '소비자보호 실천하는 전문가'",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73252",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "37cd952bd990",
+      "title": "생보 설계사 교육콘텐츠 활용 제고",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73248",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "3fa16f5254f6",
+      "title": "KB라이프, 자회사GA 설계사 지원 강화",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73246",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "2443f1a3b57e",
+      "title": "‘보장금액한도 산정 가이드라인’ 개정 건강보험 보장구조 개편 분주",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73245",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "17c99e263c19",
+      "title": "생명·손해보험협회, 자격시험 ‘정당하게’",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73243",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "03bea0a817b4",
+      "title": "하나손해보험, 장기 보장성상품 ‘우선’",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73241",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "1b3004157990",
+      "title": "▨본지·화재보험협회 공동기획-‘국민의 내일을 지키는 화재안전망’[2]",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73236",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "63af074791ba",
+      "title": "리스크관리학회, ‘도덕적 해이와 보험금 지급구조: 보험산업의 과제와 대응’ 세미나",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73235",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "7da877b34391",
+      "title": "보험계리사회, ‘CSM과 K-ICS 관리’ 교육",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73233",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "39ff5efec003",
+      "title": "보험연수원, ‘보험약관을 활용한 성공적인 보험계약 클로징’ 교육",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73232",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "884ec3bcf4af",
+      "title": "교보교육재단, ‘제25기 교보생명 희망다솜 장학생’ 선발",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73231",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "fed3b4f7160d",
+      "title": "운전자보험 변호사선임 현물급부 ‘가입자 호응’ 제휴법인 확대",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73229",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "cc55cb777bc7",
+      "title": "피플-김용태 보험GA협회 회장",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73227",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "234121524f52",
+      "title": "실손의료보험 30년, 의료비 증가·과잉진료에 지속가능성 과제",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94223",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "f2fcd382c542",
+      "title": "[금융이슈 Summary] 기본자본비율 규제 앞둔 보험사 ‘무상감자’ 결정",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94214",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "8e9dbb60dacf",
+      "title": "메리츠화재, 장기인보험 시장 역성장에도 신계약 확대",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94208",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "2d7720da3523",
+      "title": "못 찾아간 퇴직연금 1710억원… 온라인 조회·청구 안내 확대",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94206",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "11fe4f52f3c6",
+      "title": "“암 앓았어도 뇌·심장 보장”, 보험업계 ‘분리심사’ 확산",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94198",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "9f2d566a53fe",
+      "title": "中 상하이, 과학기술보험 상품 126종 공개",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94190",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "e2779050d484",
+      "title": "중국인민재산보험, 상업용 위성 궤도운용보험 첫선",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94189",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "3610ba38faf8",
+      "title": "중국 혜민보험, 보장 확대·보험료 차등화로 지속가능성 모색",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94188",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "19dfdd8c9a2f",
+      "title": "‘MS 365’ 서비스 장애로 보험손실 최대 5억 달러 전망",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94187",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "16c9fccbb526",
+      "title": "아시아 보험가입자 78% “고액 치료비 부담 감당 어려워”",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94185",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "1540292e56d9",
+      "title": "일본 9대 생명보험사 환헤지 비율 역대 최저… 엔화 약세 압력 확대 우려",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94184",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "8b2a6865da36",
+      "title": "유튜브 보험 영업광고도 금소법 적용… 소비자보호 책임 확인",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94175",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "80e932d9394e",
+      "title": "‘돌봄 부담’ 여전, 장기요양 보완하는 민간보험",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94172",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "c76c54248686",
+      "title": "[이은옥의 보험 읽어주는 사람] 아이가 성인이 되면 보험도 점검해야 한다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94169",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "104b24b13876",
+      "title": "제도 정착하기 전 또 규제… GA 업계 “시장 혼란 가중”",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94154",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "5fe4c7eb8f2c",
+      "title": "일본 사이버 공격 확산… 위탁업체발 보험사 정보유출 잇따라",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94132",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "id": "9e99cb61102a",
+      "title": "일본보험업계, 고객 중심으로 사업모델 전환 과제",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94131",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    }
+  ],
+  "report": {
+    "version": 1,
+    "title": "보험영업 주간 리포트",
+    "executive_summary": [
+      {
+        "text": "이번 주 보험영업에서 우선 점검할 쟁점은 모집 품질과 사후관리 책임 · 판매 성장과 자본 부담의 균형 · 노후소득 설계와 비교 기준입니다. 아래 분석은 해당 기간에 확인된 보도와 원문 근거를 묶어 정리했습니다.",
+        "source_ids": [],
+        "kind": "overview"
+      },
+      {
+        "text": "‘▨보험GA 준법·내부통제 체크리스트 북▨-정보통신망을 통한 불법적인 접근 및 침해사고 방지’라는 내용이 보도됐습니다. 모집 품질 이슈는 신계약 규모와 함께 설명·계약관리 과정도 성과로 관리해야 한다는 점을 보여줍니다. 판매 이후의 민원·해지 부담까지 연결해 볼 필요가 있습니다.",
+        "source_ids": [
+          "1cc967c42a4f"
+        ],
+        "kind": "fact_and_interpretation"
+      },
+      {
+        "text": "보험계리사회는 오는 21~22일 ‘CSM과 K-ICS 관리’ 교육을 진행한다. 계리적 가정 변경과 예실차 등이 CSM과 보험손익, K-ICS 비율에 미치는 영향을 분석하고 효율적인 수익성 및 자본관리 방안을 수립할 수 있도록 실무 역량을 높이는 데 중점을 둔다. 자본·건전성 지표는 판매 성장과 다른 방향으로 움직일 수 있습니다. 단기 판매 확대를 평가할 때 장기 보장 부담과 자본 관리의 맥락도 함께 읽어야 합니다.",
+        "source_ids": [
+          "7da877b34391"
+        ],
+        "kind": "fact_and_interpretation"
+      },
+      {
+        "text": "‘성공적 영업위한 고객관리시장 확대-연금보험의 진화’라는 내용이 보도됐습니다. 연금 관련 경쟁은 연금액뿐 아니라 준비 시점과 수령 조건을 함께 설명할 때 상담 가치로 이어집니다. 서로 다른 조건의 수치를 그대로 비교하면 고객 판단이 어려워질 수 있습니다.",
+        "source_ids": [
+          "69a40b167ca2"
+        ],
+        "kind": "fact_and_interpretation"
+      }
+    ],
+    "sections": [
+      {
+        "id": "control",
+        "title": "소비자보호·내부통제",
+        "article_count": 4,
+        "angle": "모집 품질과 사후관리 책임 · 교육 참여와 현장 실행의 연결",
+        "developments": [
+          {
+            "text": "‘▨보험GA 준법·내부통제 체크리스트 북▨-정보통신망을 통한 불법적인 접근 및 침해사고 방지’라는 내용이 보도됐습니다.",
+            "source_ids": [
+              "1cc967c42a4f"
+            ],
+            "kind": "fact"
+          },
+          {
+            "text": "▲ 금융감독원이 오는 15일까지 겨울방학 금융과목 교사 연수 프로그램 신청을 받는다고 7일 밝혔다. 금감원은 올해 고등학교 선택 과목으로 신설된...",
+            "source_ids": [
+              "41747b0d30a9"
+            ],
+            "kind": "fact"
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "모집 품질 이슈는 신계약 규모와 함께 설명·계약관리 과정도 성과로 관리해야 한다는 점을 보여줍니다. 판매 이후의 민원·해지 부담까지 연결해 볼 필요가 있습니다.",
+            "source_ids": [
+              "1cc967c42a4f"
+            ],
+            "kind": "interpretation"
+          },
+          {
+            "text": "교육의 효과는 참석 인원보다 실제 상담·활동의 변화로 확인해야 합니다. 제도·상품 지식이 현장 설명과 고객관리 행동으로 이어지는지가 핵심입니다.",
+            "source_ids": [
+              "41747b0d30a9"
+            ],
+            "kind": "interpretation"
+          }
+        ],
+        "actions": [
+          {
+            "owner": "준법·지점 관리자",
+            "task": "반복되는 설명 오류와 민원 유형을 교육 사례로 바꾸고, 청약 이후 고객 확인·담당자 지정·유지관리 절차의 이행 여부를 확인하세요.",
+            "metrics": [
+              "민원 유형",
+              "조기 해지",
+              "담당자 지정률",
+              "교육 후 오류 재발"
+            ],
+            "source_ids": [
+              "1cc967c42a4f"
+            ]
+          },
+          {
+            "owner": "영업교육·지점 관리자",
+            "task": "교육 주제별로 상담 사례와 확인 문항을 만들고, 교육 전후 가동인원·상담 건수·반복 오류를 같은 기준으로 비교하세요.",
+            "metrics": [
+              "교육 전후 가동",
+              "상담 건수",
+              "설명 오류",
+              "고객관리 이행"
+            ],
+            "source_ids": [
+              "41747b0d30a9"
+            ]
+          }
+        ],
+        "references": [
+          {
+            "id": "1cc967c42a4f",
+            "title": "▨보험GA 준법·내부통제 체크리스트 북▨-정보통신망을 통한 불법적인 접근 및 침해사고 방지",
+            "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73263",
+            "source": "보험신보",
+            "published_at": "2026-12-07T00:00:00+09:00"
+          },
+          {
+            "id": "41747b0d30a9",
+            "title": "[게시판] 금감원, 겨울방학 금융과목 교사 연수…15일까지 신청",
+            "url": "https://www.yna.co.kr/view/AKR20261206025300002",
+            "source": "연합뉴스",
+            "published_at": "2026-12-07T06:00:10+09:00"
+          }
+        ]
+      },
+      {
+        "id": "results",
+        "title": "보험사 실적·건전성",
+        "article_count": 2,
+        "angle": "판매 성장과 자본 부담의 균형",
+        "developments": [
+          {
+            "text": "보험계리사회는 오는 21~22일 ‘CSM과 K-ICS 관리’ 교육을 진행한다. 계리적 가정 변경과 예실차 등이 CSM과 보험손익, K-ICS 비율에 미치는 영향을 분석하고 효율적인 수익성 및 자본관리 방안을 수립할 수 있도록 실무 역량을 높이는 데 중점을 둔다.",
+            "source_ids": [
+              "7da877b34391"
+            ],
+            "kind": "fact"
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "자본·건전성 지표는 판매 성장과 다른 방향으로 움직일 수 있습니다. 단기 판매 확대를 평가할 때 장기 보장 부담과 자본 관리의 맥락도 함께 읽어야 합니다.",
+            "source_ids": [
+              "7da877b34391"
+            ],
+            "kind": "interpretation"
+          }
+        ],
+        "actions": [
+          {
+            "owner": "영업기획·경영분석 담당",
+            "task": "공시 기준과 연결·별도 범위를 맞춰 순이익·CSM·지급여력 지표를 함께 보고, 상품·영업전략 변화의 배경을 교육 자료에 반영하세요.",
+            "metrics": [
+              "지급여력 지표",
+              "CSM",
+              "순이익",
+              "공시 기준 범위"
+            ],
+            "source_ids": [
+              "7da877b34391"
+            ]
+          }
+        ],
+        "references": [
+          {
+            "id": "7da877b34391",
+            "title": "보험계리사회, ‘CSM과 K-ICS 관리’ 교육",
+            "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73233",
+            "source": "보험신보",
+            "published_at": "2026-12-07T00:00:00+09:00"
+          }
+        ]
+      },
+      {
+        "id": "product",
+        "title": "종신·연금·상품 경쟁",
+        "article_count": 9,
+        "angle": "노후소득 설계와 비교 기준 · 상품 차별화와 고객 적합성",
+        "developments": [
+          {
+            "text": "‘성공적 영업위한 고객관리시장 확대-연금보험의 진화’라는 내용이 보도됐습니다.",
+            "source_ids": [
+              "69a40b167ca2"
+            ],
+            "kind": "fact"
+          },
+          {
+            "text": "‘DB생명, ‘백년친구 더블업 암치료 보장보험’ 치료·회복 집중 설계’라는 내용이 보도됐습니다.",
+            "source_ids": [
+              "81b9b2ec1f3c"
+            ],
+            "kind": "fact"
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "연금 관련 경쟁은 연금액뿐 아니라 준비 시점과 수령 조건을 함께 설명할 때 상담 가치로 이어집니다. 서로 다른 조건의 수치를 그대로 비교하면 고객 판단이 어려워질 수 있습니다.",
+            "source_ids": [
+              "69a40b167ca2"
+            ],
+            "kind": "interpretation"
+          },
+          {
+            "text": "신상품의 차별점은 고객의 보장 공백과 연결될 때 상담 근거가 됩니다. 보장 확대나 가입 조건의 차이가 어떤 고객에게 유효한지 구체화할 필요가 있습니다.",
+            "source_ids": [
+              "81b9b2ec1f3c"
+            ],
+            "kind": "interpretation"
+          }
+        ],
+        "actions": [
+          {
+            "owner": "상품교육·상담 담당",
+            "task": "가입 나이·납입 기간·개시 나이·보증 조건을 맞춘 비교표를 만들고, 중도 활용 여부에 따른 수령 구조도 함께 설명하세요.",
+            "metrics": [
+              "동일 조건 비교",
+              "개시 시점",
+              "보증 조건",
+              "상담 후 전환"
+            ],
+            "source_ids": [
+              "69a40b167ca2"
+            ]
+          },
+          {
+            "owner": "상품교육·상담 담당",
+            "task": "기사의 차별점을 대상 고객·가입 조건·보장 범위·제한 사항으로 나눠 비교하고, 기존 상품과 달라진 설명 포인트를 정리하세요.",
+            "metrics": [
+              "고객군별 상담",
+              "가입 조건",
+              "보장·제한 사항",
+              "상담 후 전환"
+            ],
+            "source_ids": [
+              "81b9b2ec1f3c"
+            ]
+          }
+        ],
+        "references": [
+          {
+            "id": "69a40b167ca2",
+            "title": "성공적 영업위한 고객관리시장 확대-연금보험의 진화",
+            "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73267",
+            "source": "보험신보",
+            "published_at": "2026-12-07T00:00:00+09:00"
+          },
+          {
+            "id": "81b9b2ec1f3c",
+            "title": "DB생명, ‘백년친구 더블업 암치료 보장보험’ 치료·회복 집중 설계",
+            "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73253",
+            "source": "보험신보",
+            "published_at": "2026-12-07T00:00:00+09:00"
+          }
+        ]
+      },
+      {
+        "id": "channel",
+        "title": "GA·설계사·영업조직",
+        "article_count": 5,
+        "angle": "교육 참여와 현장 실행의 연결 · 시장 변화의 현장 적용",
+        "developments": [
+          {
+            "text": "‘생보 설계사 교육콘텐츠 활용 제고’라는 내용이 보도됐습니다.",
+            "source_ids": [
+              "37cd952bd990"
+            ],
+            "kind": "fact"
+          },
+          {
+            "text": "법인보험대리점(GA) 업계가 금융당국의 잇따른 판매수수료 규제와 제도 개편에 반발하고 있다. 올해 7월 GA 소속 설계사에게 1200%룰(Rule)이 확대 적용된 데 이어 2027년 1월부터 판매수수료 분급제가 시행될 예정이다.",
+            "source_ids": [
+              "104b24b13876"
+            ],
+            "kind": "fact"
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "교육의 효과는 참석 인원보다 실제 상담·활동의 변화로 확인해야 합니다. 제도·상품 지식이 현장 설명과 고객관리 행동으로 이어지는지가 핵심입니다.",
+            "source_ids": [
+              "37cd952bd990"
+            ],
+            "kind": "interpretation"
+          },
+          {
+            "text": "이 보도의 현장 의미는 실제로 달라지는 고객 접점과 운영 조건을 확인해야 판단할 수 있습니다.",
+            "source_ids": [
+              "104b24b13876"
+            ],
+            "kind": "interpretation"
+          }
+        ],
+        "actions": [
+          {
+            "owner": "영업교육·지점 관리자",
+            "task": "교육 주제별로 상담 사례와 확인 문항을 만들고, 교육 전후 가동인원·상담 건수·반복 오류를 같은 기준으로 비교하세요.",
+            "metrics": [
+              "교육 전후 가동",
+              "상담 건수",
+              "설명 오류",
+              "고객관리 이행"
+            ],
+            "source_ids": [
+              "37cd952bd990"
+            ]
+          },
+          {
+            "owner": "영업관리 담당",
+            "task": "원문에서 변화 주체와 적용 범위를 확인하고, 담당 채널의 상담·계약관리 과정 중 바뀌는 항목을 정리하세요.",
+            "metrics": [
+              "변경 항목",
+              "대상 고객",
+              "후속 발표"
+            ],
+            "source_ids": [
+              "104b24b13876"
+            ]
+          }
+        ],
+        "references": [
+          {
+            "id": "37cd952bd990",
+            "title": "생보 설계사 교육콘텐츠 활용 제고",
+            "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73248",
+            "source": "보험신보",
+            "published_at": "2026-12-07T00:00:00+09:00"
+          },
+          {
+            "id": "104b24b13876",
+            "title": "제도 정착하기 전 또 규제… GA 업계 “시장 혼란 가중”",
+            "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94154",
+            "source": "한국보험신문",
+            "published_at": "2026-12-07T00:00:00+09:00"
+          }
+        ]
+      },
+      {
+        "id": "strategy",
+        "title": "보험사·시장 동향",
+        "article_count": 19,
+        "angle": "교육 참여와 현장 실행의 연결 · 시장 변화의 현장 적용",
+        "developments": [
+          {
+            "text": "교보교육재단은 오는 2027년 1월3일까지 ‘2027학년도 제25기 교보생명 희망다솜 장학생’을 모집한다. 최대 8학기 동안 학기당 200만원의 생활비를 지원하며 성적 우수자에는 50만~80만원의 장학금을 추가 지급한다.",
+            "source_ids": [
+              "884ec3bcf4af"
+            ],
+            "kind": "fact"
+          },
+          {
+            "text": "생명·손해보험협회가 AI 및 디지털기기 등을 이용한 시험 부정행위를 막기 위해 다각적인 조치를 마련하고 있다. 세부 내용은 이달부터 ▲보험설계사 등록자격시험 응시자는 개인 필기구를 사용할 수 없으며 시험장에서 지급하는 컴퓨터용 사인펜과 볼펜만 사용해야 한다 ▲변액보험 판매자격시험 중 지필시험(PBT) 응시자는 시험 시작 전 촬영 방지용 1회용 앞치마를 착용해야 한다 등이다.",
+            "source_ids": [
+              "17c99e263c19"
+            ],
+            "kind": "fact"
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "교육의 효과는 참석 인원보다 실제 상담·활동의 변화로 확인해야 합니다. 제도·상품 지식이 현장 설명과 고객관리 행동으로 이어지는지가 핵심입니다.",
+            "source_ids": [
+              "884ec3bcf4af"
+            ],
+            "kind": "interpretation"
+          },
+          {
+            "text": "이 보도의 현장 의미는 실제로 달라지는 고객 접점과 운영 조건을 확인해야 판단할 수 있습니다.",
+            "source_ids": [
+              "17c99e263c19"
+            ],
+            "kind": "interpretation"
+          }
+        ],
+        "actions": [
+          {
+            "owner": "영업교육·지점 관리자",
+            "task": "교육 주제별로 상담 사례와 확인 문항을 만들고, 교육 전후 가동인원·상담 건수·반복 오류를 같은 기준으로 비교하세요.",
+            "metrics": [
+              "교육 전후 가동",
+              "상담 건수",
+              "설명 오류",
+              "고객관리 이행"
+            ],
+            "source_ids": [
+              "884ec3bcf4af"
+            ]
+          },
+          {
+            "owner": "영업관리 담당",
+            "task": "원문에서 변화 주체와 적용 범위를 확인하고, 담당 채널의 상담·계약관리 과정 중 바뀌는 항목을 정리하세요.",
+            "metrics": [
+              "변경 항목",
+              "대상 고객",
+              "후속 발표"
+            ],
+            "source_ids": [
+              "17c99e263c19"
+            ]
+          }
+        ],
+        "references": [
+          {
+            "id": "884ec3bcf4af",
+            "title": "교보교육재단, ‘제25기 교보생명 희망다솜 장학생’ 선발",
+            "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73231",
+            "source": "보험신보",
+            "published_at": "2026-12-07T00:00:00+09:00"
+          },
+          {
+            "id": "17c99e263c19",
+            "title": "생명·손해보험협회, 자격시험 ‘정당하게’",
+            "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73243",
+            "source": "보험신보",
+            "published_at": "2026-12-07T00:00:00+09:00"
+          }
+        ]
+      },
+      {
+        "id": "fees",
+        "title": "수수료·제도 변화",
+        "article_count": 1,
+        "angle": "시장 변화의 현장 적용",
+        "developments": [
+          {
+            "text": "‘금융당국, 판매수수료 추가 규제방안··· GA업계, ‘전방위로 강력 대응’’라는 내용이 보도됐습니다.",
+            "source_ids": [
+              "88f8d1a2c66c"
+            ],
+            "kind": "fact"
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "이 보도의 현장 의미는 실제로 달라지는 고객 접점과 운영 조건을 확인해야 판단할 수 있습니다.",
+            "source_ids": [
+              "88f8d1a2c66c"
+            ],
+            "kind": "interpretation"
+          }
+        ],
+        "actions": [
+          {
+            "owner": "영업관리 담당",
+            "task": "원문에서 변화 주체와 적용 범위를 확인하고, 담당 채널의 상담·계약관리 과정 중 바뀌는 항목을 정리하세요.",
+            "metrics": [
+              "변경 항목",
+              "대상 고객",
+              "후속 발표"
+            ],
+            "source_ids": [
+              "88f8d1a2c66c"
+            ]
+          }
+        ],
+        "references": [
+          {
+            "id": "88f8d1a2c66c",
+            "title": "금융당국, 판매수수료 추가 규제방안··· GA업계, ‘전방위로 강력 대응’",
+            "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73264",
+            "source": "보험신보",
+            "published_at": "2026-12-07T00:00:00+09:00"
+          }
+        ]
+      }
+    ],
+    "management": [
+      {
+        "title": "모집 품질과 사후관리 책임",
+        "text": "모집 품질 이슈는 신계약 규모와 함께 설명·계약관리 과정도 성과로 관리해야 한다는 점을 보여줍니다. 판매 이후의 민원·해지 부담까지 연결해 볼 필요가 있습니다. 반복되는 설명 오류와 민원 유형을 교육 사례로 바꾸고, 청약 이후 고객 확인·담당자 지정·유지관리 절차의 이행 여부를 확인하세요.",
+        "source_ids": [
+          "1cc967c42a4f"
+        ],
+        "kind": "interpretation"
+      },
+      {
+        "title": "판매 성장과 자본 부담의 균형",
+        "text": "자본·건전성 지표는 판매 성장과 다른 방향으로 움직일 수 있습니다. 단기 판매 확대를 평가할 때 장기 보장 부담과 자본 관리의 맥락도 함께 읽어야 합니다. 공시 기준과 연결·별도 범위를 맞춰 순이익·CSM·지급여력 지표를 함께 보고, 상품·영업전략 변화의 배경을 교육 자료에 반영하세요.",
+        "source_ids": [
+          "7da877b34391"
+        ],
+        "kind": "interpretation"
+      }
+    ],
+    "agenda": [
+      {
+        "issue": "모집 품질과 사후관리 책임",
+        "owner": "준법·지점 관리자",
+        "task": "반복되는 설명 오류와 민원 유형을 교육 사례로 바꾸고, 청약 이후 고객 확인·담당자 지정·유지관리 절차의 이행 여부를 확인하세요.",
+        "watch": "동일한 모집 오류와 민원의 반복 여부",
+        "metrics": [
+          "민원 유형",
+          "조기 해지",
+          "담당자 지정률",
+          "교육 후 오류 재발"
+        ],
+        "source_ids": [
+          "1cc967c42a4f"
+        ]
+      },
+      {
+        "issue": "판매 성장과 자본 부담의 균형",
+        "owner": "영업기획·경영분석 담당",
+        "task": "공시 기준과 연결·별도 범위를 맞춰 순이익·CSM·지급여력 지표를 함께 보고, 상품·영업전략 변화의 배경을 교육 자료에 반영하세요.",
+        "watch": "자본 지표의 공시 기준과 보완 계획",
+        "metrics": [
+          "지급여력 지표",
+          "CSM",
+          "순이익",
+          "공시 기준 범위"
+        ],
+        "source_ids": [
+          "7da877b34391"
+        ]
+      },
+      {
+        "issue": "노후소득 설계와 비교 기준",
+        "owner": "상품교육·상담 담당",
+        "task": "가입 나이·납입 기간·개시 나이·보증 조건을 맞춘 비교표를 만들고, 중도 활용 여부에 따른 수령 구조도 함께 설명하세요.",
+        "watch": "노후소득 기능의 조건과 고객군별 상담 반응",
+        "metrics": [
+          "동일 조건 비교",
+          "개시 시점",
+          "보증 조건",
+          "상담 후 전환"
+        ],
+        "source_ids": [
+          "69a40b167ca2"
+        ]
+      },
+      {
+        "issue": "상품 차별화와 고객 적합성",
+        "owner": "상품교육·상담 담당",
+        "task": "기사의 차별점을 대상 고객·가입 조건·보장 범위·제한 사항으로 나눠 비교하고, 기존 상품과 달라진 설명 포인트를 정리하세요.",
+        "watch": "보장 차별점과 실제 가입·유지 조건",
+        "metrics": [
+          "고객군별 상담",
+          "가입 조건",
+          "보장·제한 사항",
+          "상담 후 전환"
+        ],
+        "source_ids": [
+          "81b9b2ec1f3c"
+        ]
+      }
+    ],
+    "timeline": [],
+    "continuity": [
+      "모집 품질과 사후관리 책임",
+      "판매 성장과 자본 부담의 균형",
+      "노후소득 설계와 비교 기준"
+    ],
+    "references": [
+      {
+        "id": "1cc967c42a4f",
+        "title": "▨보험GA 준법·내부통제 체크리스트 북▨-정보통신망을 통한 불법적인 접근 및 침해사고 방지",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73263",
+        "source": "보험신보",
+        "published_at": "2026-12-07T00:00:00+09:00"
+      },
+      {
+        "id": "7da877b34391",
+        "title": "보험계리사회, ‘CSM과 K-ICS 관리’ 교육",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73233",
+        "source": "보험신보",
+        "published_at": "2026-12-07T00:00:00+09:00"
+      },
+      {
+        "id": "69a40b167ca2",
+        "title": "성공적 영업위한 고객관리시장 확대-연금보험의 진화",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73267",
+        "source": "보험신보",
+        "published_at": "2026-12-07T00:00:00+09:00"
+      },
+      {
+        "id": "88f8d1a2c66c",
+        "title": "금융당국, 판매수수료 추가 규제방안··· GA업계, ‘전방위로 강력 대응’",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73264",
+        "source": "보험신보",
+        "published_at": "2026-12-07T00:00:00+09:00"
+      },
+      {
+        "id": "41747b0d30a9",
+        "title": "[게시판] 금감원, 겨울방학 금융과목 교사 연수…15일까지 신청",
+        "url": "https://www.yna.co.kr/view/AKR20261206025300002",
+        "source": "연합뉴스",
+        "published_at": "2026-12-07T06:00:10+09:00"
+      },
+      {
+        "id": "37cd952bd990",
+        "title": "생보 설계사 교육콘텐츠 활용 제고",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73248",
+        "source": "보험신보",
+        "published_at": "2026-12-07T00:00:00+09:00"
+      },
+      {
+        "id": "104b24b13876",
+        "title": "제도 정착하기 전 또 규제… GA 업계 “시장 혼란 가중”",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94154",
+        "source": "한국보험신문",
+        "published_at": "2026-12-07T00:00:00+09:00"
+      },
+      {
+        "id": "81b9b2ec1f3c",
+        "title": "DB생명, ‘백년친구 더블업 암치료 보장보험’ 치료·회복 집중 설계",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73253",
+        "source": "보험신보",
+        "published_at": "2026-12-07T00:00:00+09:00"
+      },
+      {
+        "id": "884ec3bcf4af",
+        "title": "교보교육재단, ‘제25기 교보생명 희망다솜 장학생’ 선발",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73231",
+        "source": "보험신보",
+        "published_at": "2026-12-07T00:00:00+09:00"
+      },
+      {
+        "id": "17c99e263c19",
+        "title": "생명·손해보험협회, 자격시험 ‘정당하게’",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73243",
+        "source": "보험신보",
+        "published_at": "2026-12-07T00:00:00+09:00"
+      },
+      {
+        "id": "fed3b4f7160d",
+        "title": "운전자보험 변호사선임 현물급부 ‘가입자 호응’ 제휴법인 확대",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73229",
+        "source": "보험신보",
+        "published_at": "2026-12-07T00:00:00+09:00"
+      }
+    ]
+  }
+}
