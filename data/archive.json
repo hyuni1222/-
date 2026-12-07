@@ -1,11 +1,19 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "5세대 실손·GA 수수료 규제·M&A···보험업계, 내실 다지기 분주",
+    "count": 5,
+    "file": "data/editions/2026-12-08.json",
+    "backfilled": false,
+    "collected_at": "2026-12-08T08:46:21+09:00"
+  },
+  {
     "date": "2026-12-07",
-    "title": "수수료 분급제 시행 한 달 앞두고 '보험설계사 권익보호' 국민청원…‘제도 전면 재검토’ 요구",
+    "title": "5세대 실손·GA 수수료 규제·M&A···보험업계, 내실 다지기 분주",
     "count": 5,
     "file": "data/editions/2026-12-07.json",
-    "backfilled": false,
-    "collected_at": "2026-12-07T08:31:26+09:00"
+    "backfilled": true,
+    "collected_at": "2026-12-08T08:46:10+09:00"
   },
   {
     "date": "2026-12-06",

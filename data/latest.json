@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "summary_version": 2,
-  "updated_at": "2026-12-07T08:31:26+09:00",
-  "title": "수수료 분급제 시행 한 달 앞두고 '보험설계사 권익보호' 국민청원…‘제도 전면 재검토’ 요구",
+  "updated_at": "2026-12-08T08:46:21+09:00",
+  "title": "5세대 실손·GA 수수료 규제·M&A···보험업계, 내실 다지기 분주",
   "demo": false,
   "mode": "rss",
   "sources": [
@@ -18,6 +18,24 @@
   "warnings": [],
   "articles": [
     {
+      "title": "5세대 실손·GA 수수료 규제·M&A···보험업계, 내실 다지기 분주",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645152",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-07T16:17:57+00:00",
+      "source_group": "general",
+      "id": "0cf47d62171a",
+      "category": "제도·정책",
+      "summary_parts": {
+        "intro": "올해 보험업계는 실손보험 개편과 GA 수수료 규제, 보험사 M&A로 영업환경과 사업구조가 바뀌었다.",
+        "body": "외형 확대와 사업 재편이 이어졌지만 순이익 감소와 건전성 악화, 개인정보 유출은 풀어야 할 과제로 남았다.",
+        "conclusion": "RSS에서 확인되는 내용은 위와 같으며, 추가 영향은 원문 확인이 필요합니다."
+      },
+      "summary": "올해 보험업계는 실손보험 개편과 GA 수수료 규제, 보험사 M&A로 영업환경과 사업구조가 바뀌었다.",
+      "source_digest": "6ae2c3fd2105821a",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
       "title": "수수료 분급제 시행 한 달 앞두고 '보험설계사 권익보호' 국민청원…‘제도 전면 재검토’ 요구",
       "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34256",
       "source": "보험저널",
@@ -32,24 +50,6 @@
       },
       "summary": "보험 판매수수료 분급제 시행을 한 달 앞두고 제도의 전면 재검토와 보험설계사의 권익 보호를 요구하는 국민동의청원이 등장했다.",
       "source_digest": "55e640845fcbf957",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "금융당국, 판매수수료 추가 규제방안··· GA업계, ‘전방위로 강력 대응’",
-      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73264",
-      "source": "보험신보",
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "source_group": "specialist",
-      "id": "88f8d1a2c66c",
-      "category": "제도·정책",
-      "summary_parts": {
-        "intro": "GA업계가 지급한도를 낮추는 등 금융당국이 최근 내놓은 판매수수료 추가 규제방안을 두고 강하게 반발하고 있다.",
-        "body": "이미 1200%룰을 GA까지 확대 적용한 데 이어 분급수수료제도 시행도 앞두고 있어 소득 공백이 우려되는 상황인데 판매수수료 지급 재원까지 축소하는 것은 너무 과도하다는 것이다.",
-        "conclusion": "이에 따라 비상대책위원회를 재구성하고 규제개혁위원회 민원 접수, 헌법소원, 대통령실과 국회 청원은 물론 대규모 집회까지 추진하는 등 제도적·사법적 대응과 집단행동을 병행한다는 방침이다."
-      },
-      "summary": "GA업계가 지급한도를 낮추는 등 금융당국이 최근 내놓은 판매수수료 추가 규제방안을 두고 강하게 반발하고 있다.",
-      "source_digest": "8797a07fa3fee2b5",
       "summary_kind": "rss",
       "implication": ""
     },
@@ -72,38 +72,38 @@
       "implication": ""
     },
     {
-      "title": "업계 최초 ‘소비자보호인증설계사’ 70명 첫 배출…보험GA협회·손해사정사회, 제2기 개강",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34227",
-      "source": "보험저널",
-      "published_at": "2026-12-02T15:08:05+00:00",
+      "title": "KB라이프, 자회사GA 설계사 지원 강화",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73246",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+00:00",
       "source_group": "specialist",
-      "id": "8cf3a7048f07",
+      "id": "3fa16f5254f6",
       "category": "채널",
       "summary_parts": {
-        "intro": "한국보험대리점협회(회장 김용태, 이하 보험GA협회)와 한국손해사정사회(회장 민병진, 이하 손해사정사회)가 업계 최초로 ‘소비자보호인증설계사’ 제1기 인증자 70명을 최종 배출했다.",
-        "body": "양 기관은 2일 서울 광화문 GA 인재개발센터에서 제1기 인증서 수여식을 열고 곧바로 제2기 정규교육과정을 개강했다.",
-        "conclusion": "소비자보호인증설계사는 보험계약 체결부터 유지·관리, 보험금 청구에 필요한 안내와 지원까지 보험계약 전 과정에서 소비자 권익을 보호하는 책임성과 전문성을 갖춘 설계사를 육성·인증하는 제도다."
+        "intro": "KB라이프가 최근 영업지원시스템 ‘LAS’를 개편했다.",
+        "body": "자회사 GA KB라이프파트너스 소속 보험설계사의 고객 유지관리 업무 지원하기 위해서다.",
+        "conclusion": "설계사가 고객에 모바일 URL을 발송하면 고객이 이를 통해 보험금 청구에 필요한 정보를 입력하고 증빙서류를 첨부하는 등 필요한 업무를 진행하는 방식이다."
       },
-      "summary": "한국보험대리점협회(회장 김용태, 이하 보험GA협회)와 한국손해사정사회(회장 민병진, 이하 손해사정사회)가 업계 최초로 ‘소비자보호인증설계사’ 제1기 인증자 70명을 최종 배출했다.",
-      "source_digest": "a433a5cc770f0f35",
+      "summary": "KB라이프가 최근 영업지원시스템 ‘LAS’를 개편했다.",
+      "source_digest": "6c31280397ad737d",
       "summary_kind": "rss",
       "implication": ""
     },
     {
-      "title": "'즉시연금' 분쟁 마무리…생보사 370억 보상·300억 기금조성",
-      "url": "https://www.yna.co.kr/view/AKR20261204169200002",
-      "source": "연합뉴스",
-      "published_at": "2026-12-04T19:41:03+09:00",
-      "source_group": "general",
-      "id": "ee554ec9200f",
-      "category": "상품",
+      "title": "일본 9대 생명보험사 환헤지 비율 역대 최저… 엔화 약세 압력 확대 우려",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94184",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "source_group": "specialist",
+      "id": "1540292e56d9",
+      "category": "영업전략",
       "summary_parts": {
-        "intro": "(서울=연합뉴스) 강수련 기자 = 생명보험사의 '즉시연금보험' 분쟁이 소비자에게 370억원을 자율적으로 돌려주고, 상생기금 300억원을 조성하는...",
-        "body": "RSS에서 확인할 수 있는 추가 근거가 부족합니다.",
-        "conclusion": "세부 내용과 후속 전망은 기사 원문에서 확인하세요."
+        "intro": "일본 주요 생명보험사들이 해외자산에 대한 환헤지 비율을 역대 최저 수준으로 낮춘 것으로 나타났다.",
+        "body": "블룸버그는 일본 9대 생보사의 실적 자료를 분석한 결과, 올해 9월 말 기준 해외자산에 대한 환헤지 비율이 43.3%로 집계됐다고 전했다.",
+        "conclusion": "국제유가 상승과 미국과의 금리 격차 등으로 엔화 약세가 지속되는 가운데 생보사들의 환헤지 축소가 일본 당국의 엔화 가치 방어에도 부담으로 작용할 수 있다는 분석이 나온다."
       },
-      "summary": "(서울=연합뉴스) 강수련 기자 = 생명보험사의 '즉시연금보험' 분쟁이 소비자에게 370억원을 자율적으로 돌려주고, 상생기금 300억원을 조성하는...",
-      "source_digest": "bcdab170a032219d",
+      "summary": "일본 주요 생명보험사들이 해외자산에 대한 환헤지 비율을 역대 최저 수준으로 낮춘 것으로 나타났다.",
+      "source_digest": "f1358134468ac7ff",
       "summary_kind": "rss",
       "implication": ""
     }

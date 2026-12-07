@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-08",
+  "summary_version": 2,
+  "updated_at": "2026-12-08T08:46:21+09:00",
+  "title": "5세대 실손·GA 수수료 규제·M&A···보험업계, 내실 다지기 분주",
+  "demo": false,
+  "mode": "rss",
+  "sources": [
+    "뉴시스",
+    "매일경제",
+    "보험신보",
+    "보험저널",
+    "서울파이낸스",
+    "서울파이낸스",
+    "연합뉴스",
+    "한국보험신문"
+  ],
+  "warnings": [],
+  "articles": [
+    {
+      "title": "5세대 실손·GA 수수료 규제·M&A···보험업계, 내실 다지기 분주",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645152",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-07T16:17:57+00:00",
+      "source_group": "general",
+      "id": "0cf47d62171a",
+      "category": "제도·정책",
+      "summary_parts": {
+        "intro": "올해 보험업계는 실손보험 개편과 GA 수수료 규제, 보험사 M&A로 영업환경과 사업구조가 바뀌었다.",
+        "body": "외형 확대와 사업 재편이 이어졌지만 순이익 감소와 건전성 악화, 개인정보 유출은 풀어야 할 과제로 남았다.",
+        "conclusion": "RSS에서 확인되는 내용은 위와 같으며, 추가 영향은 원문 확인이 필요합니다."
+      },
+      "summary": "올해 보험업계는 실손보험 개편과 GA 수수료 규제, 보험사 M&A로 영업환경과 사업구조가 바뀌었다.",
+      "source_digest": "6ae2c3fd2105821a",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "수수료 분급제 시행 한 달 앞두고 '보험설계사 권익보호' 국민청원…‘제도 전면 재검토’ 요구",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34256",
+      "source": "보험저널",
+      "published_at": "2026-12-04T09:53:48+00:00",
+      "source_group": "specialist",
+      "id": "d9efa7432f0a",
+      "category": "제도·정책",
+      "summary_parts": {
+        "intro": "보험 판매수수료 분급제 시행을 한 달 앞두고 제도의 전면 재검토와 보험설계사의 권익 보호를 요구하는 국민동의청원이 등장했다.",
+        "body": "4일 오전 국회 전자청원시스템에 따르면 지난 2일 공개된 ‘전국 보험설계사 권익보호에 관한 청원’의 동의자 수는 3만3604명으로 집계됐다.",
+        "conclusion": "공개 사흘째 국회 회부 요건인 5만명의 67%를 확보했다."
+      },
+      "summary": "보험 판매수수료 분급제 시행을 한 달 앞두고 제도의 전면 재검토와 보험설계사의 권익 보호를 요구하는 국민동의청원이 등장했다.",
+      "source_digest": "55e640845fcbf957",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "▨보험GA 준법·내부통제 체크리스트 북▨-정보통신망을 통한 불법적인 접근 및 침해사고 방지",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73263",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "source_group": "specialist",
+      "id": "1cc967c42a4f",
+      "category": "채널",
+      "summary_parts": {
+        "intro": "보험대리점은 정보통신망을 통한 불법적인 접근 및 침해사고 방지를 위해 ▲개인정보처리시스템에 대한 접속 권한을 IP주소 등으로 제한 ▲개인정보처리시스템에 접속한 IP주소 등을 분석해 불법적인 개인정보 유출 시도 탐지 및…",
+        "body": "-개인정보취급자가 정보통신망을 통해 외부에서 개인정보처리시스템에 접속하려는 경우 가상사설망(VPN) 또는 전용선 등 안전한 접속 수단을 적용하거나 안전한 인증 수단을 적용해야 한다.",
+        "conclusion": "RSS에서 확인되는 내용은 위와 같으며, 추가 영향은 원문 확인이 필요합니다."
+      },
+      "summary": "보험대리점은 정보통신망을 통한 불법적인 접근 및 침해사고 방지를 위해 ▲개인정보처리시스템에 대한 접속 권한을 IP주소 등으로 제한 ▲개인정보처리시스템에 접속한 IP주소 등을 분석해 불법적인 개인정보 유출 시도 탐지 및…",
+      "source_digest": "8df2ed997110b415",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "KB라이프, 자회사GA 설계사 지원 강화",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73246",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "source_group": "specialist",
+      "id": "3fa16f5254f6",
+      "category": "채널",
+      "summary_parts": {
+        "intro": "KB라이프가 최근 영업지원시스템 ‘LAS’를 개편했다.",
+        "body": "자회사 GA KB라이프파트너스 소속 보험설계사의 고객 유지관리 업무 지원하기 위해서다.",
+        "conclusion": "설계사가 고객에 모바일 URL을 발송하면 고객이 이를 통해 보험금 청구에 필요한 정보를 입력하고 증빙서류를 첨부하는 등 필요한 업무를 진행하는 방식이다."
+      },
+      "summary": "KB라이프가 최근 영업지원시스템 ‘LAS’를 개편했다.",
+      "source_digest": "6c31280397ad737d",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "일본 9대 생명보험사 환헤지 비율 역대 최저… 엔화 약세 압력 확대 우려",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94184",
+      "source": "한국보험신문",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "source_group": "specialist",
+      "id": "1540292e56d9",
+      "category": "영업전략",
+      "summary_parts": {
+        "intro": "일본 주요 생명보험사들이 해외자산에 대한 환헤지 비율을 역대 최저 수준으로 낮춘 것으로 나타났다.",
+        "body": "블룸버그는 일본 9대 생보사의 실적 자료를 분석한 결과, 올해 9월 말 기준 해외자산에 대한 환헤지 비율이 43.3%로 집계됐다고 전했다.",
+        "conclusion": "국제유가 상승과 미국과의 금리 격차 등으로 엔화 약세가 지속되는 가운데 생보사들의 환헤지 축소가 일본 당국의 엔화 가치 방어에도 부담으로 작용할 수 있다는 분석이 나온다."
+      },
+      "summary": "일본 주요 생명보험사들이 해외자산에 대한 환헤지 비율을 역대 최저 수준으로 낮춘 것으로 나타났다.",
+      "source_digest": "f1358134468ac7ff",
+      "summary_kind": "rss",
+      "implication": ""
+    }
+  ]
+}
