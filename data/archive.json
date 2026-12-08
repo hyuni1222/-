@@ -1,11 +1,19 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "4년 분급 ‘수수료 규정’ 눈치싸움에 안갯속… 내놓는 보험사도, 기다리는 GA도 ‘속앓이’",
+    "count": 5,
+    "file": "data/editions/2026-12-09.json",
+    "backfilled": false,
+    "collected_at": "2026-12-09T08:47:22+09:00"
+  },
+  {
     "date": "2026-12-08",
-    "title": "5세대 실손·GA 수수료 규제·M&A···보험업계, 내실 다지기 분주",
+    "title": "4년 분급 ‘수수료 규정’ 눈치싸움에 안갯속… 내놓는 보험사도, 기다리는 GA도 ‘속앓이’",
     "count": 5,
     "file": "data/editions/2026-12-08.json",
-    "backfilled": false,
-    "collected_at": "2026-12-08T08:46:21+09:00"
+    "backfilled": true,
+    "collected_at": "2026-12-09T08:47:10+09:00"
   },
   {
     "date": "2026-12-07",
