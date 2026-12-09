@@ -1,11 +1,19 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "유동수 의원, 보험업법·금소법 개정안 대표발의… GA 수수료·광고 규제 강화",
+    "count": 5,
+    "file": "data/editions/2026-12-10.json",
+    "backfilled": false,
+    "collected_at": "2026-12-10T08:50:39+09:00"
+  },
+  {
     "date": "2026-12-09",
-    "title": "4년 분급 ‘수수료 규정’ 눈치싸움에 안갯속… 내놓는 보험사도, 기다리는 GA도 ‘속앓이’",
+    "title": "유동수 의원, 보험업법·금소법 개정안 대표발의… GA 수수료·광고 규제 강화",
     "count": 5,
     "file": "data/editions/2026-12-09.json",
-    "backfilled": false,
-    "collected_at": "2026-12-09T08:47:22+09:00"
+    "backfilled": true,
+    "collected_at": "2026-12-10T08:50:28+09:00"
   },
   {
     "date": "2026-12-08",

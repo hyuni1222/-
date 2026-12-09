@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-10",
+  "summary_version": 2,
+  "updated_at": "2026-12-10T08:50:39+09:00",
+  "title": "유동수 의원, 보험업법·금소법 개정안 대표발의… GA 수수료·광고 규제 강화",
+  "demo": false,
+  "mode": "rss",
+  "sources": [
+    "뉴시스",
+    "매일경제",
+    "보험신보",
+    "보험저널",
+    "서울파이낸스",
+    "서울파이낸스",
+    "연합뉴스",
+    "한국보험신문"
+  ],
+  "warnings": [],
+  "articles": [
+    {
+      "title": "유동수 의원, 보험업법·금소법 개정안 대표발의… GA 수수료·광고 규제 강화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94317",
+      "source": "한국보험신문",
+      "published_at": "2026-12-09T14:55:11+00:00",
+      "source_group": "specialist",
+      "id": "fbc1bf4b6b82",
+      "category": "제도·정책",
+      "summary_parts": {
+        "intro": "법인보험대리점(GA)의 과도한 수수료 경쟁과 불건전 영업행위를 방지하고 보험소비자 보호를 강화하기 위한 입법이 추진된다.",
+        "body": "대형 GA에 대한 핵심 규제의 법적 근거를 강화하고, 업무광고에 대한 규율을 정비하는 것이 골자다.",
+        "conclusion": "유동수 더불어민주당 의원(국회 정무위원장)은 건전한 보험산업 질서 확립과 금융소비자 보호 강화를 위한 ‘보험업법 일부개정법률안(이하 보험업법)’과 ‘금융소비자 보호에 관한 법률 일부개정법률안(금소법 개정안)’을…"
+      },
+      "summary": "법인보험대리점(GA)의 과도한 수수료 경쟁과 불건전 영업행위를 방지하고 보험소비자 보호를 강화하기 위한 입법이 추진된다.",
+      "source_digest": "e5c79604ed7f44a6",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "금감원, 보험사 개인정보 관리·GA 감독 강화···내부통제 고삐",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645330",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-09T14:00:00+00:00",
+      "source_group": "general",
+      "id": "63912b871cf8",
+      "category": "제도·정책",
+      "summary_parts": {
+        "intro": "금융감독원이 개인정보 침해사고가 잇따른 보험업권에 내부통제 강화를 주문했다.",
+        "body": "금감원은 9일 서울 통의동 연수원에서 39개 보험사 감사 임직원을 대상으로 하반기 내부통제 워크숍을 개최했다.",
+        "conclusion": "최근 인공지능(AI) 도구를 활용한 것으로 추정되는 금융권 해킹사고가 잇따르는 가운데 보험대리점(GA)과 보험중개법인 등 업무 수탁사의 직원용 부가시스템도 공격 대상이 되고 있다."
+      },
+      "summary": "금융감독원이 개인정보 침해사고가 잇따른 보험업권에 내부통제 강화를 주문했다.",
+      "source_digest": "c8764bc3c3924c1e",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "[기획칼럼 - GA와 법률] ⑥설계사 손 안의 고객정보, 누가 책임지나",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34297",
+      "source": "보험저널",
+      "published_at": "2026-12-08T09:17:14+00:00",
+      "source_group": "specialist",
+      "id": "e904733d1d15",
+      "category": "채널",
+      "summary_parts": {
+        "intro": "한 보험설계사가 계약을 받으며 알게 된 고객의 생년월일과 연락처를 다른 사람에게 넘기고, 그 사람이 고객 본인인 척 콜센터에 전화를 걸어 특약을 해지하고 보장 내용을 바꾼 혐의로 기소되었다.",
+        "body": "1·2심은 설계사의 개인정보 보호법 위반까지 유죄로 보았다.",
+        "conclusion": "그렇다면 GA 경영진이 물어야 할 질문은 이것이다."
+      },
+      "summary": "한 보험설계사가 계약을 받으며 알게 된 고객의 생년월일과 연락처를 다른 사람에게 넘기고, 그 사람이 고객 본인인 척 콜센터에 전화를 걸어 특약을 해지하고 보장 내용을 바꾼 혐의로 기소되었다.",
+      "source_digest": "b68023b7a266c18d",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "▨보험GA 준법·내부통제 체크리스트 북▨-정보통신망을 통한 불법적인 접근 및 침해사고 방지",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73263",
+      "source": "보험신보",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "source_group": "specialist",
+      "id": "1cc967c42a4f",
+      "category": "채널",
+      "summary_parts": {
+        "intro": "보험대리점은 정보통신망을 통한 불법적인 접근 및 침해사고 방지를 위해 ▲개인정보처리시스템에 대한 접속 권한을 IP주소 등으로 제한 ▲개인정보처리시스템에 접속한 IP주소 등을 분석해 불법적인 개인정보 유출 시도 탐지 및…",
+        "body": "-개인정보취급자가 정보통신망을 통해 외부에서 개인정보처리시스템에 접속하려는 경우 가상사설망(VPN) 또는 전용선 등 안전한 접속 수단을 적용하거나 안전한 인증 수단을 적용해야 한다.",
+        "conclusion": "RSS에서 확인되는 내용은 위와 같으며, 추가 영향은 원문 확인이 필요합니다."
+      },
+      "summary": "보험대리점은 정보통신망을 통한 불법적인 접근 및 침해사고 방지를 위해 ▲개인정보처리시스템에 대한 접속 권한을 IP주소 등으로 제한 ▲개인정보처리시스템에 접속한 IP주소 등을 분석해 불법적인 개인정보 유출 시도 탐지 및…",
+      "source_digest": "8df2ed997110b415",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "KDB생명, IBK연금보험과 합병안 부상…자본확충 부담은 여전",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34330",
+      "source": "보험저널",
+      "published_at": "2026-12-09T14:00:16+00:00",
+      "source_group": "specialist",
+      "id": "f8aca9796d9b",
+      "category": "상품",
+      "summary_parts": {
+        "intro": "한국산업은행(산은)이 KDB생명의 매각 대안으로 IBK기업은행의 자회사인 IBK연금보험과의 합병을 검토하는 것으로 알려졌다.",
+        "body": "9일 머니투데이와 한국경제 보도에 따르면 산은과 기업은행은 KDB생명과 IBK연금보험을 직접 합병하는 방안을 검토하고 있다.",
+        "conclusion": "한국투자금융지주와의 매각 협상이 결렬된 지 한 달도 지나지 않아 기존 지분 매각과는 다른 방식의 거래 가능성이 부상했다."
+      },
+      "summary": "한국산업은행(산은)이 KDB생명의 매각 대안으로 IBK기업은행의 자회사인 IBK연금보험과의 합병을 검토하는 것으로 알려졌다.",
+      "source_digest": "5da5ab3da3e220d0",
+      "summary_kind": "rss",
+      "implication": ""
+    }
+  ]
+}
