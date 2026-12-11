@@ -1,11 +1,19 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "[4년 분급 D-1개월] 첫해 1,200%룰 ‘착시’ 주의… GA 설계사, 익월 수수료 225%p 감소에 대비해야",
+    "count": 5,
+    "file": "data/editions/2026-12-12.json",
+    "backfilled": false,
+    "collected_at": "2026-12-12T08:53:57+09:00"
+  },
+  {
     "date": "2026-12-11",
-    "title": "[11월 GA 생보사 실적 M/S] 교보생명…인카금융서비스 11.2% 독주 체제 굳혔다",
+    "title": "[4년 분급 D-1개월] 첫해 1,200%룰 ‘착시’ 주의… GA 설계사, 익월 수수료 225%p 감소에 대비해야",
     "count": 5,
     "file": "data/editions/2026-12-11.json",
-    "backfilled": false,
-    "collected_at": "2026-12-11T08:57:24+09:00"
+    "backfilled": true,
+    "collected_at": "2026-12-12T08:53:49+09:00"
   },
   {
     "date": "2026-12-10",
