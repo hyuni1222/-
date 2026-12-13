@@ -1,11 +1,19 @@
 [
   {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "title": "[4년 분급 D-1개월] 첫해 1,200%룰 ‘착시’ 주의… GA 설계사, 익월 수수료 225%p 감소에 대비해야",
     "count": 5,
-    "file": "data/editions/2026-12-12.json",
+    "file": "data/editions/2026-12-13.json",
     "backfilled": false,
-    "collected_at": "2026-12-12T08:53:57+09:00"
+    "collected_at": "2026-12-13T18:51:36+09:00"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "[11월 GA 생보사 실적 M/S] IBK연금보험…나홀로 20%대 에이플러스에셋 독주, 상위 3개사 48.4% 집중",
+    "count": 2,
+    "file": "data/editions/2026-12-12.json",
+    "backfilled": true,
+    "collected_at": "2026-12-13T18:51:32+09:00"
   },
   {
     "date": "2026-12-11",

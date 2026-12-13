@@ -5,26 +5,26 @@
   "period_start": "2026-12-01",
   "period_end": "2026-12-31",
   "start": "2026-12-01",
-  "end": "2026-12-12",
+  "end": "2026-12-13",
   "in_progress": true,
   "partial": true,
-  "article_count": 361,
+  "article_count": 373,
   "source_count": 7,
   "sources": {
-    "보험저널": 107,
+    "보험저널": 114,
     "한국보험신문": 73,
     "보험신보": 56,
-    "서울파이낸스": 44,
-    "연합뉴스": 39,
-    "매일경제": 37,
-    "뉴시스": 5
+    "서울파이낸스": 45,
+    "연합뉴스": 41,
+    "매일경제": 38,
+    "뉴시스": 6
   },
-  "coverage_days": 12,
-  "expected_days": 12,
+  "coverage_days": 13,
+  "expected_days": 13,
   "warning_days": [],
   "summary_parts": {
-    "intro": "2026년 12월에는 종신·연금·상품 경쟁 · GA·설계사·영업조직 관련 보도를 중심으로 흐름을 정리했습니다. 분석 대상은 7개 매체의 361건입니다.",
-    "body": "국내 금융시장에서 가계의 주식·펀드 투자가 확대되면서 자산관리의 무게중심도 달라지고 있다. 2026년 11월 BNP카디프생명 GA 채널 신계약 실적은 약 5억 652만원으로 전월(약 6억 4,000만원)보다 약 1억 3,349만원 줄었다.",
+    "intro": "2026년 12월에는 종신·연금·상품 경쟁 · GA·설계사·영업조직 관련 보도를 중심으로 흐름을 정리했습니다. 분석 대상은 7개 매체의 373건입니다.",
+    "body": "[서울=뉴시스] 강지은 기자 = 내년부터 국민연금 보험료율이 현행 9.5%에서 10%로 인상된다. 2026년 11월 메가의 생보사 채널 신계약 실적은 약 11억 1,262만원으로 전월(약 11억 7,303만원)보다 약 6,041만원 소폭 줄었다.",
     "conclusion": "신상품의 가입 조건·보장 범위·유동성 기능을 비교하고, 고객 상황에 맞는 설명 포인트를 정리할 필요가 있습니다."
   },
   "themes": [
@@ -76,10 +76,10 @@
     {
       "id": "product",
       "title": "종신·연금·상품 경쟁",
-      "count": 65,
+      "count": 67,
       "summary_parts": {
-        "intro": "상품 구성과 고객 보장 수요 관련 보도가 11일에 걸쳐 65건 수집됐습니다.",
-        "body": "12/01 금감원·서울보증 안내 강화 12월부터 미환급 보험료 찾기금융당국이 전세계약 등 보증 대상 계약이 조기에 종료됐을 때 소비자가 남은 보험료를 돌려받을 수 있도록 안내 절차를 강화한다. 12/12 국내 금융시장에서 가계의 주식·펀드 투자가 확대되면서 자산관리의 무게중심도 달라지고 있다.",
+        "intro": "상품 구성과 고객 보장 수요 관련 보도가 12일에 걸쳐 67건 수집됐습니다.",
+        "body": "12/01 금감원·서울보증 안내 강화 12월부터 미환급 보험료 찾기금융당국이 전세계약 등 보증 대상 계약이 조기에 종료됐을 때 소비자가 남은 보험료를 돌려받을 수 있도록 안내 절차를 강화한다. 12/13 [서울=뉴시스] 강지은 기자 = 내년부터 국민연금 보험료율이 현행 9.5%에서 10%로 인상된다.",
         "conclusion": "신상품의 가입 조건·보장 범위·유동성 기능을 비교하고, 고객 상황에 맞는 설명 포인트를 정리할 필요가 있습니다."
       },
       "evidence": [
@@ -92,20 +92,20 @@
           "fact": "금감원·서울보증 안내 강화 12월부터 미환급 보험료 찾기금융당국이 전세계약 등 보증 대상 계약이 조기에 종료됐을 때 소비자가 남은 보험료를 돌려받을 수 있도록 안내 절차를 강화한다."
         },
         {
-          "id": "ab51c963ae01",
-          "title": "퇴직연금 수익률 담합 의혹 증권사 사흘째 조사…강화된 과징금 첫 사건 되나",
-          "url": "https://www.newsis.com/view/NISX20261211_0003905319",
-          "source": "뉴시스",
-          "published_at": "2026-12-11T14:12:32+09:00",
-          "fact": "[세종=뉴시스]임하은 기자 = 공정거래위원회가 대형 증권사 6곳의 퇴직연금 수익률 담합 의혹과 관련해 사흘째 현장조사를 이어가고 있다."
+          "id": "44f591a0ca36",
+          "title": "폐업 등으로 못 찾은 퇴직연금 1710억원… 금융당국·업권 ‘비대면 청구·환급’ 총력",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34200",
+          "source": "보험저널",
+          "published_at": "2026-12-01T19:24:20+09:00",
+          "fact": "회사의 갑작스러운 폐업이나 도산 등으로 근로자가 제때 찾아가지 못한 미청구 퇴직연금이 1710억원에 달하는 것으로 나타났다."
         },
         {
-          "id": "833feaa23aec",
-          "title": "수익률만으로는 부족하다…변액·연금·종신보험, ‘돈의 쓰임새’로 진화 (영상+)",
-          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34415",
-          "source": "보험저널",
-          "published_at": "2026-12-12T08:00:00+09:00",
-          "fact": "국내 금융시장에서 가계의 주식·펀드 투자가 확대되면서 자산관리의 무게중심도 달라지고 있다."
+          "id": "bad95773f30a",
+          "title": "내년 국민연금 또 오른다…월급 300만원 직장인, 15만원 내야",
+          "url": "https://www.newsis.com/view/NISX20261213_0003906756",
+          "source": "뉴시스",
+          "published_at": "2026-12-13T13:18:16+09:00",
+          "fact": "[서울=뉴시스] 강지은 기자 = 내년부터 국민연금 보험료율이 현행 9.5%에서 10%로 인상된다."
         }
       ],
       "sources": [
@@ -121,10 +121,10 @@
     {
       "id": "channel",
       "title": "GA·설계사·영업조직",
-      "count": 56,
+      "count": 63,
       "summary_parts": {
-        "intro": "판매채널과 영업조직의 운영 관련 보도가 11일에 걸쳐 56건 수집됐습니다.",
-        "body": "12/01 (서울=연합뉴스) 강수련 기자 = 한화생명에서도 해킹 공격으로 고객과 보험설계사 288명의 개인정보가 유출된 것으로 확인됐다. 12/12 2026년 11월 BNP카디프생명 GA 채널 신계약 실적은 약 5억 652만원으로 전월(약 6억 4,000만원)보다 약 1억 3,349만원 줄었다.",
+        "intro": "판매채널과 영업조직의 운영 관련 보도가 12일에 걸쳐 63건 수집됐습니다.",
+        "body": "12/01 (서울=연합뉴스) 강수련 기자 = 한화생명에서도 해킹 공격으로 고객과 보험설계사 288명의 개인정보가 유출된 것으로 확인됐다. 12/13 2026년 11월 메가의 생보사 채널 신계약 실적은 약 11억 1,262만원으로 전월(약 11억 7,303만원)보다 약 6,041만원 소폭 줄었다.",
         "conclusion": "조직 규모와 인당 생산성, 계약 유지 수준을 함께 확인해 교육·활동관리의 우선순위를 정할 필요가 있습니다."
       },
       "evidence": [
@@ -145,12 +145,12 @@
           "fact": "“보험계약은 장기간 이어지는 만큼 판매 단계를 넘어 고객의 권익을 실질적으로 지키는 체계가 중요하다."
         },
         {
-          "id": "53fd4e35371f",
-          "title": "[11월 GA 생보사 실적 M/S] BNP카디프생명…영진에셋 선두 자리 지켜내, 톱3 비중 47.3% 집중",
-          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34360",
+          "id": "7cecc53db30a",
+          "title": "[11월 생보사 GA M/S] 메가…한화생명 14.2% 선두 유지 속, 동양·신한라이프 상위권 도약",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34382",
           "source": "보험저널",
-          "published_at": "2026-12-12T08:30:00+09:00",
-          "fact": "2026년 11월 BNP카디프생명 GA 채널 신계약 실적은 약 5억 652만원으로 전월(약 6억 4,000만원)보다 약 1억 3,349만원 줄었다."
+          "published_at": "2026-12-13T16:25:00+09:00",
+          "fact": "2026년 11월 메가의 생보사 채널 신계약 실적은 약 11억 1,262만원으로 전월(약 11억 7,303만원)보다 약 6,041만원 소폭 줄었다."
         }
       ],
       "sources": [
@@ -165,10 +165,10 @@
     {
       "id": "control",
       "title": "소비자보호·내부통제",
-      "count": 51,
+      "count": 54,
       "summary_parts": {
-        "intro": "판매 과정의 설명 책임과 관리 기준 관련 보도가 10일에 걸쳐 51건 수집됐습니다.",
-        "body": "12/01 금융감독원 노동조합이 역대 처음으로 금융위원회에 직접 단체교섭을 요구하고 나섰다. 12/11 금융감독원과 금융권이 겨울철 취약계층을 지원하기 위해 연탄과 난방유를 전달했다.",
+        "intro": "판매 과정의 설명 책임과 관리 기준 관련 보도가 11일에 걸쳐 54건 수집됐습니다.",
+        "body": "12/01 금융감독원 노동조합이 역대 처음으로 금융위원회에 직접 단체교섭을 요구하고 나섰다. 12/13 (서울=연합뉴스) 강수련 기자 = 택배 재배송비 4천원을 내려다 270만원이 결제되고, 교통 범칙금 1만5천원을 내려다 650만원의 피해를 보는...",
         "conclusion": "모집·광고·계약관리 단계의 준수 항목을 점검하고, 고객 안내와 현장 교육을 함께 보완할 필요가 있습니다."
       },
       "evidence": [
@@ -189,12 +189,12 @@
           "fact": "실손보험의 자기부담률을 높일수록 가입자의 의료비 지출이 눈에 띄게 줄어든다는 사실이 19년간의 실제 보험금 지급 데이터를 통해 처음 입증됐다."
         },
         {
-          "id": "2b7ef4463ae4",
-          "title": "금감원, 금융권과 취약계층 겨울나기 지원",
-          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94373",
-          "source": "한국보험신문",
-          "published_at": "2026-12-11T23:30:00+09:00",
-          "fact": "금융감독원과 금융권이 겨울철 취약계층을 지원하기 위해 연탄과 난방유를 전달했다."
+          "id": "2fa0110f696e",
+          "title": "택배비 4천원 내려다 270만원 결제…금감원 스미싱 주의보",
+          "url": "https://www.yna.co.kr/view/AKR20261212039900002",
+          "source": "연합뉴스",
+          "published_at": "2026-12-13T12:00:05+09:00",
+          "fact": "(서울=연합뉴스) 강수련 기자 = 택배 재배송비 4천원을 내려다 270만원이 결제되고, 교통 범칙금 1만5천원을 내려다 650만원의 피해를 보는..."
         }
       ],
       "sources": [
@@ -294,39 +294,151 @@
   ],
   "articles": [
     {
+      "id": "7cecc53db30a",
+      "title": "[11월 생보사 GA M/S] 메가…한화생명 14.2% 선두 유지 속, 동양·신한라이프 상위권 도약",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34382",
+      "source": "보험저널",
+      "published_at": "2026-12-13T16:25:00+09:00"
+    },
+    {
+      "id": "442fea3836eb",
+      "title": "[11월 생보사 GA M/S] 리더스에셋어드바이저…메트라이프생명 14.3% 1위 수성, 상위 5개사 모두 두 자릿수 접전",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34392",
+      "source": "보험저널",
+      "published_at": "2026-12-13T16:23:00+09:00"
+    },
+    {
+      "id": "ce22f7c97c63",
+      "title": "[11월 생보사 GA M/S] 더탑아이앤아이…ABL생명 13계단 급등 1위 탈환, 1~4위권 두 자릿수 경쟁",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34386",
+      "source": "보험저널",
+      "published_at": "2026-12-13T16:21:00+09:00"
+    },
+    {
+      "id": "c13fac3199cd",
+      "title": "[11월 생보사 GA M/S] 더베스트금융서비스…석 달 연속 비중 키운 신한라이프 12.8% 1위 탈환, 한화생명 2위 도약",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34390",
+      "source": "보험저널",
+      "published_at": "2026-12-13T16:18:00+09:00"
+    },
+    {
+      "id": "961452bdeb40",
+      "title": "[11월 생보사 GA M/S] 더금융서비스…석 달 연속 비중 키운 KB라이프 14.9% 1위 탈환, 1~4위권 두 자릿수 각축",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34389",
+      "source": "보험저널",
+      "published_at": "2026-12-13T16:15:00+09:00"
+    },
+    {
+      "id": "a98ded6e40bc",
+      "title": "[11월 생보사 GA M/S] 뉴니케보험대리점…메트라이프생명 51.3% 독주, 한화·삼성생명 비중 확대",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34388",
+      "source": "보험저널",
+      "published_at": "2026-12-13T16:13:00+09:00"
+    },
+    {
+      "id": "e9456ecb9795",
+      "title": "[11월 생보사 GA M/S] 글로벌금융판매…신한라이프 3계단 뛰어 1위 탈환, 한화생명 2위 뒤이어",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34387",
+      "source": "보험저널",
+      "published_at": "2026-12-13T16:10:00+09:00"
+    },
+    {
+      "id": "bad95773f30a",
+      "title": "내년 국민연금 또 오른다…월급 300만원 직장인, 15만원 내야",
+      "url": "https://www.newsis.com/view/NISX20261213_0003906756",
+      "source": "뉴시스",
+      "published_at": "2026-12-13T13:18:16+09:00"
+    },
+    {
+      "id": "2fa0110f696e",
+      "title": "택배비 4천원 내려다 270만원 결제…금감원 스미싱 주의보",
+      "url": "https://www.yna.co.kr/view/AKR20261212039900002",
+      "source": "연합뉴스",
+      "published_at": "2026-12-13T12:00:05+09:00"
+    },
+    {
+      "id": "6339f4111085",
+      "title": "농협금융 차기 회장, 전·현직 금감원 수석부원장 맞대결···이해충돌 논란",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645645",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-13T10:54:00+09:00"
+    },
+    {
+      "id": "373957f8ee73",
+      "title": "농협금융 회장 최종 후보군에 금감원 임원 포함…이해충돌 우려",
+      "url": "https://www.yna.co.kr/view/AKR20261212047800002",
+      "source": "연합뉴스",
+      "published_at": "2026-12-13T06:37:00+09:00"
+    },
+    {
+      "id": "ad4010430248",
+      "title": "“육휴 중인데 보험료 다 냈다고요?”…놓치기 쉬운 할인 혜택",
+      "url": "https://www.mk.co.kr/news/economy/12232624",
+      "source": "매일경제",
+      "published_at": "2026-12-12T23:42:26+09:00"
+    },
+    {
       "id": "53fd4e35371f",
       "title": "[11월 GA 생보사 실적 M/S] BNP카디프생명…영진에셋 선두 자리 지켜내, 톱3 비중 47.3% 집중",
       "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34360",
       "source": "보험저널",
-      "published_at": "2026-12-12T08:30:00+09:00"
+      "published_at": "2026-12-12T17:30:00+09:00"
     },
     {
       "id": "ea307ecfef33",
       "title": "[11월 GA 생보사 실적 M/S] ABL생명…에이비에이금융 20%대 원톱 체제, 지에이코리아·한국보험금융 약진 뚜렷",
       "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34359",
       "source": "보험저널",
-      "published_at": "2026-12-12T08:30:00+09:00"
+      "published_at": "2026-12-12T17:30:00+09:00"
     },
     {
       "id": "201e70d805ce",
       "title": "[11월 GA 생보사 실적 M/S] IBK연금보험…나홀로 20%대 에이플러스에셋 독주, 상위 3개사 48.4% 집중",
       "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34343",
       "source": "보험저널",
-      "published_at": "2026-12-12T08:20:00+09:00"
+      "published_at": "2026-12-12T17:20:00+09:00"
     },
     {
       "id": "f3495f3110d2",
       "title": "[11월 GA 생보사 실적 M/S] 흥국생명…에즈금융 10.7% 선두 수성, 2~4위권 6%대 초접전",
       "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34344",
       "source": "보험저널",
-      "published_at": "2026-12-12T08:10:00+09:00"
+      "published_at": "2026-12-12T17:10:00+09:00"
     },
     {
       "id": "833feaa23aec",
       "title": "수익률만으로는 부족하다…변액·연금·종신보험, ‘돈의 쓰임새’로 진화 (영상+)",
       "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34415",
       "source": "보험저널",
-      "published_at": "2026-12-12T08:00:00+09:00"
+      "published_at": "2026-12-12T17:00:00+09:00"
+    },
+    {
+      "id": "b39a49d881ea",
+      "title": "[11월 생보사 GA M/S] 메가인포에셋…한화생명 76.8% 독주 체제 굳건, 라이나·메트라이프 뒤이어",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34393",
+      "source": "보험저널",
+      "published_at": "2026-12-12T16:27:00+09:00"
+    },
+    {
+      "id": "01551aa55d36",
+      "title": "[11월 생보사 GA M/S] 굿리치…석 달 연속 비중 키운 메트라이프생명 23.1% 독주, 한화·IM라이프 뒤이어",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34381",
+      "source": "보험저널",
+      "published_at": "2026-12-12T16:08:00+09:00"
+    },
+    {
+      "id": "2b9e0f45c174",
+      "title": "[11월 생보사 GA M/S] 케이지에이에셋…석 달 연속 비중 키운 한화생명 25.2% 독주, 동양·교보생명 상위권 도약",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34380",
+      "source": "보험저널",
+      "published_at": "2026-12-12T16:06:00+09:00"
+    },
+    {
+      "id": "c49493c7422c",
+      "title": "[11월 생보사 GA M/S]디비금융서비스…석 달 연속 비중 키운 한화생명 30.6% 1위 탈환, 신한라이프 3위로 후퇴",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34379",
+      "source": "보험저널",
+      "published_at": "2026-12-12T15:00:00+09:00"
     },
     {
       "id": "8df8bd535023",
@@ -334,34 +446,6 @@
       "url": "https://www.mk.co.kr/news/economy/12232375",
       "source": "매일경제",
       "published_at": "2026-12-12T07:33:04+09:00"
-    },
-    {
-      "id": "b39a49d881ea",
-      "title": "[11월 생보사 GA M/S] 메가인포에셋…한화생명 76.8% 독주 체제 굳건, 라이나·메트라이프 뒤이어",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34393",
-      "source": "보험저널",
-      "published_at": "2026-12-12T07:27:00+09:00"
-    },
-    {
-      "id": "01551aa55d36",
-      "title": "[11월 생보사 GA M/S] 굿리치…석 달 연속 비중 키운 메트라이프생명 23.1% 독주, 한화·IM라이프 뒤이어",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34381",
-      "source": "보험저널",
-      "published_at": "2026-12-12T07:08:00+09:00"
-    },
-    {
-      "id": "2b9e0f45c174",
-      "title": "[11월 생보사 GA M/S] 케이지에이에셋…석 달 연속 비중 키운 한화생명 25.2% 독주, 동양·교보생명 상위권 도약",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34380",
-      "source": "보험저널",
-      "published_at": "2026-12-12T07:06:00+09:00"
-    },
-    {
-      "id": "c49493c7422c",
-      "title": "[11월 생보사 GA M/S]디비금융서비스…석 달 연속 비중 키운 한화생명 30.6% 1위 탈환, 신한라이프 3위로 후퇴",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34379",
-      "source": "보험저널",
-      "published_at": "2026-12-12T06:00:00+09:00"
     },
     {
       "id": "0245b90553d7",
@@ -2856,7 +2940,7 @@
       {
         "id": "channel",
         "title": "GA·설계사·영업조직",
-        "article_count": 56,
+        "article_count": 63,
         "angle": "주력 종신상품 공백과 대체 판매 · GA 실적의 상품·조직별 기여",
         "developments": [
           {
@@ -2947,7 +3031,7 @@
             "title": "[11월 GA 생보사 실적 M/S] ABL생명…에이비에이금융 20%대 원톱 체제, 지에이코리아·한국보험금융 약진 뚜렷",
             "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34359",
             "source": "보험저널",
-            "published_at": "2026-12-12T08:30:00+09:00"
+            "published_at": "2026-12-12T17:30:00+09:00"
           }
         ]
       },
@@ -3150,7 +3234,7 @@
       {
         "id": "control",
         "title": "소비자보호·내부통제",
-        "article_count": 51,
+        "article_count": 54,
         "angle": "모집 품질과 사후관리 책임 · 사기 대응과 고객 접점의 안내",
         "developments": [
           {
@@ -3263,7 +3347,7 @@
       {
         "id": "product",
         "title": "종신·연금·상품 경쟁",
-        "article_count": 65,
+        "article_count": 67,
         "angle": "노후소득 설계와 비교 기준 · 판매 성장과 자본 부담의 균형",
         "developments": [
           {
@@ -3551,7 +3635,7 @@
       },
       {
         "start": "2026-12-07",
-        "end": "2026-12-12",
+        "end": "2026-12-13",
         "title": "보상 구조 변화와 장기 계약관리",
         "text": "내년 1월 보험 판매수수료 4년 분급이 시행되면 GA 설계사가 계약 체결 다음 달에 받는 선지급 수수료가 줄어들 수 있다. 이번 지급 예시에서는 익월 선지급률이 월초보험료의 800%에서 575%로 225%포인트(p) 낮아진다.",
         "source_ids": [
@@ -3641,7 +3725,7 @@
         "title": "[11월 GA 생보사 실적 M/S] ABL생명…에이비에이금융 20%대 원톱 체제, 지에이코리아·한국보험금융 약진 뚜렷",
         "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34359",
         "source": "보험저널",
-        "published_at": "2026-12-12T08:30:00+09:00"
+        "published_at": "2026-12-12T17:30:00+09:00"
       },
       {
         "id": "687b9e1d461b",
@@ -3749,11 +3833,11 @@
         "published_at": "2026-12-11T19:30:38+09:00"
       },
       {
-        "id": "c49493c7422c",
-        "title": "[11월 생보사 GA M/S]디비금융서비스…석 달 연속 비중 키운 한화생명 30.6% 1위 탈환, 신한라이프 3위로 후퇴",
-        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34379",
+        "id": "7cecc53db30a",
+        "title": "[11월 생보사 GA M/S] 메가…한화생명 14.2% 선두 유지 속, 동양·신한라이프 상위권 도약",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34382",
         "source": "보험저널",
-        "published_at": "2026-12-12T06:00:00+09:00"
+        "published_at": "2026-12-13T16:25:00+09:00"
       }
     ]
   }

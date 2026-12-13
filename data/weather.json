@@ -1,15 +1,15 @@
 {
   "location": "서울",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "timezone": "Asia/Seoul",
   "source": "Open-Meteo",
   "source_url": "https://open-meteo.com/",
   "basis": "weather_model_and_daily_forecast",
-  "fetched_at": "2026-12-12T08:53:49+09:00",
-  "weather_time": "2026-12-12T08:45+09:00",
-  "temperature": -1.8,
-  "weather_code": 0,
-  "is_day": true,
-  "minimum": -2.1,
-  "maximum": 4.8
+  "fetched_at": "2026-12-13T18:51:32+09:00",
+  "weather_time": "2026-12-13T18:45+09:00",
+  "temperature": 4.9,
+  "weather_code": 2,
+  "is_day": false,
+  "minimum": 0.1,
+  "maximum": 5.7
 }
