@@ -1,0 +1,1506 @@
+{
+  "id": "2026-12-14",
+  "kind": "weekly",
+  "label": "12월 14일 ~ 12월 14일",
+  "period_start": "2026-12-14",
+  "period_end": "2026-12-20",
+  "start": "2026-12-14",
+  "end": "2026-12-14",
+  "in_progress": true,
+  "partial": true,
+  "article_count": 79,
+  "source_count": 6,
+  "sources": {
+    "한국보험신문": 26,
+    "보험신보": 24,
+    "보험저널": 18,
+    "서울파이낸스": 5,
+    "연합뉴스": 4,
+    "뉴시스": 2
+  },
+  "coverage_days": 1,
+  "expected_days": 1,
+  "warning_days": [],
+  "summary_parts": {
+    "intro": "12월 14일 ~ 12월 14일에는 GA·설계사·영업조직 · 종신·연금·상품 경쟁 관련 보도를 중심으로 흐름을 정리했습니다. 분석 대상은 6개 매체의 79건입니다.",
+    "body": "2026년 11월 우리인슈맨라이프의 생보사 채널 신계약 실적은 약 1억 3,272만원으로 전월(약 9,886만원)보다 약 3,386만원 늘었다. ‘퇴직연금까지 번진 담합 조사···증권사 연말 자금조달 부담 커지나’ 소식이 보도됐습니다.",
+    "conclusion": "조직 규모와 인당 생산성, 계약 유지 수준을 함께 확인해 교육·활동관리의 우선순위를 정할 필요가 있습니다."
+  },
+  "themes": [
+    {
+      "id": "strategy",
+      "title": "보험사·시장 동향",
+      "count": 40,
+      "summary_parts": {
+        "intro": "보험사의 경영과 시장 대응 관련 보도가 1일에 걸쳐 40건 수집됐습니다.",
+        "body": "12/14 치매 부모님을 모시는 자녀들이 보험사 고객센터 창구에서 가장 많이 겪는 실제 사례다. 12/14 한화손해보험은 공정거래위원회가 인증하고 한국소비자원이 운영하는 소비자중심경영(CCM) 평가에서 10회 연속 인증을 받았다고 14일 밝혔다.",
+        "conclusion": "보험사의 경영·서비스 변화가 상담과 고객관리 과정에 어떤 영향을 주는지 확인할 필요가 있습니다."
+      },
+      "evidence": [
+        {
+          "id": "80620af2a057",
+          "title": "[오동근의 보험맹 탈출하기] 치매 부모님 보험금, 대리청구인 없으면 발만 동동",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94283",
+          "source": "한국보험신문",
+          "published_at": "2026-12-14T09:00:00+09:00",
+          "fact": "치매 부모님을 모시는 자녀들이 보험사 고객센터 창구에서 가장 많이 겪는 실제 사례다."
+        },
+        {
+          "id": "3877d72081d4",
+          "title": "고용보험 가입자, 청년만 51개월째↓…\"AI 확산에 채용 줄어\"",
+          "url": "https://www.newsis.com/view/NISX20261214_0003907711",
+          "source": "뉴시스",
+          "published_at": "2026-12-14T12:00:00+09:00",
+          "fact": "[서울=뉴시스] 고홍주 기자 = 고용보험 가입자가 11개월 연속 20만명 후반대 증가세를 이어가고 있지만 29세 이하 청년층만 51개월째 감소하고 있다."
+        },
+        {
+          "id": "a771b73c8463",
+          "title": "[보험브리핑] 한화손보, 소비자중심경영 평가 10회 연속 인증 외",
+          "url": "https://www.seoulfn.com/news/articleView.html?idxno=645696",
+          "source": "서울파이낸스",
+          "published_at": "2026-12-14T18:56:43+09:00",
+          "fact": "한화손해보험은 공정거래위원회가 인증하고 한국소비자원이 운영하는 소비자중심경영(CCM) 평가에서 10회 연속 인증을 받았다고 14일 밝혔다."
+        }
+      ],
+      "sources": [
+        "뉴시스",
+        "보험신보",
+        "보험저널",
+        "서울파이낸스",
+        "연합뉴스",
+        "한국보험신문"
+      ]
+    },
+    {
+      "id": "channel",
+      "title": "GA·설계사·영업조직",
+      "count": 15,
+      "summary_parts": {
+        "intro": "판매채널과 영업조직의 운영 관련 보도가 1일에 걸쳐 15건 수집됐습니다.",
+        "body": "12/14 보험영업의 핵심 수단인 데이터베이스(Data Base, DB) 영업이 새로운 전환점을 맞고 있다. 12/14 2026년 11월 우리인슈맨라이프의 생보사 채널 신계약 실적은 약 1억 3,272만원으로 전월(약 9,886만원)보다 약 3,386만원 늘었다.",
+        "conclusion": "조직 규모와 인당 생산성, 계약 유지 수준을 함께 확인해 교육·활동관리의 우선순위를 정할 필요가 있습니다."
+      },
+      "evidence": [
+        {
+          "id": "ffa7d9eb86c8",
+          "title": "개인 부담 커진 설계사 DB 영업… GA 중심으로 무게 이동",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94288",
+          "source": "한국보험신문",
+          "published_at": "2026-12-14T09:00:00+09:00",
+          "fact": "보험영업의 핵심 수단인 데이터베이스(Data Base, DB) 영업이 새로운 전환점을 맞고 있다."
+        },
+        {
+          "id": "8ce648228897",
+          "title": "GA업계, “왜 부정적 시각만 강조하나”",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73351",
+          "source": "보험신보",
+          "published_at": "2026-12-14T09:00:00+09:00",
+          "fact": "GA업계가 최근 모집수수료, 내부통제 관련 규제 등을 강화하는 방향으로 국회에 발의된 보험업법 개정안을 두고 속앓이를 하고 있다."
+        },
+        {
+          "id": "014bf2733bbf",
+          "title": "[11월 생보사 GA M/S] 우리인슈맨라이프…푸본현대생명 27.7% 깜짝 1위, 삼성·신한라이프 순위 하락",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34430",
+          "source": "보험저널",
+          "published_at": "2026-12-14T14:55:00+09:00",
+          "fact": "2026년 11월 우리인슈맨라이프의 생보사 채널 신계약 실적은 약 1억 3,272만원으로 전월(약 9,886만원)보다 약 3,386만원 늘었다."
+        }
+      ],
+      "sources": [
+        "보험신보",
+        "보험저널",
+        "한국보험신문"
+      ]
+    },
+    {
+      "id": "product",
+      "title": "종신·연금·상품 경쟁",
+      "count": 12,
+      "summary_parts": {
+        "intro": "상품 구성과 고객 보장 수요 관련 보도가 1일에 걸쳐 12건 수집됐습니다.",
+        "body": "12/14 일본인들은 일반적으로 금융투자에 보수적인 것으로 알려져 있다. 12/14 ‘퇴직연금까지 번진 담합 조사···증권사 연말 자금조달 부담 커지나’ 소식이 보도됐습니다.",
+        "conclusion": "신상품의 가입 조건·보장 범위·유동성 기능을 비교하고, 고객 상황에 맞는 설명 포인트를 정리할 필요가 있습니다."
+      },
+      "evidence": [
+        {
+          "id": "54f5d9de3b56",
+          "title": "[시론] DC 퇴직연금, 근로자 홀로 감당할 일인가",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94281",
+          "source": "한국보험신문",
+          "published_at": "2026-12-14T00:00:00+09:00",
+          "fact": "일본인들은 일반적으로 금융투자에 보수적인 것으로 알려져 있다."
+        },
+        {
+          "id": "d1794aeb3037",
+          "title": "국민연금만 믿다간 부족하다…50대부터 1억 만드는 노후 준비법",
+          "url": "https://www.newsis.com/view/NISX20261211_0003905542",
+          "source": "뉴시스",
+          "published_at": "2026-12-14T00:00:00+09:00",
+          "fact": "[서울=뉴시스]장인혜 인턴 기자 = 국민연금과 퇴직연금만으로 부족한 노후 생활비, 50대부터 개인연금을 준비하면 60세까지 1억원 이상의 노후자금을 마련할 수 있다는 전문가 조언이 나왔다."
+        },
+        {
+          "id": "65bce0e84714",
+          "title": "퇴직연금까지 번진 담합 조사···증권사 연말 자금조달 부담 커지나",
+          "url": "https://www.seoulfn.com/news/articleView.html?idxno=645750",
+          "source": "서울파이낸스",
+          "published_at": "2026-12-14T16:28:00+09:00",
+          "fact": "‘퇴직연금까지 번진 담합 조사···증권사 연말 자금조달 부담 커지나’ 소식이 보도됐습니다."
+        }
+      ],
+      "sources": [
+        "뉴시스",
+        "보험신보",
+        "보험저널",
+        "서울파이낸스",
+        "연합뉴스",
+        "한국보험신문"
+      ]
+    },
+    {
+      "id": "control",
+      "title": "소비자보호·내부통제",
+      "count": 6,
+      "summary_parts": {
+        "intro": "판매 과정의 설명 책임과 관리 기준 관련 보도가 1일에 걸쳐 6건 수집됐습니다.",
+        "body": "12/14 보험대리점 소속 설계사가 보험상품 판매뿐 아니라 계약 유지·관리와 보험금 청구에 필요한 안내와 지원까지 소비자 권익 보호를 실천할 수 있도록 지원하는 제도가 마련됐다. 12/14 (서울=연합뉴스) 김지연 기자 = 금융감독원은 14일 상법상 이사의 주주 충실의무 도입 이후 주권상장법인의 조직개편 관련 공시서류를 심사하고 다.",
+        "conclusion": "모집·광고·계약관리 단계의 준수 항목을 점검하고, 고객 안내와 현장 교육을 함께 보완할 필요가 있습니다."
+      },
+      "evidence": [
+        {
+          "id": "cd60a9a1b89f",
+          "title": "[2026 소비자보호인증설계사] 보험 판매 넘어 고객관리로… ‘소비자보호인증설계사’ 육성",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94287",
+          "source": "한국보험신문",
+          "published_at": "2026-12-14T09:00:00+09:00",
+          "fact": "보험대리점 소속 설계사가 보험상품 판매뿐 아니라 계약 유지·관리와 보험금 청구에 필요한 안내와 지원까지 소비자 권익 보호를 실천할 수 있도록 지원하는 제도가 마련됐다."
+        },
+        {
+          "id": "d833646b2a13",
+          "title": "▨보험GA 준법·내부통제 체크리스트 북▨-개인정보 유출 통지 및 신고등",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73363",
+          "source": "보험신보",
+          "published_at": "2026-12-14T09:00:00+09:00",
+          "fact": "개인정보의 분실·도난·유출(이하 유출 등이라 한다)은 법령이나 회사의 자유로운 의사에 의하지 않고 개인정보가 회사의 관리·통제권을 벗어나 제3자가 그 내용을 알 수 있는 상태에 이르게 된 것을 말한다."
+        },
+        {
+          "id": "911d03494150",
+          "title": "금감원 \"조직개편 공시서류 13.6%에 정정요구…안내 강화\"",
+          "url": "https://www.yna.co.kr/view/AKR20261214085100002",
+          "source": "연합뉴스",
+          "published_at": "2026-12-14T12:00:00+09:00",
+          "fact": "(서울=연합뉴스) 김지연 기자 = 금융감독원은 14일 상법상 이사의 주주 충실의무 도입 이후 주권상장법인의 조직개편 관련 공시서류를 심사하고 다."
+        }
+      ],
+      "sources": [
+        "보험신보",
+        "서울파이낸스",
+        "연합뉴스",
+        "한국보험신문"
+      ]
+    },
+    {
+      "id": "results",
+      "title": "보험사 실적·건전성",
+      "count": 4,
+      "summary_parts": {
+        "intro": "보험사의 수익성과 자본 관리 관련 보도가 1일에 걸쳐 4건 수집됐습니다.",
+        "body": "12/14 보험산업의 경쟁축이 가격에서 위험관리로 이동하고 있다. 12/14 최근 시장금리 상승으로 보험회사의 공동재보험 가격 여건이 개선됐으나, 지급여력비율(K-ICS) 회복으로 거래 유인은 오히려 약화할 수 있다는 분석이 나왔다.",
+        "conclusion": "판매 확대와 수익성·건전성 지표를 함께 살펴보고, 기사 속 실적 수치의 기준 기간과 산정 범위를 구분할 필요가 있습니다."
+      },
+      "evidence": [
+        {
+          "id": "174c1e6bcba6",
+          "title": "보험산업 경쟁구도 재편… 기술·자본·고객경험이 좌우",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94321",
+          "source": "한국보험신문",
+          "published_at": "2026-12-14T09:00:00+09:00",
+          "fact": "보험산업의 경쟁축이 가격에서 위험관리로 이동하고 있다."
+        },
+        {
+          "id": "a2db7f72bf1f",
+          "title": "보험사 자본건전성 관리 전환점… 기본자본 확보가 관건",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94329",
+          "source": "한국보험신문",
+          "published_at": "2026-12-14T09:00:00+09:00",
+          "fact": "보험사의 자본건전성 관리에서 자본의 규모뿐 아니라 구성도 중요해지고 있다."
+        },
+        {
+          "id": "f5025ef2f9ab",
+          "title": "금리 상승에 공동재보험 비용 낮아졌지만 거래는 ‘주춤’…“자본 여력 있을 때 선제 활용해야”",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34452",
+          "source": "보험저널",
+          "published_at": "2026-12-14T19:17:43+09:00",
+          "fact": "최근 시장금리 상승으로 보험회사의 공동재보험 가격 여건이 개선됐으나, 지급여력비율(K-ICS) 회복으로 거래 유인은 오히려 약화할 수 있다는 분석이 나왔다."
+        }
+      ],
+      "sources": [
+        "보험저널",
+        "한국보험신문"
+      ]
+    },
+    {
+      "id": "fees",
+      "title": "수수료·제도 변화",
+      "count": 2,
+      "summary_parts": {
+        "intro": "수수료 체계와 판매 제도의 변화 관련 보도가 1일에 걸쳐 2건 수집됐습니다.",
+        "body": "12/14 2026년을 마무리하면서 보험업계의 가장 큰 관심사는 단연 판매수수료 제도의 변화다. 12/14 2027년 1월 보험 판매수수료 4년 분급제 시행과 지급한도 개편을 앞두고 GA 건강보험 시장에서 연만기 판매 확대 가능성이 거론된다.",
+        "conclusion": "적용 시점·대상 채널·환수 조건을 나눠 확인하고, 설계사 교육과 보상 안내에 반영할 필요가 있습니다."
+      },
+      "evidence": [
+        {
+          "id": "a27c250e1017",
+          "title": "[티금융서비스의 머니 프리즘] 2027년 보험 판매수수료 개편, 영업 관행도 바뀔까",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94285",
+          "source": "한국보험신문",
+          "published_at": "2026-12-14T09:00:00+09:00",
+          "fact": "2026년을 마무리하면서 보험업계의 가장 큰 관심사는 단연 판매수수료 제도의 변화다."
+        },
+        {
+          "id": "cb10a5c4982e",
+          "title": "[4년 분급 D-1개월] 보험사, 종합·간편건강보험 '연만기 전환' 신중 모드… 손해율·손익 따져",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34462",
+          "source": "보험저널",
+          "published_at": "2026-12-14T18:02:00+09:00",
+          "fact": "2027년 1월 보험 판매수수료 4년 분급제 시행과 지급한도 개편을 앞두고 GA 건강보험 시장에서 연만기 판매 확대 가능성이 거론된다."
+        }
+      ],
+      "sources": [
+        "보험저널",
+        "한국보험신문"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "f5025ef2f9ab",
+      "title": "금리 상승에 공동재보험 비용 낮아졌지만 거래는 ‘주춤’…“자본 여력 있을 때 선제 활용해야”",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34452",
+      "source": "보험저널",
+      "published_at": "2026-12-14T19:17:43+09:00"
+    },
+    {
+      "id": "a771b73c8463",
+      "title": "[보험브리핑] 한화손보, 소비자중심경영 평가 10회 연속 인증 외",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645696",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-14T18:56:43+09:00"
+    },
+    {
+      "id": "e2b6df0f9034",
+      "title": "[신간] 보험·법인컨설팅 베테랑 박중환 소장, 신간...‘씨름하는 당신은 아름답다’ 출간",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34449",
+      "source": "보험저널",
+      "published_at": "2026-12-14T18:54:41+09:00"
+    },
+    {
+      "id": "0c5c3c770e57",
+      "title": "KB손해보험, 자립준비청년 지원사업 ‘런런챌린지' 6기 성료",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73374",
+      "source": "보험신보",
+      "published_at": "2026-12-14T18:53:30+09:00"
+    },
+    {
+      "id": "aaad8373f81c",
+      "title": "미래에셋생명, 공정위 CCM 4회 연속 인증…전 과정 선제적 개선 ‘우수사례’",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34446",
+      "source": "보험저널",
+      "published_at": "2026-12-14T18:19:27+09:00"
+    },
+    {
+      "id": "2458e3ac822d",
+      "title": "KB손보, ‘런런챌린지’ 6기 성료…6년간 104명 수료·72명 취·창업",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34444",
+      "source": "보험저널",
+      "published_at": "2026-12-14T18:16:40+09:00"
+    },
+    {
+      "id": "32e263603ce2",
+      "title": "DB손보, ‘2026 연말 프로미 우체통’ 진행…13년간 누적 184만명 참여",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34443",
+      "source": "보험저널",
+      "published_at": "2026-12-14T18:14:55+09:00"
+    },
+    {
+      "id": "a96deef2e6e5",
+      "title": "한화손보, 공정위 CCM 10회 연속 인증…2029년까지 21년간 자격 유지",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34440",
+      "source": "보험저널",
+      "published_at": "2026-12-14T18:10:12+09:00"
+    },
+    {
+      "id": "9dc7b17ee263",
+      "title": "보험업계 ‘소비자중심경영’ 인증… 한화손보 10회 연속 선정",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94404",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T18:06:00+09:00"
+    },
+    {
+      "id": "cb10a5c4982e",
+      "title": "[4년 분급 D-1개월] 보험사, 종합·간편건강보험 '연만기 전환' 신중 모드… 손해율·손익 따져",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34462",
+      "source": "보험저널",
+      "published_at": "2026-12-14T18:02:00+09:00"
+    },
+    {
+      "id": "416a317774b6",
+      "title": "\"보험을 가장 잘 아는 AI\"… iFA, '2026 TV조선 경영대상' AI 부문 대상",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34461",
+      "source": "보험저널",
+      "published_at": "2026-12-14T16:49:00+09:00"
+    },
+    {
+      "id": "65bce0e84714",
+      "title": "퇴직연금까지 번진 담합 조사···증권사 연말 자금조달 부담 커지나",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645750",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-14T16:28:00+09:00"
+    },
+    {
+      "id": "014bf2733bbf",
+      "title": "[11월 생보사 GA M/S] 우리인슈맨라이프…푸본현대생명 27.7% 깜짝 1위, 삼성·신한라이프 순위 하락",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34430",
+      "source": "보험저널",
+      "published_at": "2026-12-14T14:55:00+09:00"
+    },
+    {
+      "id": "70d9eb07b663",
+      "title": "[11월 생보사 GA M/S] 영진에셋…DB생명 16.7% 선두 수성, 한화·IBK연금보험 상위권 도약",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34429",
+      "source": "보험저널",
+      "published_at": "2026-12-14T14:55:00+09:00"
+    },
+    {
+      "id": "c46b1097b52c",
+      "title": "[11월 생보사 GA M/S] 원금융서비스…석 달 연속 비중 키운 신한라이프 15.0% 1위 탈환, 메트라이프와 초접전",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34428",
+      "source": "보험저널",
+      "published_at": "2026-12-14T14:55:00+09:00"
+    },
+    {
+      "id": "a5644cbe9d30",
+      "title": "[11월 생보사 GA M/S] 엠금융서비스…한화생명 10.5% 선두 유지, IBK연금·동양생명 급등 속 상위권 재편",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34427",
+      "source": "보험저널",
+      "published_at": "2026-12-14T14:55:00+09:00"
+    },
+    {
+      "id": "33915527b997",
+      "title": "[11월 생보사 GA M/S] 에이플러스에셋어드바이저…NH농협생명 16계단 급등 1위 탈환, 나홀로 20%대 독주",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34422",
+      "source": "보험저널",
+      "published_at": "2026-12-14T14:55:00+09:00"
+    },
+    {
+      "id": "bc126847bb90",
+      "title": "[11월 생보사 GA M/S] 에즈금융서비스…흥국생명 21.3% 선두 유지, 상위 3개사 구도 견고",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34421",
+      "source": "보험저널",
+      "published_at": "2026-12-14T14:55:00+09:00"
+    },
+    {
+      "id": "44a8b69512a5",
+      "title": "보험 상품설명서 전면 개편···보험료·보장내용 첫 장에 요약",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645732",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-14T14:44:00+09:00"
+    },
+    {
+      "id": "b1ed3c64a3ba",
+      "title": "[증권브리핑] 미래에셋증권, 개인연금 로보랩 출시 외",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645733",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-14T13:54:00+09:00"
+    },
+    {
+      "id": "1652b5f2b7ab",
+      "title": "어센틱금융그룹, GA업계 첫 ‘소비자중심경영’ 지정…보험 비교·추천부터 사후관리까지",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34458",
+      "source": "보험저널",
+      "published_at": "2026-12-14T13:44:00+09:00"
+    },
+    {
+      "id": "71c4932f2dc5",
+      "title": "교보생명 인사",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73385",
+      "source": "보험신보",
+      "published_at": "2026-12-14T13:26:00+09:00"
+    },
+    {
+      "id": "aeb8921bff48",
+      "title": "'보험료·보장내용·해약환급금' 첫 장에 한눈에…내년 4월 보험 '상품설명서' 확 바뀐다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34457",
+      "source": "보험저널",
+      "published_at": "2026-12-14T13:10:00+09:00"
+    },
+    {
+      "id": "127bda8a7cf8",
+      "title": "청년 고용보험 가입자 51개월 연속 감소…경력직 선호·AI 영향",
+      "url": "https://www.yna.co.kr/view/AKR20261214075200530",
+      "source": "연합뉴스",
+      "published_at": "2026-12-14T12:00:03+09:00"
+    },
+    {
+      "id": "bd4bbd38792c",
+      "title": "내년 4월부터 보험 상품설명서 바뀐다…첫 장에 핵심정보",
+      "url": "https://www.yna.co.kr/view/AKR20261214084300002",
+      "source": "연합뉴스",
+      "published_at": "2026-12-14T12:00:01+09:00"
+    },
+    {
+      "id": "911d03494150",
+      "title": "금감원 \"조직개편 공시서류 13.6%에 정정요구…안내 강화\"",
+      "url": "https://www.yna.co.kr/view/AKR20261214085100002",
+      "source": "연합뉴스",
+      "published_at": "2026-12-14T12:00:00+09:00"
+    },
+    {
+      "id": "14af106eb3db",
+      "title": "상법 개정에도 주주보호 미흡···금감원, 조직개편 공시심사 사례 공개",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645709",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-14T12:00:00+09:00"
+    },
+    {
+      "id": "3877d72081d4",
+      "title": "고용보험 가입자, 청년만 51개월째↓…\"AI 확산에 채용 줄어\"",
+      "url": "https://www.newsis.com/view/NISX20261214_0003907711",
+      "source": "뉴시스",
+      "published_at": "2026-12-14T12:00:00+09:00"
+    },
+    {
+      "id": "76db07a70677",
+      "title": "보험 상품설명서, 내년 4월 개편… 핵심정보 첫 장에 모은다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94394",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T12:00:00+09:00"
+    },
+    {
+      "id": "4ca414870500",
+      "title": "김용태 보험GA협회장 “금융, 국민 삶 지키는 버팀목 돼야”…‘사람 살리는 금융’ 동참",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34455",
+      "source": "보험저널",
+      "published_at": "2026-12-14T11:46:00+09:00"
+    },
+    {
+      "id": "140f43dc9635",
+      "title": "신한라이프, ‘소비자중심경영’ 6회 연속 지정사업자 선정",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73386",
+      "source": "보험신보",
+      "published_at": "2026-12-14T11:30:00+09:00"
+    },
+    {
+      "id": "0ef2d981ef2d",
+      "title": "KB손해보험, ‘런런챌린지’ 6기 성료… 자립준비청년의 꿈 실현 도와",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94388",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T11:06:00+09:00"
+    },
+    {
+      "id": "60ab31b00c0d",
+      "title": "미래에셋생명, 소비자중심경영 사업자 지정 4회 연속 획득",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73380",
+      "source": "보험신보",
+      "published_at": "2026-12-14T10:52:00+09:00"
+    },
+    {
+      "id": "11fd26fb9578",
+      "title": "미래에셋증권, '개인연금 로보랩' 출시…\"실제 매매까지 수행\"",
+      "url": "https://www.yna.co.kr/view/AKR20261214055400008",
+      "source": "연합뉴스",
+      "published_at": "2026-12-14T10:32:30+09:00"
+    },
+    {
+      "id": "ae1b81caa87f",
+      "title": "국민연금 보험료율 내년 첫 두 자릿수 진입…직장인 5%·지역가입자 10% 부담",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34453",
+      "source": "보험저널",
+      "published_at": "2026-12-14T10:27:00+09:00"
+    },
+    {
+      "id": "3266400cec69",
+      "title": "특집-보험GA협회 선정 ‘2026 우수인증설계사’ 인터뷰 [남기상 메트라이프금융서비스 대치사업단 진우지점 멘토]",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73370",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "8984847b126d",
+      "title": "특집-보험GA협회 선정 ‘2026 우수인증설계사’ 인터뷰 [김란아 메트라이프금융서비스 서부사업단 나우지점 지점장]",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73369",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "9b0f1806fffe",
+      "title": "특집-보험GA협회 선정 ‘2026 우수인증설계사’ 인터뷰 [김승연 메트라이프금융서비스 S&P사업단 대구지점 FP]",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73368",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "0069d025fc57",
+      "title": "성공적 영업위한 고객관리시장 확대-보험 리모델링에서 보장 업그레이드의 시대로",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73367",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "f2699cd11bd8",
+      "title": "현장컨설팅-‘나 홀로 가구’의 생존을 지키는 보험컨설팅[2]",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73366",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "0d712e2fa9b1",
+      "title": "영업 25시-보험약관 ‘요건 충족’은 시작일 뿐",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73364",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "d833646b2a13",
+      "title": "▨보험GA 준법·내부통제 체크리스트 북▨-개인정보 유출 통지 및 신고등",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73363",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "84b84a038988",
+      "title": "제휴GA 설계사 개인정보보호 두텁게",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73358",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "08d6c39a62ab",
+      "title": "외화보험 비대면 계약관리 서비스 고객 편의성 우선 다양한 기능 보강",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73357",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "fed39194b830",
+      "title": "개인정보유출 배책보험 최적 가입금액 상향은 여전 제자리",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73356",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "e6960a4d7cbc",
+      "title": "대형 손보사 AI 데이터 관리체계 구축 본격화",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73355",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "d1d5686901d9",
+      "title": "지자체 기후보험 안정적 정착 기대",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73354",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "8ce648228897",
+      "title": "GA업계, “왜 부정적 시각만 강조하나”",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73351",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "af8dc0dc7cc0",
+      "title": "EU 자연재해보험 공통 정의체계 마련 국내 손보사도 영향",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73350",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "ece02356a84e",
+      "title": "GA, ‘금융소비자보호 실태평가’ 대비",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73348",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "6889112e8914",
+      "title": "하나손해보험, ‘하나더넥스트 치매플러스보험’ 환자·가족 ‘희망’ 적극 반영",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73344",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "bb78d0e3527c",
+      "title": "[사설] 기후보험 발전 다각적인 협력이 우선이다",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73335",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "058a84a5584e",
+      "title": "[사설] 개인정보유출 배책보험 개선 서둘러야 한다",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73334",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "c58642b2b9f9",
+      "title": "▨본지·화재보험협회 공동기획-‘국민의 내일을 지키는 화재안전망’[3]",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73333",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "ff2e04a557ae",
+      "title": "보험연수원, ‘보험영업 실손의료비 마스터’ 교육",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73331",
+      "source": "보험신보",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "37e121664dcf",
+      "title": "의료 혁신이 바꾸는 보험산업, 보장과 위험관리 새 과제",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94349",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "1ac391993aee",
+      "title": "미래에셋생명, CSM 중심 성장 지속… 보험·투자 수익원 다변화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94344",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "31054d016ebc",
+      "title": "예보, 부실 보험사 정리제도 개편… 계약 조건 변경·이전 검토",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94342",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "92d4104540e9",
+      "title": "보험사, 조직 재편 본격화… 미래 성장동력 확보",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94341",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "5461312bee24",
+      "title": "설계사의 새로운 업무 파트너 AI… 가입 설계부터 고객관리까지",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94340",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "a2db7f72bf1f",
+      "title": "보험사 자본건전성 관리 전환점… 기본자본 확보가 관건",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94329",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "c5aa9e59bc6f",
+      "title": "보험사 위험관리 공시 확대… “시장 감시 기능 높인다”",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94323",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "1d47f5445b5b",
+      "title": "겨울철 맞은 車보험, 손해율 개선 흐름 이어질까",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94322",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "174c1e6bcba6",
+      "title": "보험산업 경쟁구도 재편… 기술·자본·고객경험이 좌우",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94321",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "e96f5e8d55a3",
+      "title": "보험약관 ‘필요한 내용만 쏙’… 보험금 분쟁 줄인다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94318",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "912a484132b6",
+      "title": "[은지 아빠의 인생 2막 준비학교] 치료와 노후 책임지는 건강보험",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94315",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "eb4a78074007",
+      "title": "중국 광둥성, 장기요양보험 전면 도입 추진",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94298",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "988bd5eaee0b",
+      "title": "중국 보험업계, AI 서비스 위험 보장 확대",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94297",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "1ec15d98b265",
+      "title": "대만, 내년부터 건강보험 입원 본인부담금 상한 인상 추진",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94294",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "c23db51bef56",
+      "title": "에이온, 아시아 데이터센터 건설 지원 전용 보험 프로그램 출시",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94292",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "7bc9d2d5f624",
+      "title": "일본 개인보험 신계약 금액 1.6% 감소… 해약환급금은 29.2% 급증",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94291",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "3ce61bf4fa0a",
+      "title": "[2026 소비자보호인증설계사 ― 축사] 보험대리점업계가 추구하는 ‘소비자보호 실천’의 상징이자 새로운 기준",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94289",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "ffa7d9eb86c8",
+      "title": "개인 부담 커진 설계사 DB 영업… GA 중심으로 무게 이동",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94288",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "cd60a9a1b89f",
+      "title": "[2026 소비자보호인증설계사] 보험 판매 넘어 고객관리로… ‘소비자보호인증설계사’ 육성",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94287",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "a27c250e1017",
+      "title": "[티금융서비스의 머니 프리즘] 2027년 보험 판매수수료 개편, 영업 관행도 바뀔까",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94285",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "5c1cb90ec65d",
+      "title": "무디스, 일본 보험산업 성장전략·리스크 관리 과제 조명",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94284",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "80620af2a057",
+      "title": "[오동근의 보험맹 탈출하기] 치매 부모님 보험금, 대리청구인 없으면 발만 동동",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94283",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T09:00:00+09:00"
+    },
+    {
+      "id": "d1794aeb3037",
+      "title": "국민연금만 믿다간 부족하다…50대부터 1억 만드는 노후 준비법",
+      "url": "https://www.newsis.com/view/NISX20261211_0003905542",
+      "source": "뉴시스",
+      "published_at": "2026-12-14T00:00:00+09:00"
+    },
+    {
+      "id": "54f5d9de3b56",
+      "title": "[시론] DC 퇴직연금, 근로자 홀로 감당할 일인가",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94281",
+      "source": "한국보험신문",
+      "published_at": "2026-12-14T00:00:00+09:00"
+    }
+  ],
+  "report": {
+    "version": 1,
+    "title": "보험영업 주간 리포트",
+    "executive_summary": [
+      {
+        "text": "이번 주 보험영업에서 우선 점검할 쟁점은 보상 구조 변화와 장기 계약관리 · 모집 품질과 사후관리 책임 · 판매 성장과 자본 부담의 균형입니다. 아래 분석은 해당 기간에 확인된 보도와 원문 근거를 묶어 정리했습니다.",
+        "source_ids": [],
+        "kind": "overview"
+      },
+      {
+        "text": "2026년을 마무리하면서 보험업계의 가장 큰 관심사는 단연 판매수수료 제도의 변화다. 2027년과 2028년에는 4년 분급이 적용되고, 2029년부터는 7년 분급 체계로 전환된다. 수수료 지급 시점이 달라지는 논의는 초기 모집 실적과 장기 유지관리를 함께 설계해야 한다는 과제를 보여줍니다. 초기 수입만으로 조직 운영을 판단하기 어렵습니다.",
+        "source_ids": [
+          "a27c250e1017"
+        ],
+        "kind": "fact_and_interpretation"
+      },
+      {
+        "text": "개인정보의 분실·도난·유출(이하 유출 등이라 한다)은 법령이나 회사의 자유로운 의사에 의하지 않고 개인정보가 회사의 관리·통제권을 벗어나 제3자가 그 내용을 알 수 있는 상태에 이르게 된 것을 말한다. 모집 품질 이슈는 신계약 규모와 함께 설명·계약관리 과정도 성과로 관리해야 한다는 점을 보여줍니다. 판매 이후의 민원·해지 부담까지 연결해 볼 필요가 있습니다.",
+        "source_ids": [
+          "d833646b2a13"
+        ],
+        "kind": "fact_and_interpretation"
+      },
+      {
+        "text": "보험사의 자본건전성 관리에서 자본의 규모뿐 아니라 구성도 중요해지고 있다. ■ 주가 하락에 가용자본 감소… 지급여력비율 하락지난 9일 금융감독원(이하 금감원)에 따르면 2026년 9월 말 보험사의 경과조치 적용 후 지급여력비율은 214.9%로 직전 분기 말보다 0.3%포인트(p) 하락했다. 자본·건전성 지표는 판매 성장과 다른 방향으로 움직일 수 있습니다. 단기 판매 확대를 평가할 때 장기 보장 부담과 자본 관리의 맥락도 함께 읽어야 합니다.",
+        "source_ids": [
+          "a2db7f72bf1f"
+        ],
+        "kind": "fact_and_interpretation"
+      }
+    ],
+    "sections": [
+      {
+        "id": "fees",
+        "title": "수수료·제도 변화",
+        "article_count": 2,
+        "angle": "보상 구조 변화와 장기 계약관리",
+        "developments": [
+          {
+            "text": "2026년을 마무리하면서 보험업계의 가장 큰 관심사는 단연 판매수수료 제도의 변화다. 2027년과 2028년에는 4년 분급이 적용되고, 2029년부터는 7년 분급 체계로 전환된다.",
+            "source_ids": [
+              "a27c250e1017"
+            ],
+            "kind": "fact"
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "수수료 지급 시점이 달라지는 논의는 초기 모집 실적과 장기 유지관리를 함께 설계해야 한다는 과제를 보여줍니다. 초기 수입만으로 조직 운영을 판단하기 어렵습니다.",
+            "source_ids": [
+              "a27c250e1017"
+            ],
+            "kind": "interpretation"
+          }
+        ],
+        "actions": [
+          {
+            "owner": "영업기획·육성 담당",
+            "task": "확정된 적용 기준을 확인한 뒤 모집 초기와 유지 단계의 수입·업무를 나눠 설명하고, 정착지원·교육·고객관리 계획을 함께 점검하세요.",
+            "metrics": [
+              "초기·유지 수입 구성",
+              "계약 유지율",
+              "정착률",
+              "고객관리 이행률"
+            ],
+            "source_ids": [
+              "a27c250e1017"
+            ]
+          }
+        ],
+        "references": [
+          {
+            "id": "a27c250e1017",
+            "title": "[티금융서비스의 머니 프리즘] 2027년 보험 판매수수료 개편, 영업 관행도 바뀔까",
+            "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94285",
+            "source": "한국보험신문",
+            "published_at": "2026-12-14T09:00:00+09:00"
+          }
+        ]
+      },
+      {
+        "id": "control",
+        "title": "소비자보호·내부통제",
+        "article_count": 6,
+        "angle": "모집 품질과 사후관리 책임 · 시장 변화의 현장 적용",
+        "developments": [
+          {
+            "text": "개인정보의 분실·도난·유출(이하 유출 등이라 한다)은 법령이나 회사의 자유로운 의사에 의하지 않고 개인정보가 회사의 관리·통제권을 벗어나 제3자가 그 내용을 알 수 있는 상태에 이르게 된 것을 말한다.",
+            "source_ids": [
+              "d833646b2a13"
+            ],
+            "kind": "fact"
+          },
+          {
+            "text": "상법 개정에도 기업의 합병 등 조직개편 과정에서 일반주주 보호를 위한 정보 제공이 미흡한 것으로 나타났다. 14일 금감원은 기업들이 조직개편 추진 초기부터 주주 보호 절차와 공시사항을 체계적으로 준비할 수 있도록 특별위원회 설치·운영, 외부전문가 검토 등 공정성 강화 조치에 관한 세부 심사 고려사항을 제시했다.",
+            "source_ids": [
+              "14af106eb3db"
+            ],
+            "kind": "fact"
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "모집 품질 이슈는 신계약 규모와 함께 설명·계약관리 과정도 성과로 관리해야 한다는 점을 보여줍니다. 판매 이후의 민원·해지 부담까지 연결해 볼 필요가 있습니다.",
+            "source_ids": [
+              "d833646b2a13"
+            ],
+            "kind": "interpretation"
+          },
+          {
+            "text": "이 보도의 현장 의미는 실제로 달라지는 고객 접점과 운영 조건을 확인해야 판단할 수 있습니다.",
+            "source_ids": [
+              "14af106eb3db"
+            ],
+            "kind": "interpretation"
+          }
+        ],
+        "actions": [
+          {
+            "owner": "준법·지점 관리자",
+            "task": "반복되는 설명 오류와 민원 유형을 교육 사례로 바꾸고, 청약 이후 고객 확인·담당자 지정·유지관리 절차의 이행 여부를 확인하세요.",
+            "metrics": [
+              "민원 유형",
+              "조기 해지",
+              "담당자 지정률",
+              "교육 후 오류 재발"
+            ],
+            "source_ids": [
+              "d833646b2a13"
+            ]
+          },
+          {
+            "owner": "영업관리 담당",
+            "task": "원문에서 변화 주체와 적용 범위를 확인하고, 담당 채널의 상담·계약관리 과정 중 바뀌는 항목을 정리하세요.",
+            "metrics": [
+              "변경 항목",
+              "대상 고객",
+              "후속 발표"
+            ],
+            "source_ids": [
+              "14af106eb3db"
+            ]
+          }
+        ],
+        "references": [
+          {
+            "id": "d833646b2a13",
+            "title": "▨보험GA 준법·내부통제 체크리스트 북▨-개인정보 유출 통지 및 신고등",
+            "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73363",
+            "source": "보험신보",
+            "published_at": "2026-12-14T09:00:00+09:00"
+          },
+          {
+            "id": "14af106eb3db",
+            "title": "상법 개정에도 주주보호 미흡···금감원, 조직개편 공시심사 사례 공개",
+            "url": "https://www.seoulfn.com/news/articleView.html?idxno=645709",
+            "source": "서울파이낸스",
+            "published_at": "2026-12-14T12:00:00+09:00"
+          }
+        ]
+      },
+      {
+        "id": "results",
+        "title": "보험사 실적·건전성",
+        "article_count": 4,
+        "angle": "판매 성장과 자본 부담의 균형 · 실적의 규모와 이익의 구성",
+        "developments": [
+          {
+            "text": "보험사의 자본건전성 관리에서 자본의 규모뿐 아니라 구성도 중요해지고 있다. ■ 주가 하락에 가용자본 감소… 지급여력비율 하락지난 9일 금융감독원(이하 금감원)에 따르면 2026년 9월 말 보험사의 경과조치 적용 후 지급여력비율은 214.9%로 직전 분기 말보다 0.3%포인트(p) 하락했다.",
+            "source_ids": [
+              "a2db7f72bf1f"
+            ],
+            "kind": "fact"
+          },
+          {
+            "text": "미래에셋생명이 건강상해보험을 중심으로 보장성보험 경쟁력을 높이며 미래 이익 기반을 확대하고 있다. CSM은 보험사가 미래에 보험 서비스를 제공하면서 인식하게 될 예상 이익을 나타내는 회계지표로, 새 보험회계 국제기준(IFRS17) 도입 이후 보험사의 미래 수익성을 보여주는 핵심 지표로 사용되고 있다.",
+            "source_ids": [
+              "1ac391993aee"
+            ],
+            "kind": "fact"
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "자본·건전성 지표는 판매 성장과 다른 방향으로 움직일 수 있습니다. 단기 판매 확대를 평가할 때 장기 보장 부담과 자본 관리의 맥락도 함께 읽어야 합니다.",
+            "source_ids": [
+              "a2db7f72bf1f"
+            ],
+            "kind": "interpretation"
+          },
+          {
+            "text": "실적의 규모와 이익의 구성은 구분해서 봐야 합니다. 보험 본업과 투자손익이 다른 방향이면 한 가지 지표만으로 판매 경쟁력을 평가하기 어렵습니다.",
+            "source_ids": [
+              "1ac391993aee"
+            ],
+            "kind": "interpretation"
+          }
+        ],
+        "actions": [
+          {
+            "owner": "영업기획·경영분석 담당",
+            "task": "공시 기준과 연결·별도 범위를 맞춰 순이익·CSM·지급여력 지표를 함께 보고, 상품·영업전략 변화의 배경을 교육 자료에 반영하세요.",
+            "metrics": [
+              "지급여력 지표",
+              "CSM",
+              "순이익",
+              "공시 기준 범위"
+            ],
+            "source_ids": [
+              "a2db7f72bf1f"
+            ]
+          },
+          {
+            "owner": "경영분석·영업기획 담당",
+            "task": "전년·전분기 비교의 기준 기간을 맞추고 보험손익·투자손익·CSM을 구분해, 영업 현장에 전달할 핵심 변화를 정리하세요.",
+            "metrics": [
+              "보험손익",
+              "투자손익",
+              "CSM",
+              "동일 기간 비교"
+            ],
+            "source_ids": [
+              "1ac391993aee"
+            ]
+          }
+        ],
+        "references": [
+          {
+            "id": "a2db7f72bf1f",
+            "title": "보험사 자본건전성 관리 전환점… 기본자본 확보가 관건",
+            "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94329",
+            "source": "한국보험신문",
+            "published_at": "2026-12-14T09:00:00+09:00"
+          },
+          {
+            "id": "1ac391993aee",
+            "title": "미래에셋생명, CSM 중심 성장 지속… 보험·투자 수익원 다변화",
+            "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94344",
+            "source": "한국보험신문",
+            "published_at": "2026-12-14T09:00:00+09:00"
+          }
+        ]
+      },
+      {
+        "id": "channel",
+        "title": "GA·설계사·영업조직",
+        "article_count": 15,
+        "angle": "노후소득 설계와 비교 기준 · 디지털 도구와 상담 과정의 변화",
+        "developments": [
+          {
+            "text": "2026년 11월 영진에셋의 생보사 채널 신계약 실적은 약 16억 9,732만원으로 전월(약 18억 1,816만원)보다 약 1억 2,084만원 줄었다. DB생명은 전월 17.4%에서 11월 16.7%로 비중이 0.7%포인트 소폭 낮아졌으나, 2위권과의 격차를 4%포인트 이상으로 유지하며 선두 체제를 공고히 했다.",
+            "source_ids": [
+              "70d9eb07b663"
+            ],
+            "kind": "fact"
+          },
+          {
+            "text": "정부가 인공지능(AI)의 일상화를 추진하는 가운데 보험영업 현장에서도 AI 활용이 확대되고 있다. 과학기술정보통신부는 지난 2일 전 국민 대상 AI 서비스의 공동 브랜드를 ‘모두의 AI’로 확정하고 오는 15일 SK텔레콤·카카오·KT의 AI 서비스 3종을 동시에 출시한다고 밝혔다.",
+            "source_ids": [
+              "5461312bee24"
+            ],
+            "kind": "fact"
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "연금 관련 경쟁은 연금액뿐 아니라 준비 시점과 수령 조건을 함께 설명할 때 상담 가치로 이어집니다. 서로 다른 조건의 수치를 그대로 비교하면 고객 판단이 어려워질 수 있습니다.",
+            "source_ids": [
+              "70d9eb07b663"
+            ],
+            "kind": "interpretation"
+          },
+          {
+            "text": "새 도구의 도입 효과는 이용 건수보다 상담 준비·계약 처리 과정이 실제로 개선되는지로 확인할 필요가 있습니다.",
+            "source_ids": [
+              "5461312bee24"
+            ],
+            "kind": "interpretation"
+          }
+        ],
+        "actions": [
+          {
+            "owner": "상품교육·상담 담당",
+            "task": "가입 나이·납입 기간·개시 나이·보증 조건을 맞춘 비교표를 만들고, 중도 활용 여부에 따른 수령 구조도 함께 설명하세요.",
+            "metrics": [
+              "동일 조건 비교",
+              "개시 시점",
+              "보증 조건",
+              "상담 후 전환"
+            ],
+            "source_ids": [
+              "70d9eb07b663"
+            ]
+          },
+          {
+            "owner": "디지털·영업지원 담당",
+            "task": "시범 사용 지점을 정해 상담 준비 시간과 처리 오류, 실제 활용률을 기록하고 효과가 확인된 업무부터 교육을 확대하세요.",
+            "metrics": [
+              "실사용률",
+              "상담 준비 시간",
+              "처리 오류",
+              "교육 후 활용"
+            ],
+            "source_ids": [
+              "5461312bee24"
+            ]
+          }
+        ],
+        "references": [
+          {
+            "id": "70d9eb07b663",
+            "title": "[11월 생보사 GA M/S] 영진에셋…DB생명 16.7% 선두 수성, 한화·IBK연금보험 상위권 도약",
+            "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34429",
+            "source": "보험저널",
+            "published_at": "2026-12-14T14:55:00+09:00"
+          },
+          {
+            "id": "5461312bee24",
+            "title": "설계사의 새로운 업무 파트너 AI… 가입 설계부터 고객관리까지",
+            "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94340",
+            "source": "한국보험신문",
+            "published_at": "2026-12-14T09:00:00+09:00"
+          }
+        ]
+      },
+      {
+        "id": "product",
+        "title": "종신·연금·상품 경쟁",
+        "article_count": 12,
+        "angle": "노후소득 설계와 비교 기준 · 상품 차별화와 고객 적합성",
+        "developments": [
+          {
+            "text": "[서울=뉴시스]장인혜 인턴 기자 = 국민연금과 퇴직연금만으로 부족한 노후 생활비, 50대부터 개인연금을 준비하면 60세까지 1억원 이상의 노후자금을 마련할 수 있다는 전문가 조언이 나왔다. 그는 \"50대부터 매년 900만원씩 10년간 저축하면 원금만 9000만원\"이라며 \"정기예금 수준의 수익률만 내도 복리 효과로 약 1억원을 모을 수 있다\"고 언급했다.",
+            "source_ids": [
+              "d1794aeb3037"
+            ],
+            "kind": "fact"
+          },
+          {
+            "text": "의료기술의 발전으로 과거 치료가 어려웠던 질환의 치료 가능성이 높아지고 있지만, 보험산업에는 새로운 비용 부담으로 작용하고 있다. 글로벌 보험중개·컨설팅업체 윌리스타워스왓슨(WTW)이 지난달 19일 발표한 ‘2027년 글로벌 의료비 동향 조사’에 따르면 내년 세계 단체의료보험 비용 증가율은 10.2%로 전망됐다.",
+            "source_ids": [
+              "37e121664dcf"
+            ],
+            "kind": "fact"
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "연금 관련 경쟁은 연금액뿐 아니라 준비 시점과 수령 조건을 함께 설명할 때 상담 가치로 이어집니다. 서로 다른 조건의 수치를 그대로 비교하면 고객 판단이 어려워질 수 있습니다.",
+            "source_ids": [
+              "d1794aeb3037"
+            ],
+            "kind": "interpretation"
+          },
+          {
+            "text": "신상품의 차별점은 고객의 보장 공백과 연결될 때 상담 근거가 됩니다. 보장 확대나 가입 조건의 차이가 어떤 고객에게 유효한지 구체화할 필요가 있습니다.",
+            "source_ids": [
+              "37e121664dcf"
+            ],
+            "kind": "interpretation"
+          }
+        ],
+        "actions": [
+          {
+            "owner": "상품교육·상담 담당",
+            "task": "가입 나이·납입 기간·개시 나이·보증 조건을 맞춘 비교표를 만들고, 중도 활용 여부에 따른 수령 구조도 함께 설명하세요.",
+            "metrics": [
+              "동일 조건 비교",
+              "개시 시점",
+              "보증 조건",
+              "상담 후 전환"
+            ],
+            "source_ids": [
+              "d1794aeb3037"
+            ]
+          },
+          {
+            "owner": "상품교육·상담 담당",
+            "task": "기사의 차별점을 대상 고객·가입 조건·보장 범위·제한 사항으로 나눠 비교하고, 기존 상품과 달라진 설명 포인트를 정리하세요.",
+            "metrics": [
+              "고객군별 상담",
+              "가입 조건",
+              "보장·제한 사항",
+              "상담 후 전환"
+            ],
+            "source_ids": [
+              "37e121664dcf"
+            ]
+          }
+        ],
+        "references": [
+          {
+            "id": "d1794aeb3037",
+            "title": "국민연금만 믿다간 부족하다…50대부터 1억 만드는 노후 준비법",
+            "url": "https://www.newsis.com/view/NISX20261211_0003905542",
+            "source": "뉴시스",
+            "published_at": "2026-12-14T00:00:00+09:00"
+          },
+          {
+            "id": "37e121664dcf",
+            "title": "의료 혁신이 바꾸는 보험산업, 보장과 위험관리 새 과제",
+            "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94349",
+            "source": "한국보험신문",
+            "published_at": "2026-12-14T09:00:00+09:00"
+          }
+        ]
+      },
+      {
+        "id": "strategy",
+        "title": "보험사·시장 동향",
+        "article_count": 40,
+        "angle": "노후소득 설계와 비교 기준 · 디지털 도구와 상담 과정의 변화",
+        "developments": [
+          {
+            "text": "과거 건강보험은 암·뇌졸중·심장질환 등 큰 병에 걸렸을 때 진단비를 얼마나 받을 수 있는가에 초점이 맞춰져 있었다. 암 진단을 받으면 약속한 보험금을 한꺼번에 지급하는 방식이 대표적이다.",
+            "source_ids": [
+              "912a484132b6"
+            ],
+            "kind": "fact"
+          },
+          {
+            "text": "[서울=뉴시스] 고홍주 기자 = 고용보험 가입자가 11개월 연속 20만명 후반대 증가세를 이어가고 있지만 29세 이하 청년층만 51개월째 감소하고 있다. 감소폭도 7월 7700명에서 8월 9800명, 9월 1만300명, 10월 1만5000명 등으로 4개월 연속 확대됐다.",
+            "source_ids": [
+              "3877d72081d4"
+            ],
+            "kind": "fact"
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "연금 관련 경쟁은 연금액뿐 아니라 준비 시점과 수령 조건을 함께 설명할 때 상담 가치로 이어집니다. 서로 다른 조건의 수치를 그대로 비교하면 고객 판단이 어려워질 수 있습니다.",
+            "source_ids": [
+              "912a484132b6"
+            ],
+            "kind": "interpretation"
+          },
+          {
+            "text": "새 도구의 도입 효과는 이용 건수보다 상담 준비·계약 처리 과정이 실제로 개선되는지로 확인할 필요가 있습니다.",
+            "source_ids": [
+              "3877d72081d4"
+            ],
+            "kind": "interpretation"
+          }
+        ],
+        "actions": [
+          {
+            "owner": "상품교육·상담 담당",
+            "task": "가입 나이·납입 기간·개시 나이·보증 조건을 맞춘 비교표를 만들고, 중도 활용 여부에 따른 수령 구조도 함께 설명하세요.",
+            "metrics": [
+              "동일 조건 비교",
+              "개시 시점",
+              "보증 조건",
+              "상담 후 전환"
+            ],
+            "source_ids": [
+              "912a484132b6"
+            ]
+          },
+          {
+            "owner": "디지털·영업지원 담당",
+            "task": "시범 사용 지점을 정해 상담 준비 시간과 처리 오류, 실제 활용률을 기록하고 효과가 확인된 업무부터 교육을 확대하세요.",
+            "metrics": [
+              "실사용률",
+              "상담 준비 시간",
+              "처리 오류",
+              "교육 후 활용"
+            ],
+            "source_ids": [
+              "3877d72081d4"
+            ]
+          }
+        ],
+        "references": [
+          {
+            "id": "912a484132b6",
+            "title": "[은지 아빠의 인생 2막 준비학교] 치료와 노후 책임지는 건강보험",
+            "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94315",
+            "source": "한국보험신문",
+            "published_at": "2026-12-14T09:00:00+09:00"
+          },
+          {
+            "id": "3877d72081d4",
+            "title": "고용보험 가입자, 청년만 51개월째↓…\"AI 확산에 채용 줄어\"",
+            "url": "https://www.newsis.com/view/NISX20261214_0003907711",
+            "source": "뉴시스",
+            "published_at": "2026-12-14T12:00:00+09:00"
+          }
+        ]
+      }
+    ],
+    "management": [
+      {
+        "title": "보상 구조 변화와 장기 계약관리",
+        "text": "수수료 지급 시점이 달라지는 논의는 초기 모집 실적과 장기 유지관리를 함께 설계해야 한다는 과제를 보여줍니다. 초기 수입만으로 조직 운영을 판단하기 어렵습니다. 확정된 적용 기준을 확인한 뒤 모집 초기와 유지 단계의 수입·업무를 나눠 설명하고, 정착지원·교육·고객관리 계획을 함께 점검하세요.",
+        "source_ids": [
+          "a27c250e1017"
+        ],
+        "kind": "interpretation"
+      },
+      {
+        "title": "모집 품질과 사후관리 책임",
+        "text": "모집 품질 이슈는 신계약 규모와 함께 설명·계약관리 과정도 성과로 관리해야 한다는 점을 보여줍니다. 판매 이후의 민원·해지 부담까지 연결해 볼 필요가 있습니다. 반복되는 설명 오류와 민원 유형을 교육 사례로 바꾸고, 청약 이후 고객 확인·담당자 지정·유지관리 절차의 이행 여부를 확인하세요.",
+        "source_ids": [
+          "d833646b2a13"
+        ],
+        "kind": "interpretation"
+      }
+    ],
+    "agenda": [
+      {
+        "issue": "보상 구조 변화와 장기 계약관리",
+        "owner": "영업기획·육성 담당",
+        "task": "확정된 적용 기준을 확인한 뒤 모집 초기와 유지 단계의 수입·업무를 나눠 설명하고, 정착지원·교육·고객관리 계획을 함께 점검하세요.",
+        "watch": "적용 일정·대상과 유지 단계의 지급·환수 기준",
+        "metrics": [
+          "초기·유지 수입 구성",
+          "계약 유지율",
+          "정착률",
+          "고객관리 이행률"
+        ],
+        "source_ids": [
+          "a27c250e1017"
+        ]
+      },
+      {
+        "issue": "모집 품질과 사후관리 책임",
+        "owner": "준법·지점 관리자",
+        "task": "반복되는 설명 오류와 민원 유형을 교육 사례로 바꾸고, 청약 이후 고객 확인·담당자 지정·유지관리 절차의 이행 여부를 확인하세요.",
+        "watch": "동일한 모집 오류와 민원의 반복 여부",
+        "metrics": [
+          "민원 유형",
+          "조기 해지",
+          "담당자 지정률",
+          "교육 후 오류 재발"
+        ],
+        "source_ids": [
+          "d833646b2a13"
+        ]
+      },
+      {
+        "issue": "판매 성장과 자본 부담의 균형",
+        "owner": "영업기획·경영분석 담당",
+        "task": "공시 기준과 연결·별도 범위를 맞춰 순이익·CSM·지급여력 지표를 함께 보고, 상품·영업전략 변화의 배경을 교육 자료에 반영하세요.",
+        "watch": "자본 지표의 공시 기준과 보완 계획",
+        "metrics": [
+          "지급여력 지표",
+          "CSM",
+          "순이익",
+          "공시 기준 범위"
+        ],
+        "source_ids": [
+          "a2db7f72bf1f"
+        ]
+      },
+      {
+        "issue": "노후소득 설계와 비교 기준",
+        "owner": "상품교육·상담 담당",
+        "task": "가입 나이·납입 기간·개시 나이·보증 조건을 맞춘 비교표를 만들고, 중도 활용 여부에 따른 수령 구조도 함께 설명하세요.",
+        "watch": "노후소득 기능의 조건과 고객군별 상담 반응",
+        "metrics": [
+          "동일 조건 비교",
+          "개시 시점",
+          "보증 조건",
+          "상담 후 전환"
+        ],
+        "source_ids": [
+          "70d9eb07b663"
+        ]
+      }
+    ],
+    "timeline": [],
+    "continuity": [
+      "보상 구조 변화와 장기 계약관리",
+      "모집 품질과 사후관리 책임",
+      "판매 성장과 자본 부담의 균형"
+    ],
+    "references": [
+      {
+        "id": "a27c250e1017",
+        "title": "[티금융서비스의 머니 프리즘] 2027년 보험 판매수수료 개편, 영업 관행도 바뀔까",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94285",
+        "source": "한국보험신문",
+        "published_at": "2026-12-14T09:00:00+09:00"
+      },
+      {
+        "id": "d833646b2a13",
+        "title": "▨보험GA 준법·내부통제 체크리스트 북▨-개인정보 유출 통지 및 신고등",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73363",
+        "source": "보험신보",
+        "published_at": "2026-12-14T09:00:00+09:00"
+      },
+      {
+        "id": "a2db7f72bf1f",
+        "title": "보험사 자본건전성 관리 전환점… 기본자본 확보가 관건",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94329",
+        "source": "한국보험신문",
+        "published_at": "2026-12-14T09:00:00+09:00"
+      },
+      {
+        "id": "14af106eb3db",
+        "title": "상법 개정에도 주주보호 미흡···금감원, 조직개편 공시심사 사례 공개",
+        "url": "https://www.seoulfn.com/news/articleView.html?idxno=645709",
+        "source": "서울파이낸스",
+        "published_at": "2026-12-14T12:00:00+09:00"
+      },
+      {
+        "id": "70d9eb07b663",
+        "title": "[11월 생보사 GA M/S] 영진에셋…DB생명 16.7% 선두 수성, 한화·IBK연금보험 상위권 도약",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34429",
+        "source": "보험저널",
+        "published_at": "2026-12-14T14:55:00+09:00"
+      },
+      {
+        "id": "5461312bee24",
+        "title": "설계사의 새로운 업무 파트너 AI… 가입 설계부터 고객관리까지",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94340",
+        "source": "한국보험신문",
+        "published_at": "2026-12-14T09:00:00+09:00"
+      },
+      {
+        "id": "d1794aeb3037",
+        "title": "국민연금만 믿다간 부족하다…50대부터 1억 만드는 노후 준비법",
+        "url": "https://www.newsis.com/view/NISX20261211_0003905542",
+        "source": "뉴시스",
+        "published_at": "2026-12-14T00:00:00+09:00"
+      },
+      {
+        "id": "37e121664dcf",
+        "title": "의료 혁신이 바꾸는 보험산업, 보장과 위험관리 새 과제",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94349",
+        "source": "한국보험신문",
+        "published_at": "2026-12-14T09:00:00+09:00"
+      },
+      {
+        "id": "1ac391993aee",
+        "title": "미래에셋생명, CSM 중심 성장 지속… 보험·투자 수익원 다변화",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94344",
+        "source": "한국보험신문",
+        "published_at": "2026-12-14T09:00:00+09:00"
+      },
+      {
+        "id": "912a484132b6",
+        "title": "[은지 아빠의 인생 2막 준비학교] 치료와 노후 책임지는 건강보험",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94315",
+        "source": "한국보험신문",
+        "published_at": "2026-12-14T09:00:00+09:00"
+      },
+      {
+        "id": "3877d72081d4",
+        "title": "고용보험 가입자, 청년만 51개월째↓…\"AI 확산에 채용 줄어\"",
+        "url": "https://www.newsis.com/view/NISX20261214_0003907711",
+        "source": "뉴시스",
+        "published_at": "2026-12-14T12:00:00+09:00"
+      },
+      {
+        "id": "ff2e04a557ae",
+        "title": "보험연수원, ‘보험영업 실손의료비 마스터’ 교육",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73331",
+        "source": "보험신보",
+        "published_at": "2026-12-14T09:00:00+09:00"
+      },
+      {
+        "id": "c46b1097b52c",
+        "title": "[11월 생보사 GA M/S] 원금융서비스…석 달 연속 비중 키운 신한라이프 15.0% 1위 탈환, 메트라이프와 초접전",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34428",
+        "source": "보험저널",
+        "published_at": "2026-12-14T14:55:00+09:00"
+      },
+      {
+        "id": "84b84a038988",
+        "title": "제휴GA 설계사 개인정보보호 두텁게",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73358",
+        "source": "보험신보",
+        "published_at": "2026-12-14T09:00:00+09:00"
+      }
+    ]
+  }
+}
