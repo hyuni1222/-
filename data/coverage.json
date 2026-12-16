@@ -5718,21 +5718,10 @@
   },
   "2026-12-15": {
     "date": "2026-12-15",
-    "candidates": 149,
+    "candidates": 150,
     "verified_articles": 5,
-    "stored_articles": 36,
+    "stored_articles": 37,
     "coverage": [
-      {
-        "source": "보험신보",
-        "day": "2026-12-15",
-        "success": true,
-        "complete": true,
-        "collector_version": 5,
-        "listed_total": 7,
-        "listing_urls": [
-          "https://www.insweek.co.kr/news/articleList.html?sc_sdate=2026-12-15&sc_edate=2026-12-15&view_type=sm&page=1"
-        ]
-      },
       {
         "source": "한국보험신문",
         "day": "2026-12-15",
@@ -5742,6 +5731,17 @@
         "listed_total": 13,
         "listing_urls": [
           "https://www.insnews.co.kr/news/articleList.html?sc_sdate=2026-12-15&sc_edate=2026-12-15&view_type=sm&page=1"
+        ]
+      },
+      {
+        "source": "보험신보",
+        "day": "2026-12-15",
+        "success": true,
+        "complete": true,
+        "collector_version": 5,
+        "listed_total": 8,
+        "listing_urls": [
+          "https://www.insweek.co.kr/news/articleList.html?sc_sdate=2026-12-15&sc_edate=2026-12-15&view_type=sm&page=1"
         ]
       },
       {
@@ -5780,8 +5780,8 @@
     ],
     "warnings": [],
     "listing_urls": [
-      "https://www.insweek.co.kr/news/articleList.html?sc_sdate=2026-12-15&sc_edate=2026-12-15&view_type=sm&page=1",
       "https://www.insnews.co.kr/news/articleList.html?sc_sdate=2026-12-15&sc_edate=2026-12-15&view_type=sm&page=1",
+      "https://www.insweek.co.kr/news/articleList.html?sc_sdate=2026-12-15&sc_edate=2026-12-15&view_type=sm&page=1",
       "https://www.insjournal.co.kr/news/articleList.html?sc_sdate=2026-12-15&sc_edate=2026-12-15&view_type=sm&page=1",
       "https://www.insjournal.co.kr/news/articleList.html?sc_sdate=2026-12-15&sc_edate=2026-12-15&view_type=sm&page=2",
       "https://www.seoulfn.com/news/articleList.html?sc_sdate=2026-12-15&sc_edate=2026-12-15&view_type=sm&page=1",
@@ -5795,9 +5795,9 @@
   },
   "2026-12-16": {
     "date": "2026-12-16",
-    "candidates": 0,
-    "verified_articles": 0,
-    "stored_articles": 0,
+    "candidates": 138,
+    "verified_articles": 5,
+    "stored_articles": 37,
     "coverage": [
       {
         "source": "한국보험신문",
@@ -5805,7 +5805,7 @@
         "success": true,
         "complete": true,
         "collector_version": 5,
-        "listed_total": 0,
+        "listed_total": 15,
         "listing_urls": [
           "https://www.insnews.co.kr/news/articleList.html?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=1"
         ]
@@ -5818,7 +5818,8 @@
         "collector_version": 3,
         "listed_total": null,
         "listing_urls": [
-          "https://www.insjournal.co.kr/news/articleList.html?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=1"
+          "https://www.insjournal.co.kr/news/articleList.html?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=1",
+          "https://www.insjournal.co.kr/news/articleList.html?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=2"
         ]
       },
       {
@@ -5827,7 +5828,7 @@
         "success": true,
         "complete": true,
         "collector_version": 5,
-        "listed_total": 0,
+        "listed_total": 6,
         "listing_urls": [
           "https://www.insweek.co.kr/news/articleList.html?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=1"
         ]
@@ -5838,9 +5839,13 @@
         "success": true,
         "complete": true,
         "collector_version": 5,
-        "listed_total": 0,
+        "listed_total": 94,
         "listing_urls": [
-          "https://www.seoulfn.com/news/articleList.html?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=1"
+          "https://www.seoulfn.com/news/articleList.html?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=1",
+          "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=2&total=94&list_per_page=20&page_per_page=10&box_idxno=0",
+          "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=3&total=94&list_per_page=20&page_per_page=10&box_idxno=0",
+          "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=4&total=94&list_per_page=20&page_per_page=10&box_idxno=0",
+          "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=5&total=94&list_per_page=20&page_per_page=10&box_idxno=0"
         ]
       }
     ],
@@ -5854,10 +5859,15 @@
     "listing_urls": [
       "https://www.insnews.co.kr/news/articleList.html?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=1",
       "https://www.insjournal.co.kr/news/articleList.html?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=1",
+      "https://www.insjournal.co.kr/news/articleList.html?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=2",
       "https://www.insweek.co.kr/news/articleList.html?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=1",
-      "https://www.seoulfn.com/news/articleList.html?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=1"
+      "https://www.seoulfn.com/news/articleList.html?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=1",
+      "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=2&total=94&list_per_page=20&page_per_page=10&box_idxno=0",
+      "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=3&total=94&list_per_page=20&page_per_page=10&box_idxno=0",
+      "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=4&total=94&list_per_page=20&page_per_page=10&box_idxno=0",
+      "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-16&sc_edate=2026-12-16&view_type=sm&page=5&total=94&list_per_page=20&page_per_page=10&box_idxno=0"
     ],
-    "displayed_articles": 0,
-    "display_mode": "backfilled"
+    "displayed_articles": 5,
+    "display_mode": "existing_live_edition"
   }
 }

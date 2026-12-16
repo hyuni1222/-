@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-16T01:20:10+09:00",
+  "updated_at": "2026-12-16T19:00:54+09:00",
   "collection_start": "2026-10-01",
   "collection_end": "2026-12-16",
-  "stored_articles": 2175,
-  "article_count": 1996,
+  "stored_articles": 2223,
+  "article_count": 2039,
   "coverage_days": 77,
   "sources": {
-    "보험신보": 412,
-    "한국보험신문": 489,
-    "보험저널": 709,
-    "서울파이낸스": 198,
-    "매일경제": 91,
-    "연합뉴스": 85,
-    "뉴시스": 12
+    "보험신보": 416,
+    "한국보험신문": 497,
+    "보험저널": 726,
+    "서울파이낸스": 203,
+    "매일경제": 96,
+    "연합뉴스": 88,
+    "뉴시스": 13
   },
   "method": "원문 근거를 쟁점별로 묶어 주요 변화·영업적 의미·대응 과제를 작성했습니다. 해석과 대응은 보험영업 관점의 판단이며, 기사에서 확인된 사실과 구분해 읽을 수 있습니다. 보도 건수는 수집 범위의 집계입니다.",
   "weekly": [
@@ -23,7 +23,7 @@
       "end": "2026-12-16",
       "in_progress": true,
       "partial": true,
-      "article_count": 119,
+      "article_count": 162,
       "source_count": 7,
       "file": "data/trends/weekly/2026-12-14.json"
     },
@@ -157,7 +157,7 @@
       "end": "2026-12-16",
       "in_progress": true,
       "partial": true,
-      "article_count": 493,
+      "article_count": 536,
       "source_count": 7,
       "file": "data/trends/monthly/2026-12.json"
     },
