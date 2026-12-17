@@ -1,46 +1,31 @@
 {
   "date": "2026-12-16",
+  "updated_at": "2026-12-17T11:55:48+09:00",
+  "collected_at": "2026-12-17T11:55:48+09:00",
   "summary_version": 2,
-  "updated_at": "2026-12-16T19:00:46+09:00",
-  "title": "[단독] 4년 분급 상품별 수수료·시책 지급률 윤곽…월초보험료 대비 단기납종신 700%~ 통합건강 2,390%",
+  "title": "[11월 생보사 GA M/S] 서울법인금융센터…라이나생명 36.7% 1위 탈환, 푸본현대생명과 0.2%p 차 초접전",
   "demo": false,
   "mode": "rss",
+  "backfilled": true,
+  "collection_method": "publisher_archive_calendar_day",
+  "article_window": {
+    "start": "2026-12-16T00:00:00+09:00",
+    "end": "2026-12-17T00:00:00+09:00"
+  },
   "sources": [
-    "뉴시스",
-    "매일경제",
     "보험신보",
     "보험저널",
     "서울파이낸스",
-    "서울파이낸스",
-    "연합뉴스",
     "한국보험신문"
   ],
   "warnings": [],
   "articles": [
     {
-      "title": "[단독] 4년 분급 상품별 수수료·시책 지급률 윤곽…월초보험료 대비 단기납종신 700%~ 통합건강 2,390%",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34463",
-      "source": "보험저널",
-      "published_at": "2026-12-15T07:30:38+00:00",
-      "source_group": "specialist",
-      "id": "f61bab3cb812",
-      "category": "제도·정책",
-      "summary_parts": {
-        "intro": "내년 1월 판매수수료 4년 분급을 앞두고 상품별 계약체결비용이 어느 수준에서 책정될지 관심이 쏠린다.",
-        "body": "상품 유형별 4년 누적 지급률을 같은 산식에 대입한 결과, 월초보험료 대비 계약체결비용 총액은 30년납 통합건강보험이 약 2,500%, 20년납이 약 2,300%로 조사됐다.",
-        "conclusion": "이 수치는 유선 조사로 파악한 것으로, 실제 지급률은 보험사별 상품 설계와 가입조건, 수수료 지급 기준에 따라 달라질 수 있다."
-      },
-      "summary": "내년 1월 판매수수료 4년 분급을 앞두고 상품별 계약체결비용이 어느 수준에서 책정될지 관심이 쏠린다.",
-      "source_digest": "c7c646b34a877b24",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
       "title": "[11월 생보사 GA M/S] 서울법인금융센터…라이나생명 36.7% 1위 탈환, 푸본현대생명과 0.2%p 차 초접전",
       "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34397",
       "source": "보험저널",
-      "published_at": "2026-12-16T06:20:00+00:00",
       "source_group": "specialist",
+      "published_at": "2026-12-16T06:20:00+09:00",
       "id": "3f27aaf2cfa5",
       "category": "채널",
       "summary_parts": {
@@ -54,60 +39,97 @@
       "implication": ""
     },
     {
-      "title": "▨보험GA 준법·내부통제 체크리스트 북▨-개인정보 유출 통지 및 신고등",
-      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73363",
-      "source": "보험신보",
-      "published_at": "2026-12-14T00:00:00+00:00",
+      "title": "[16일 보험주 마감시황] 손보·생보주 일제히 반등…현대해상 5.46%↑·상장 GA는 4% 안팎 하락",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34508",
+      "source": "보험저널",
       "source_group": "specialist",
-      "id": "d833646b2a13",
+      "published_at": "2026-12-16T15:58:00+09:00",
+      "id": "06c1e08de51e",
       "category": "채널",
       "summary_parts": {
-        "intro": "개인정보의 분실·도난·유출(이하 유출 등이라 한다)은 법령이나 회사의 자유로운 의사에 의하지 않고 개인정보가 회사의 관리·통제권을 벗어나 제3자가 그 내용을 알 수 있는 상태에 이르게 된 것을 말한다.",
-        "body": "◆유출 등의 통지시기 및 항목 =회사는 개인정보가 유출 등이 됐음을 알게 된 때에는 72시간 이내 해당 정보주체에 ▲유출 등이 된 개인정보의 항목 ▲유출 등이 된 시점과 경위 ▲유출 등으로 인해 발생할 수 있는 피해를…",
-        "conclusion": "회사는 개인정보 유출 등에 따른 피해복구 조치 등을 수행함에 있어 정보주체의 불편과 경제적 부담을 최소화할 수 있도록 노력해야 한다."
+        "intro": "16일 국내 증시에서 손해보험주와 생명보험주가 일제히 반등했다.",
+        "body": "이날 국내 증시는 코스피가 전 거래일보다 2.53% 내린 4883.31, 코스닥은 1.18% 하락한 731.76으로 출발했다.",
+        "conclusion": "장 초반 증시 전반의 약세에도 보험주는 전날 급락에서 벗어나 상승세를 나타냈다."
       },
-      "summary": "개인정보의 분실·도난·유출(이하 유출 등이라 한다)은 법령이나 회사의 자유로운 의사에 의하지 않고 개인정보가 회사의 관리·통제권을 벗어나 제3자가 그 내용을 알 수 있는 상태에 이르게 된 것을 말한다.",
-      "source_digest": "a5ac8e575ee5933c",
+      "summary": "16일 국내 증시에서 손해보험주와 생명보험주가 일제히 반등했다.",
+      "source_digest": "c4e3e805a911e185",
       "summary_kind": "rss",
-      "implication": "",
-      "summary_basis": "public_article_excerpt"
+      "implication": ""
     },
     {
-      "title": "‘많이, 안정적으로, 평생토록’ ... 3가지 조건을 충족하는 연금은?",
-      "url": "https://www.mk.co.kr/news/economy/12234754",
-      "source": "매일경제",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "source_group": "general",
-      "id": "86f10b52433d",
-      "category": "상품",
-      "summary_parts": {
-        "intro": "좋은 연금이 갖춰야할 조건을 충족하는 연금 찾기 좋은 연금이란 무엇일까?",
-        "body": "젊은 사람들의 생각처럼 수익률을 높이기 위해 연금투자 비중을 늘린다고 가정해보자. 연금을 수령하면서 투자시장 상황에 따라 어느 달에는 250만원, 어느 달에는 150만원으로 매달 연금액이 변동할 것이다.",
-        "conclusion": "결국 은퇴자들은 수익률이 조금 낮더라도 매월 일정한 금액이 지급되는 연금을 선호하게 된다."
-      },
-      "summary": "좋은 연금이 갖춰야할 조건을 충족하는 연금 찾기 좋은 연금이란 무엇일까?",
-      "source_digest": "04430ff5b3b9e986",
-      "summary_kind": "rss",
-      "implication": "",
-      "summary_basis": "public_article_excerpt"
-    },
-    {
-      "title": "금감원, 보험사기 특별 신고 성과… 155건 제보 접수",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94413",
-      "source": "한국보험신문",
-      "published_at": "2026-12-15T12:00:00+00:00",
+      "title": "국회 교통안전포럼·손해보험협회, '교통안전 시민감시단' 출범",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73403",
+      "source": "보험신보",
       "source_group": "specialist",
-      "id": "9ff4343ebf6b",
-      "category": "제도·정책",
+      "published_at": "2026-12-16T17:20:00+09:00",
+      "id": "2886bb7b2ec6",
+      "category": "영업전략",
       "summary_parts": {
-        "intro": "금융감독원(이하 금감원)이 보험사기 특별 신고·포상 기간을 운영한 결과 총 155건의 제보가 접수됐다.",
-        "body": "실손의료보험(실손보험)과 자동차보험 관련 제보가 각각 74건, 81건으로 집계됐으며, 신고인에게 지급하거나 지급할 예정인 포상금은 총 15억8000만원이다.",
-        "conclusion": "금감원은 생명보험협회·손해보험협회와 함께 올해 1월 12일부터 10월 31일까지 운영한 ‘보험사기 특별 신고·포상 기간’의 성과와 향후 계획을 15일 발표했다."
+        "intro": "국회 교통안전포럼·손해보험협회, '교통안전 시민감시단' 출범",
+        "body": "RSS에 상세 사실·수치가 제공되지 않았습니다.",
+        "conclusion": "추가 내용과 영향은 기사 원문에서 확인하세요."
       },
-      "summary": "금융감독원(이하 금감원)이 보험사기 특별 신고·포상 기간을 운영한 결과 총 155건의 제보가 접수됐다.",
-      "source_digest": "97e24bd8f5b9bd6d",
+      "summary": "국회 교통안전포럼·손해보험협회, '교통안전 시민감시단' 출범",
+      "source_digest": "d0c3299f4168ad29",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "신협, 히어로물 콘셉트 보험 광고 '어부바즈' 공개",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645988",
+      "source": "서울파이낸스",
+      "source_group": "general",
+      "published_at": "2026-12-16T15:34:00+09:00",
+      "id": "69439ff69813",
+      "category": "영업전략",
+      "summary_parts": {
+        "intro": "신협중앙회는 마블 신작 영화 '어벤저스: 둠스데이' 개봉에 맞춰 신협보험 광고를 공개했다고 16일 밝혔다.",
+        "body": "신협 캐릭터 '어부바'를 활용한 첫 히어로물 광고로 어부바 히어로 팀 '어부바즈'가 국민의 일상을 지킨다는 내용을 담았다.",
+        "conclusion": "신협은 전국 영화관을 비롯해 TV와 OTT·도심 전광판·대중교통·엘리베이터 등 다양한 매체를 통해 광고 캠페인을 진행할 예정이다."
+      },
+      "summary": "신협중앙회는 마블 신작 영화 '어벤저스: 둠스데이' 개봉에 맞춰 신협보험 광고를 공개했다고 16일 밝혔다.",
+      "source_digest": "70773f25279e5674",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "보험연수원, 부원장 인사권 회복 추진… 연내 이사회 의결 목표",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94449",
+      "source": "한국보험신문",
+      "source_group": "specialist",
+      "published_at": "2026-12-16T11:56:00+09:00",
+      "id": "924b100bc915",
+      "category": "영업전략",
+      "summary_parts": {
+        "intro": "보험연수원, 부원장 인사권 회복 추진… 연내 이사회 의결 목표",
+        "body": "RSS에 상세 사실·수치가 제공되지 않았습니다.",
+        "conclusion": "추가 내용과 영향은 기사 원문에서 확인하세요."
+      },
+      "summary": "보험연수원, 부원장 인사권 회복 추진… 연내 이사회 의결 목표",
+      "source_digest": "7b6712c379924c20",
       "summary_kind": "rss",
       "implication": ""
     }
-  ]
+  ],
+  "collection": {
+    "configured": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "succeeded": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "selected": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "items_received": 140
+  }
 }

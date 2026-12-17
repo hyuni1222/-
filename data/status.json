@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T19:00:46+09:00",
+  "checked_at": "2026-12-17T11:55:56+09:00",
   "warnings": [],
   "new_edition": true,
   "collection": {
@@ -22,11 +22,10 @@
       "한국보험신문"
     ],
     "selected": [
-      "매일경제",
-      "보험신보",
+      "뉴시스",
       "보험저널",
-      "한국보험신문"
+      "연합뉴스"
     ],
-    "items_received": 490
+    "items_received": 489
   }
 }
