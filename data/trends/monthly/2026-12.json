@@ -5,36 +5,36 @@
   "period_start": "2026-12-01",
   "period_end": "2026-12-31",
   "start": "2026-12-01",
-  "end": "2026-12-17",
+  "end": "2026-12-18",
   "in_progress": true,
   "partial": true,
-  "article_count": 560,
+  "article_count": 596,
   "source_count": 7,
   "sources": {
-    "보험저널": 182,
-    "한국보험신문": 114,
-    "보험신보": 87,
-    "서울파이낸스": 60,
-    "연합뉴스": 52,
-    "매일경제": 52,
+    "보험저널": 197,
+    "한국보험신문": 120,
+    "보험신보": 96,
+    "서울파이낸스": 61,
+    "매일경제": 55,
+    "연합뉴스": 54,
     "뉴시스": 13
   },
-  "coverage_days": 17,
-  "expected_days": 17,
+  "coverage_days": 18,
+  "expected_days": 18,
   "warning_days": [],
   "summary_parts": {
-    "intro": "2026년 12월에는 GA·설계사·영업조직 · 종신·연금·상품 경쟁 관련 보도를 중심으로 흐름을 정리했습니다. 분석 대상은 7개 매체의 560건입니다.",
-    "body": "2026년 11월 토스인슈어런스의 생보사 채널 신계약 실적은 약 5억 5,691만원으로 전월(약 5억 8,979만원)보다 약 3,289만원 줄었다. (세종=연합뉴스) 오진송 기자 = 수도권에 주택을 보유한 주택연금 가입자가 전월세 안심신탁으로 집을 임대하고 비수도권으로 이주하면 임대수익과 주...",
+    "intro": "2026년 12월에는 GA·설계사·영업조직 · 종신·연금·상품 경쟁 관련 보도를 중심으로 흐름을 정리했습니다. 분석 대상은 7개 매체의 596건입니다.",
+    "body": "2026년 11월 한화생명금융서비스의 생보사 채널 신계약 실적은 약 3억 9,918만원으로 전월(약 3억 6,548만원)보다 약 3,370만원 늘었다. 교보생명, ‘2026년 퇴직연금사업자 평가’ 업계 1위 고용노동부장관상 수상 RSS에 상세 사실·수치가 제공되지 않았습니다.",
     "conclusion": "조직 규모와 인당 생산성, 계약 유지 수준을 함께 확인해 교육·활동관리의 우선순위를 정할 필요가 있습니다."
   },
   "themes": [
     {
       "id": "strategy",
       "title": "보험사·시장 동향",
-      "count": 242,
+      "count": 266,
       "summary_parts": {
-        "intro": "보험사의 경영과 시장 대응 관련 보도가 15일에 걸쳐 242건 수집됐습니다.",
-        "body": "12/01 금소법상 과태료·업무정지 조치 “상품설명서·약관 잘 살펴야”보험설계사 자격을 갖췄지만 보험사나 보험대리점 소속으로 등록하지 않은 채 유튜브를 통해 보험 광고를 한 유튜버가 금융당국.. 12/17 NH농협손해보험, ‘국제표준 부패방지·규범준수 경영시스템 인증’ 획득 RSS에 상세 사실·수치가 제공되지 않았습니다.",
+        "intro": "보험사의 경영과 시장 대응 관련 보도가 16일에 걸쳐 266건 수집됐습니다.",
+        "body": "12/01 금소법상 과태료·업무정지 조치 “상품설명서·약관 잘 살펴야”보험설계사 자격을 갖췄지만 보험사나 보험대리점 소속으로 등록하지 않은 채 유튜브를 통해 보험 광고를 한 유튜버가 금융당국.. 12/18 금융감독원이 18일 보험전문인시험관리위원회를 열고 2026년도 제32회 보험중개사 시험 최종 합격자 327명을 확정했다.",
         "conclusion": "보험사의 경영·서비스 변화가 상담과 고객관리 과정에 어떤 영향을 주는지 확인할 필요가 있습니다."
       },
       "evidence": [
@@ -55,12 +55,12 @@
           "fact": "[서울=뉴시스]박정영 기자 = 플랫폼 노동자와 프리랜서 10명 중 7명 이상이 고용보험과 산재보험에 모두 가입돼 있지 않다는 조사 결과가 나왔다."
         },
         {
-          "id": "eb3d7ecffc58",
-          "title": "NH농협손해보험, ‘국제표준 부패방지·규범준수 경영시스템 인증’ 획득",
-          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94484",
-          "source": "한국보험신문",
-          "published_at": "2026-12-17T11:48:00+09:00",
-          "fact": "NH농협손해보험, ‘국제표준 부패방지·규범준수 경영시스템 인증’ 획득 RSS에 상세 사실·수치가 제공되지 않았습니다."
+          "id": "c17f49af053c",
+          "title": "보험중개사 시험 합격률 40.1% '껑충'…손해보험중개사 합격자 1년 만에 2.5배",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34549",
+          "source": "보험저널",
+          "published_at": "2026-12-18T10:40:00+09:00",
+          "fact": "금융감독원이 18일 보험전문인시험관리위원회를 열고 2026년도 제32회 보험중개사 시험 최종 합격자 327명을 확정했다."
         }
       ],
       "sources": [
@@ -76,10 +76,10 @@
     {
       "id": "channel",
       "title": "GA·설계사·영업조직",
-      "count": 102,
+      "count": 107,
       "summary_parts": {
-        "intro": "판매채널과 영업조직의 운영 관련 보도가 16일에 걸쳐 102건 수집됐습니다.",
-        "body": "12/01 (서울=연합뉴스) 강수련 기자 = 한화생명에서도 해킹 공격으로 고객과 보험설계사 288명의 개인정보가 유출된 것으로 확인됐다. 12/17 2026년 11월 토스인슈어런스의 생보사 채널 신계약 실적은 약 5억 5,691만원으로 전월(약 5억 8,979만원)보다 약 3,289만원 줄었다.",
+        "intro": "판매채널과 영업조직의 운영 관련 보도가 17일에 걸쳐 107건 수집됐습니다.",
+        "body": "12/01 (서울=연합뉴스) 강수련 기자 = 한화생명에서도 해킹 공격으로 고객과 보험설계사 288명의 개인정보가 유출된 것으로 확인됐다. 12/18 2026년 11월 한화생명금융서비스의 생보사 채널 신계약 실적은 약 3억 9,918만원으로 전월(약 3억 6,548만원)보다 약 3,370만원 늘었다.",
         "conclusion": "조직 규모와 인당 생산성, 계약 유지 수준을 함께 확인해 교육·활동관리의 우선순위를 정할 필요가 있습니다."
       },
       "evidence": [
@@ -100,12 +100,12 @@
           "fact": "“보험계약은 장기간 이어지는 만큼 판매 단계를 넘어 고객의 권익을 실질적으로 지키는 체계가 중요하다."
         },
         {
-          "id": "7c10e7e6a585",
-          "title": "[11월 생보사 GA M/S] 토스인슈어런스…AIA생명 25.4% 선두 유지, KB·미래에셋생명 2위 각축",
-          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34426",
+          "id": "4fcd7abc8642",
+          "title": "[11월 생보사 GA M/S] 한화생명금융서비스…KB라이프 23.3% 나홀로 20%대 선두 유지, 메트라이프·IBK연금보험 뒤이어",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34431",
           "source": "보험저널",
-          "published_at": "2026-12-17T06:50:00+09:00",
-          "fact": "2026년 11월 토스인슈어런스의 생보사 채널 신계약 실적은 약 5억 5,691만원으로 전월(약 5억 8,979만원)보다 약 3,289만원 줄었다."
+          "published_at": "2026-12-18T06:40:00+09:00",
+          "fact": "2026년 11월 한화생명금융서비스의 생보사 채널 신계약 실적은 약 3억 9,918만원으로 전월(약 3억 6,548만원)보다 약 3,370만원 늘었다."
         }
       ],
       "sources": [
@@ -120,10 +120,10 @@
     {
       "id": "product",
       "title": "종신·연금·상품 경쟁",
-      "count": 99,
+      "count": 102,
       "summary_parts": {
-        "intro": "상품 구성과 고객 보장 수요 관련 보도가 16일에 걸쳐 99건 수집됐습니다.",
-        "body": "12/01 금감원·서울보증 안내 강화 12월부터 미환급 보험료 찾기금융당국이 전세계약 등 보증 대상 계약이 조기에 종료됐을 때 소비자가 남은 보험료를 돌려받을 수 있도록 안내 절차를 강화한다. 12/17 (세종=연합뉴스) 오진송 기자 = 수도권에 주택을 보유한 주택연금 가입자가 전월세 안심신탁으로 집을 임대하고 비수도권으로 이주하면 임대수익과 주...",
+        "intro": "상품 구성과 고객 보장 수요 관련 보도가 17일에 걸쳐 102건 수집됐습니다.",
+        "body": "12/01 금감원·서울보증 안내 강화 12월부터 미환급 보험료 찾기금융당국이 전세계약 등 보증 대상 계약이 조기에 종료됐을 때 소비자가 남은 보험료를 돌려받을 수 있도록 안내 절차를 강화한다. 12/18 교보생명, ‘2026년 퇴직연금사업자 평가’ 업계 1위 고용노동부장관상 수상 RSS에 상세 사실·수치가 제공되지 않았습니다.",
         "conclusion": "신상품의 가입 조건·보장 범위·유동성 기능을 비교하고, 고객 상황에 맞는 설명 포인트를 정리할 필요가 있습니다."
       },
       "evidence": [
@@ -144,12 +144,12 @@
           "fact": "[세종=뉴시스]임하은 기자 = 공정거래위원회가 대형 증권사 6곳의 퇴직연금 수익률 담합 의혹과 관련해 사흘째 현장조사를 이어가고 있다."
         },
         {
-          "id": "de0251c1ab49",
-          "title": "수도권 집 안심신탁으로 임대하고 지방 가면 주택연금 계속 수령",
-          "url": "https://www.yna.co.kr/view/AKR20261217072500003",
-          "source": "연합뉴스",
-          "published_at": "2026-12-17T11:00:01+09:00",
-          "fact": "(세종=연합뉴스) 오진송 기자 = 수도권에 주택을 보유한 주택연금 가입자가 전월세 안심신탁으로 집을 임대하고 비수도권으로 이주하면 임대수익과 주..."
+          "id": "cb1ea260509b",
+          "title": "교보생명, ‘2026년 퇴직연금사업자 평가’ 업계 1위 고용노동부장관상 수상",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73434",
+          "source": "보험신보",
+          "published_at": "2026-12-18T09:46:00+09:00",
+          "fact": "교보생명, ‘2026년 퇴직연금사업자 평가’ 업계 1위 고용노동부장관상 수상 RSS에 상세 사실·수치가 제공되지 않았습니다."
         }
       ],
       "sources": [
@@ -165,10 +165,10 @@
     {
       "id": "control",
       "title": "소비자보호·내부통제",
-      "count": 81,
+      "count": 84,
       "summary_parts": {
-        "intro": "판매 과정의 설명 책임과 관리 기준 관련 보도가 15일에 걸쳐 81건 수집됐습니다.",
-        "body": "12/01 금융감독원 노동조합이 역대 처음으로 금융위원회에 직접 단체교섭을 요구하고 나섰다. 12/17 ‘배달기사들이 사전에 짜고 교통사고를 일으켜 보험금을 타내거나 미용시술을 통증치료로 둔갑시켜 실손보험금을 청구하는 등 갈수록 교묘해지는 보험사기에 맞서 범죄 적발과 예방에 기여한 경찰 수사관과 보험업계 조사자 124명이…’ 소식이 보도됐습니다.",
+        "intro": "판매 과정의 설명 책임과 관리 기준 관련 보도가 16일에 걸쳐 84건 수집됐습니다.",
+        "body": "12/01 금융감독원 노동조합이 역대 처음으로 금융위원회에 직접 단체교섭을 요구하고 나섰다. 12/18 금융감독원이 지난 10월 대형 법인보험대리점(GA)을 대상으로 전격 단행한 고강도 현장검사가 두 달 만에 일단락된다.",
         "conclusion": "모집·광고·계약관리 단계의 준수 항목을 점검하고, 고객 안내와 현장 교육을 함께 보완할 필요가 있습니다."
       },
       "evidence": [
@@ -189,12 +189,12 @@
           "fact": "유튜브에서 보험 정보를 제공하는 콘텐츠라도 상담 연락처를 안내하거나 특정 보험대리점의 영업을 유도한다면 금융소비자보호법(금소법)상 업무광고에 해당할 수 있다."
         },
         {
-          "id": "cb28a0c5e185",
-          "title": "미용시술을 통증치료로, 배달기사끼리 고의사고…보험사기 잡은 숨은 주역 124명",
-          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34525",
+          "id": "f6a6d2f2718c",
+          "title": "금감원, 두 달간의 GA 고강도 현장검사 일단락…이제는 제재 수위에 촉각",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34547",
           "source": "보험저널",
-          "published_at": "2026-12-17T11:54:00+09:00",
-          "fact": "‘배달기사들이 사전에 짜고 교통사고를 일으켜 보험금을 타내거나 미용시술을 통증치료로 둔갑시켜 실손보험금을 청구하는 등 갈수록 교묘해지는 보험사기에 맞서 범죄 적발과 예방에 기여한 경찰 수사관과 보험업계 조사자 124명이…’ 소식이 보도됐습니다."
+          "published_at": "2026-12-18T10:49:00+09:00",
+          "fact": "금융감독원이 지난 10월 대형 법인보험대리점(GA)을 대상으로 전격 단행한 고강도 현장검사가 두 달 만에 일단락된다."
         }
       ],
       "sources": [
@@ -209,9 +209,9 @@
     {
       "id": "fees",
       "title": "수수료·제도 변화",
-      "count": 24,
+      "count": 25,
       "summary_parts": {
-        "intro": "수수료 체계와 판매 제도의 변화 관련 보도가 11일에 걸쳐 24건 수집됐습니다.",
+        "intro": "수수료 체계와 판매 제도의 변화 관련 보도가 11일에 걸쳐 25건 수집됐습니다.",
         "body": "12/01 보험 판매수수료 분급제 시행을 불과 한 달 앞두고 금융당국이 수수료 지급한도 산정 기준을 추가로 강화하자 법인보험대리점(GA) 업계가 전면 대응에 나서기로 했다. 12/17 금융당국의 보험 판매수수료 추가 규제에 반대하는 온라인 서명운동 참여 인원이 10만명 돌파를 눈앞에 뒀다.",
         "conclusion": "적용 시점·대상 채널·환수 조건을 나눠 확인하고, 설계사 교육과 보상 안내에 반영할 필요가 있습니다."
       },
@@ -237,7 +237,7 @@
           "title": "'판매수수료 추가 규제' 반대 서명 '10만명' 돌파 눈앞…GA업계 공동 대응에 힘 실린다",
           "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34516",
           "source": "보험저널",
-          "published_at": "2026-12-17T09:18:00+09:00",
+          "published_at": "2026-12-17T18:18:56+09:00",
           "fact": "금융당국의 보험 판매수수료 추가 규제에 반대하는 온라인 서명운동 참여 인원이 10만명 돌파를 눈앞에 뒀다."
         }
       ],
@@ -294,25 +294,368 @@
   ],
   "articles": [
     {
+      "id": "f6a6d2f2718c",
+      "title": "금감원, 두 달간의 GA 고강도 현장검사 일단락…이제는 제재 수위에 촉각",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34547",
+      "source": "보험저널",
+      "published_at": "2026-12-18T10:49:00+09:00"
+    },
+    {
+      "id": "c17f49af053c",
+      "title": "보험중개사 시험 합격률 40.1% '껑충'…손해보험중개사 합격자 1년 만에 2.5배",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34549",
+      "source": "보험저널",
+      "published_at": "2026-12-18T10:40:00+09:00"
+    },
+    {
+      "id": "bd2c0915ed55",
+      "title": "한국선급·현대해상·비즐리, 선박 사이버보험 도입 협력",
+      "url": "https://www.yna.co.kr/view/AKR20261218056700051",
+      "source": "연합뉴스",
+      "published_at": "2026-12-18T10:19:38+09:00"
+    },
+    {
+      "id": "81f1d4dc10a9",
+      "title": "라이나생명, 보험서비스와 AI 에이전트 결합···‘피클’과 협력",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73437",
+      "source": "보험신보",
+      "published_at": "2026-12-18T10:06:00+09:00"
+    },
+    {
+      "id": "cb1ea260509b",
+      "title": "교보생명, ‘2026년 퇴직연금사업자 평가’ 업계 1위 고용노동부장관상 수상",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73434",
+      "source": "보험신보",
+      "published_at": "2026-12-18T09:46:00+09:00"
+    },
+    {
+      "id": "094e33e5a093",
+      "title": "올해 보험중개사 최종 합격 327명…작년보다 139명↑",
+      "url": "https://www.yna.co.kr/view/AKR20261218048500002",
+      "source": "연합뉴스",
+      "published_at": "2026-12-18T09:45:54+09:00"
+    },
+    {
+      "id": "394c51c4ad0b",
+      "title": "현대해상, 한국선급·비즐리와 '선박 사이버보험 도입 업무협약' 체결",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73433",
+      "source": "보험신보",
+      "published_at": "2026-12-18T09:33:00+09:00"
+    },
+    {
+      "id": "7e4e76a6247f",
+      "title": "'보험도 AI 비서가 챙긴다'…라이나생명, 국내 보험사 첫 '피클'과 손잡았다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34544",
+      "source": "보험저널",
+      "published_at": "2026-12-18T09:15:00+09:00"
+    },
+    {
+      "id": "91033c9b3c65",
+      "title": "저축성보험 비과세 한도 낮았다면…월소득 500만원 미만 23% '가입 안 했다'",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34536",
+      "source": "보험저널",
+      "published_at": "2026-12-18T09:00:00+09:00"
+    },
+    {
+      "id": "96936d719804",
+      "title": "'선박 해킹 막을 보험 나온다'…현대해상, 한국선급·비즐리와 '선박 사이버보험' MOU",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34542",
+      "source": "보험저널",
+      "published_at": "2026-12-18T08:55:00+09:00"
+    },
+    {
+      "id": "4fcd7abc8642",
+      "title": "[11월 생보사 GA M/S] 한화생명금융서비스…KB라이프 23.3% 나홀로 20%대 선두 유지, 메트라이프·IBK연금보험 뒤이어",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34431",
+      "source": "보험저널",
+      "published_at": "2026-12-18T06:40:00+09:00"
+    },
+    {
+      "id": "cb54dc4b50a5",
+      "title": "[11월 생보사 GA M/S] 한화라이프랩…메트라이프생명 42.5% 독주 유지, KB·삼성생명 상위권 도약",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34436",
+      "source": "보험저널",
+      "published_at": "2026-12-18T06:30:00+09:00"
+    },
+    {
+      "id": "bac29e12bc60",
+      "title": "[11월 생보사 GA M/S] 한화피플라이프…한화생명 72.1% 압도적 독주, 메트라이프 8계단 급등 2위 도약",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34432",
+      "source": "보험저널",
+      "published_at": "2026-12-18T06:15:00+09:00"
+    },
+    {
+      "id": "abee7d9dd4ff",
+      "title": "[포토] 보험범죄 근절한 경찰·보험사 직원들",
+      "url": "https://www.mk.co.kr/news/economy/12237004",
+      "source": "매일경제",
+      "published_at": "2026-12-18T02:37:56+09:00"
+    },
+    {
+      "id": "ec8fdc91af79",
+      "title": "정부 \"2028년 로보택시 상용화\"…운영 주체·보험 문제 첩첩산중",
+      "url": "https://www.mk.co.kr/news/economy/12236945",
+      "source": "매일경제",
+      "published_at": "2026-12-18T02:30:34+09:00"
+    },
+    {
+      "id": "50b9e0563af5",
+      "title": "금융당국 눈치보기에 멈춰 선 '생·손보협회장' 인선…'자율 선출' 원칙 바로 세워야",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34531",
+      "source": "보험저널",
+      "published_at": "2026-12-17T23:58:00+09:00"
+    },
+    {
+      "id": "d8ece2588f11",
+      "title": "임원 16명 물갈이·대팀제 전환…교보생명 인사에서 읽히는 '신창재식 승부수'",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34529",
+      "source": "보험저널",
+      "published_at": "2026-12-17T23:39:03+09:00"
+    },
+    {
+      "id": "894266094460",
+      "title": "보험대리점협회, 대형 GA 소비자보호 책임자 워크숍 개최",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94498",
+      "source": "한국보험신문",
+      "published_at": "2026-12-17T23:25:33+09:00"
+    },
+    {
+      "id": "2f484304db01",
+      "title": "보험 판매부터 계약 유지·관리까지…보험GA협회, 대형 GA 소비자보호 강화",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34527",
+      "source": "보험저널",
+      "published_at": "2026-12-17T22:50:23+09:00"
+    },
+    {
+      "id": "1eb3605d8969",
+      "title": "교보생명, 보호아동과 베트남에 희망의 보금자리 선물",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94495",
+      "source": "한국보험신문",
+      "published_at": "2026-12-17T22:48:31+09:00"
+    },
+    {
+      "id": "b264f2f3dc73",
+      "title": "[단독] 5대銀 정책금융 출연금 10개월 새 2조 육박…서민금융 부담 급증",
+      "url": "https://www.mk.co.kr/news/economy/12236598",
+      "source": "매일경제",
+      "published_at": "2026-12-17T22:42:27+09:00"
+    },
+    {
+      "id": "47b8625fa814",
+      "title": "한화생명, ‘고객패널’ 의견 반영해 상품설명서 개선한다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94493",
+      "source": "한국보험신문",
+      "published_at": "2026-12-17T22:08:36+09:00"
+    },
+    {
+      "id": "9dbedafa3893",
+      "title": "2026 AI 보험범죄...법원 증명서 넘어 진료기록까지 '조작'하는 생성형 AI '가짜 증거'의 시대",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34526",
+      "source": "보험저널",
+      "published_at": "2026-12-17T21:18:38+09:00"
+    },
+    {
       "id": "cb28a0c5e185",
       "title": "미용시술을 통증치료로, 배달기사끼리 고의사고…보험사기 잡은 숨은 주역 124명",
       "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34525",
       "source": "보험저널",
-      "published_at": "2026-12-17T11:54:00+09:00"
+      "published_at": "2026-12-17T20:54:05+09:00"
     },
     {
       "id": "eb3d7ecffc58",
       "title": "NH농협손해보험, ‘국제표준 부패방지·규범준수 경영시스템 인증’ 획득",
       "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94484",
       "source": "한국보험신문",
-      "published_at": "2026-12-17T11:48:00+09:00"
+      "published_at": "2026-12-17T20:48:10+09:00"
+    },
+    {
+      "id": "b7e16e828888",
+      "title": "생명·손해보험협회, '2026 보험범죄방지 유공자 시상식' 실시",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73408",
+      "source": "보험신보",
+      "published_at": "2026-12-17T20:30:00+09:00"
     },
     {
       "id": "f9ac88714d00",
       "title": "DB생명, 생명보험사 최초 금융소비자보호 실태평가 2회 연속 종합등급 ‘ 양호 ’ 달성",
       "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34522",
       "source": "보험저널",
-      "published_at": "2026-12-17T11:05:00+09:00"
+      "published_at": "2026-12-17T20:05:01+09:00"
+    },
+    {
+      "id": "0c91401171f1",
+      "title": "교보생명, 보호아동과 베트남에 ‘사랑의 집’ 건립",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73417",
+      "source": "보험신보",
+      "published_at": "2026-12-17T20:00:00+09:00"
+    },
+    {
+      "id": "efaea7dd3627",
+      "title": "보장한도 가이드라인 2차, 내년 4월 시행 확정…1월 선반영은 보험사별 자체 판단",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34521",
+      "source": "보험저널",
+      "published_at": "2026-12-17T19:28:26+09:00"
+    },
+    {
+      "id": "a69d8e171dbc",
+      "title": "금감원, 디지털 금융환경 맞춰 은행권 내부통제 정비 주문",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94509",
+      "source": "한국보험신문",
+      "published_at": "2026-12-17T19:20:00+09:00"
+    },
+    {
+      "id": "64586d775420",
+      "title": "한화생명, 고객패널 성과공유회 개최",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73414",
+      "source": "보험신보",
+      "published_at": "2026-12-17T19:00:00+09:00"
+    },
+    {
+      "id": "9f43051c79c0",
+      "title": "신호위반·중앙선 침범, 시민이 직접 신고한다…손보협회·국회, 교통안전 감시단 출범",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34520",
+      "source": "보험저널",
+      "published_at": "2026-12-17T18:33:44+09:00"
+    },
+    {
+      "id": "b717ab5d4d62",
+      "title": "생명·손해보험협회, 보험범죄방지 기여자 124명 시상",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94507",
+      "source": "한국보험신문",
+      "published_at": "2026-12-17T18:25:00+09:00"
+    },
+    {
+      "id": "9f93d46a4e26",
+      "title": "'판매수수료 추가 규제' 반대 서명 '10만명' 돌파 눈앞…GA업계 공동 대응에 힘 실린다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34516",
+      "source": "보험저널",
+      "published_at": "2026-12-17T18:18:56+09:00"
+    },
+    {
+      "id": "3371239eaedf",
+      "title": "한화생명, 고객패널 제안으로 '암 분류 기준' 그림 도입…내년 1월 상품설명서 개편",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34517",
+      "source": "보험저널",
+      "published_at": "2026-12-17T18:12:23+09:00"
+    },
+    {
+      "id": "39dea0f79327",
+      "title": "보험GA협회, 회원사 경영지원위한 법률복지 서비스 시행",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73410",
+      "source": "보험신보",
+      "published_at": "2026-12-17T18:00:00+09:00"
+    },
+    {
+      "id": "ae20c7f7eb30",
+      "title": "삼성화재, '사람 살리는 금융' 릴레이 동참…다음 주자로 홍원학 삼성생명 사장 지목",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34513",
+      "source": "보험저널",
+      "published_at": "2026-12-17T17:55:25+09:00"
+    },
+    {
+      "id": "c2ec2abb8d8e",
+      "title": "화재보험협회, 경북 영덕군 마을회관에 AI CCTV 지원… 화재·낙상 조기 감지",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94502",
+      "source": "한국보험신문",
+      "published_at": "2026-12-17T17:02:00+09:00"
+    },
+    {
+      "id": "d2a0ce1b8971",
+      "title": "화재보험협회, 경북 영덕군 마을회관에 'AI 지능형 CCTV' 기증",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73413",
+      "source": "보험신보",
+      "published_at": "2026-12-17T16:27:00+09:00"
+    },
+    {
+      "id": "3e6bb20a5f55",
+      "title": "NH농협손해보험, ‘국제표준 부패방지·규범준수 경영시스템 인증’ 획득",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73407",
+      "source": "보험신보",
+      "published_at": "2026-12-17T16:27:00+09:00"
+    },
+    {
+      "id": "1dba4967ebad",
+      "title": "보험저널 뉴스레터 [2026년 12월 17일]",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34538",
+      "source": "보험저널",
+      "published_at": "2026-12-17T16:21:00+09:00"
+    },
+    {
+      "id": "3ca4d5f489bd",
+      "title": "한투증권 퇴직연금 ELB 12월물 발행 중단",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646126",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-17T16:05:00+09:00"
+    },
+    {
+      "id": "7c10e7e6a585",
+      "title": "[11월 생보사 GA M/S] 토스인슈어런스…AIA생명 25.4% 선두 유지, KB·미래에셋생명 2위 각축",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34426",
+      "source": "보험저널",
+      "published_at": "2026-12-17T15:50:00+09:00"
+    },
+    {
+      "id": "605f70933270",
+      "title": "[11월 생보사 GA M/S] 지에이코리아…석 달 연속 비중 키운 한화생명 24.9% 독주, 동양생명 2위 도약",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34434",
+      "source": "보험저널",
+      "published_at": "2026-12-17T15:45:00+09:00"
+    },
+    {
+      "id": "3fb6707ddaa8",
+      "title": "[칼럼] 수수료 분급의 시대, 결국 고객이 다시 찾는 설계사에게 기회가 있다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34533",
+      "source": "보험저널",
+      "published_at": "2026-12-17T15:38:00+09:00"
+    },
+    {
+      "id": "cb836386d87f",
+      "title": "[11월 생보사 GA M/S] 키움에셋플래너…석 달 연속 비중 키운 KB라이프 20.8% 1위 탈환, 흥국·메트라이프 뒤이어",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34425",
+      "source": "보험저널",
+      "published_at": "2026-12-17T15:35:00+09:00"
+    },
+    {
+      "id": "484aadf050f2",
+      "title": "[11월 생보사 GA M/S] 에이치케이금융파트너스보험대리점…한화생명 30.9% 독주, 하나·KDB생명 상위권 도약",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34385",
+      "source": "보험저널",
+      "published_at": "2026-12-17T15:25:00+09:00"
+    },
+    {
+      "id": "8baee7f4cf4f",
+      "title": "[11월 생보사 GA M/S] 프라임에셋…신한라이프 15.3% 선두 유지, KB·AIA생명 상위권 형성",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34433",
+      "source": "보험저널",
+      "published_at": "2026-12-17T15:20:00+09:00"
+    },
+    {
+      "id": "cd5d02ff950d",
+      "title": "[발행인 칼럼] 몸집 커진 GA산업, 정책 대응 역량도 키워야",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34532",
+      "source": "보험저널",
+      "published_at": "2026-12-17T15:15:00+09:00"
+    },
+    {
+      "id": "35852ea63e4e",
+      "title": "[11월 생보사 GA M/S] 지금융코리아…한화생명 30.8% 독주 유지, 동양생명 2위 도약 속 상위권 재편",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34435",
+      "source": "보험저널",
+      "published_at": "2026-12-17T15:10:00+09:00"
+    },
+    {
+      "id": "628ab0d22fb2",
+      "title": "[11월 생보사 GA M/S] 에이원금융판매…KB라이프 6계단 뛰어 1위 탈환, 상위 5개사 두 자릿수 각축",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34384",
+      "source": "보험저널",
+      "published_at": "2026-12-17T15:10:00+09:00"
+    },
+    {
+      "id": "163e68dd209c",
+      "title": "보험대리점협회, 법무법인 YK와 손잡고 설계사 법률상담 지원",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94468",
+      "source": "한국보험신문",
+      "published_at": "2026-12-17T15:00:00+09:00"
     },
     {
       "id": "de0251c1ab49",
@@ -336,13 +679,6 @@
       "published_at": "2026-12-17T11:00:00+09:00"
     },
     {
-      "id": "efaea7dd3627",
-      "title": "보장한도 가이드라인 2차, 내년 4월 시행 확정…1월 선반영은 보험사별 자체 판단",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34521",
-      "source": "보험저널",
-      "published_at": "2026-12-17T10:28:00+09:00"
-    },
-    {
       "id": "d15c2883e840",
       "title": "[경제스냅] 손보·생보협회, 보험범죄방지 유공자 124명 시상",
       "url": "https://www.yna.co.kr/view/AKR20261217048700002",
@@ -350,95 +686,11 @@
       "published_at": "2026-12-17T09:41:44+09:00"
     },
     {
-      "id": "9f43051c79c0",
-      "title": "미용시술을 통증치료로, 배달기사끼리 고의사고…'보험사기' 잡은 숨은 주역 124명",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34520",
-      "source": "보험저널",
-      "published_at": "2026-12-17T09:33:00+09:00"
-    },
-    {
       "id": "0a84d6860ed8",
       "title": "AI 에이전트 시대…금감원, 은행권 내부통제 강화 주문",
       "url": "https://www.yna.co.kr/view/AKR20261217043900002",
       "source": "연합뉴스",
       "published_at": "2026-12-17T09:31:16+09:00"
-    },
-    {
-      "id": "9f93d46a4e26",
-      "title": "'판매수수료 추가 규제' 반대 서명 '10만명' 돌파 눈앞…GA업계 공동 대응에 힘 실린다",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34516",
-      "source": "보험저널",
-      "published_at": "2026-12-17T09:18:00+09:00"
-    },
-    {
-      "id": "3371239eaedf",
-      "title": "한화생명, 고객패널 제안으로 '암 분류 기준' 그림 도입…내년 1월 상품설명서 개편",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34517",
-      "source": "보험저널",
-      "published_at": "2026-12-17T09:12:00+09:00"
-    },
-    {
-      "id": "ae20c7f7eb30",
-      "title": "삼성화재, '사람 살리는 금융' 릴레이 동참…다음 주자로 홍원학 삼성생명 사장 지목",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34513",
-      "source": "보험저널",
-      "published_at": "2026-12-17T08:55:00+09:00"
-    },
-    {
-      "id": "7c10e7e6a585",
-      "title": "[11월 생보사 GA M/S] 토스인슈어런스…AIA생명 25.4% 선두 유지, KB·미래에셋생명 2위 각축",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34426",
-      "source": "보험저널",
-      "published_at": "2026-12-17T06:50:00+09:00"
-    },
-    {
-      "id": "605f70933270",
-      "title": "[11월 생보사 GA M/S] 지에이코리아…석 달 연속 비중 키운 한화생명 24.9% 독주, 동양생명 2위 도약",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34434",
-      "source": "보험저널",
-      "published_at": "2026-12-17T06:45:00+09:00"
-    },
-    {
-      "id": "cb836386d87f",
-      "title": "[11월 생보사 GA M/S] 키움에셋플래너…석 달 연속 비중 키운 KB라이프 20.8% 1위 탈환, 흥국·메트라이프 뒤이어",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34425",
-      "source": "보험저널",
-      "published_at": "2026-12-17T06:35:00+09:00"
-    },
-    {
-      "id": "484aadf050f2",
-      "title": "[11월 생보사 GA M/S] 에이치케이금융파트너스보험대리점…한화생명 30.9% 독주, 하나·KDB생명 상위권 도약",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34385",
-      "source": "보험저널",
-      "published_at": "2026-12-17T06:25:00+09:00"
-    },
-    {
-      "id": "8baee7f4cf4f",
-      "title": "[11월 생보사 GA M/S] 프라임에셋…신한라이프 15.3% 선두 유지, KB·AIA생명 상위권 형성",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34433",
-      "source": "보험저널",
-      "published_at": "2026-12-17T06:20:00+09:00"
-    },
-    {
-      "id": "35852ea63e4e",
-      "title": "[11월 생보사 GA M/S] 지금융코리아…한화생명 30.8% 독주 유지, 동양생명 2위 도약 속 상위권 재편",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34435",
-      "source": "보험저널",
-      "published_at": "2026-12-17T06:10:00+09:00"
-    },
-    {
-      "id": "628ab0d22fb2",
-      "title": "[11월 생보사 GA M/S] 에이원금융판매…KB라이프 6계단 뛰어 1위 탈환, 상위 5개사 두 자릿수 각축",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34384",
-      "source": "보험저널",
-      "published_at": "2026-12-17T06:10:00+09:00"
-    },
-    {
-      "id": "163e68dd209c",
-      "title": "보험대리점협회, 법무법인 YK와 손잡고 설계사 법률상담 지원",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94468",
-      "source": "한국보험신문",
-      "published_at": "2026-12-17T06:00:00+09:00"
     },
     {
       "id": "564a7dd9aaa2",
@@ -1303,7 +1555,7 @@
     },
     {
       "id": "9b0f1806fffe",
-      "title": "특집-보험GA협회 선정 ‘2026 우수인증설계사’ 인터뷰 [김승연 메트라이프금융서비스 S&P사업단 대구지점 FP]",
+      "title": "특집-보험GA협회 선정 ‘2026 우수인증설계사’ 인터뷰 [김승연 메트라이프금융서비스 S&P사업단 대구지점 멘토]",
       "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73368",
       "source": "보험신보",
       "published_at": "2026-12-14T09:00:00+09:00"
@@ -4224,9 +4476,9 @@
         "kind": "overview"
       },
       {
-        "text": "내년 1월 보험 판매수수료 4년 분급이 시행되면 GA 설계사가 계약 체결 다음 달에 받는 선지급 수수료가 줄어들 수 있다. 이번 지급 예시에서는 익월 선지급률이 월초보험료의 800%에서 575%로 225%포인트(p) 낮아진다. 수수료 지급 시점이 달라지는 논의는 초기 모집 실적과 장기 유지관리를 함께 설계해야 한다는 과제를 보여줍니다. 초기 수입만으로 조직 운영을 판단하기 어렵습니다.",
+        "text": "내년 1월 판매수수료 4년 분급을 앞두고 상품별 계약체결비용이 어느 수준에서 책정될지 관심이 쏠린다. 상품 유형별 4년 누적 지급률을 같은 산식에 대입한 결과, 월초보험료 대비 계약체결비용 총액은 30년납 통합건강보험이 약 2,500%, 20년납이 약 2,300%로 조사됐다. 수수료 지급 시점이 달라지는 논의는 초기 모집 실적과 장기 유지관리를 함께 설계해야 한다는 과제를 보여줍니다. 초기 수입만으로 조직 운영을 판단하기 어렵습니다.",
         "source_ids": [
-          "a04c4603e6c6"
+          "f61bab3cb812"
         ],
         "kind": "fact_and_interpretation"
       },
@@ -4238,9 +4490,9 @@
         "kind": "fact_and_interpretation"
       },
       {
-        "text": "개인정보의 분실·도난·유출(이하 유출 등이라 한다)은 법령이나 회사의 자유로운 의사에 의하지 않고 개인정보가 회사의 관리·통제권을 벗어나 제3자가 그 내용을 알 수 있는 상태에 이르게 된 것을 말한다. 모집 품질 이슈는 신계약 규모와 함께 설명·계약관리 과정도 성과로 관리해야 한다는 점을 보여줍니다. 판매 이후의 민원·해지 부담까지 연결해 볼 필요가 있습니다.",
+        "text": "한국보험대리점협회가 보험상품 판매 이후 계약 유지·관리 단계까지 금융소비자의 권익을 보호하는 GA의 역할을 강조했다. 법인보험대리점(GA)이 보험산업의 핵심 판매채널로 자리 잡은 만큼 소비자보호가 경영과 영업현장 전반에 정착할 수 있도록 금융소비자보호 총괄책임자(CCO)가 중심적인 역할을 해야 한다는 주문이다. 모집 품질 이슈는 신계약 규모와 함께 설명·계약관리 과정도 성과로 관리해야 한다는 점을 보여줍니다. 판매 이후의 민원·해지 부담까지 연결해 볼 필요가 있습니다.",
         "source_ids": [
-          "d833646b2a13"
+          "2f484304db01"
         ],
         "kind": "fact_and_interpretation"
       }
@@ -4249,7 +4501,7 @@
       {
         "id": "channel",
         "title": "GA·설계사·영업조직",
-        "article_count": 102,
+        "article_count": 107,
         "angle": "주력 종신상품 공백과 대체 판매 · GA 실적의 상품·조직별 기여",
         "developments": [
           {
@@ -4347,7 +4599,7 @@
       {
         "id": "fees",
         "title": "수수료·제도 변화",
-        "article_count": 24,
+        "article_count": 25,
         "angle": "보상 구조 변화와 장기 계약관리 · 광고·모집 문구의 관리",
         "developments": [
           {
@@ -4445,7 +4697,7 @@
       {
         "id": "strategy",
         "title": "보험사·시장 동향",
-        "article_count": 242,
+        "article_count": 266,
         "angle": "GA 규모와 생산성의 분리 · 디지털 도구와 상담 과정의 변화",
         "developments": [
           {
@@ -4543,7 +4795,7 @@
       {
         "id": "control",
         "title": "소비자보호·내부통제",
-        "article_count": 81,
+        "article_count": 84,
         "angle": "모집 품질과 사후관리 책임 · 사기 대응과 고객 접점의 안내",
         "developments": [
           {
@@ -4649,14 +4901,14 @@
             "title": "미용시술을 통증치료로, 배달기사끼리 고의사고…보험사기 잡은 숨은 주역 124명",
             "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34525",
             "source": "보험저널",
-            "published_at": "2026-12-17T11:54:00+09:00"
+            "published_at": "2026-12-17T20:54:05+09:00"
           }
         ]
       },
       {
         "id": "product",
         "title": "종신·연금·상품 경쟁",
-        "article_count": 99,
+        "article_count": 102,
         "angle": "판매 성장과 자본 부담의 균형 · 노후소득 설계와 비교 기준",
         "developments": [
           {
@@ -4986,7 +5238,7 @@
       },
       {
         "start": "2026-12-14",
-        "end": "2026-12-17",
+        "end": "2026-12-18",
         "title": "보상 구조 변화와 장기 계약관리",
         "text": "내년 1월 판매수수료 4년 분급을 앞두고 상품별 계약체결비용이 어느 수준에서 책정될지 관심이 쏠린다. 상품 유형별 4년 누적 지급률을 같은 산식에 대입한 결과, 월초보험료 대비 계약체결비용 총액은 30년납 통합건강보험이 약 2,500%, 20년납이 약 2,300%로 조사됐다.",
         "source_ids": [
@@ -5002,11 +5254,11 @@
     ],
     "references": [
       {
-        "id": "a04c4603e6c6",
-        "title": "[4년 분급 D-1개월] 첫해 1,200%룰 ‘착시’ 주의… GA 설계사, 익월 수수료 225%p 감소에 대비해야",
-        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34377",
+        "id": "f61bab3cb812",
+        "title": "[단독] 4년 분급 상품별 수수료·시책 지급률 윤곽…월초보험료 대비 단기납종신 700%~ 통합건강 2,390%",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34463",
         "source": "보험저널",
-        "published_at": "2026-12-11T17:35:00+09:00"
+        "published_at": "2026-12-15T16:30:38+09:00"
       },
       {
         "id": "9d233c2daf4d",
@@ -5016,11 +5268,11 @@
         "published_at": "2026-12-02T17:18:04+09:00"
       },
       {
-        "id": "d833646b2a13",
-        "title": "▨보험GA 준법·내부통제 체크리스트 북▨-개인정보 유출 통지 및 신고등",
-        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73363",
-        "source": "보험신보",
-        "published_at": "2026-12-14T09:00:00+09:00"
+        "id": "2f484304db01",
+        "title": "보험 판매부터 계약 유지·관리까지…보험GA협회, 대형 GA 소비자보호 강화",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34527",
+        "source": "보험저널",
+        "published_at": "2026-12-17T22:50:23+09:00"
       },
       {
         "id": "72f1f5c00138",
@@ -5028,6 +5280,13 @@
         "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34261",
         "source": "보험저널",
         "published_at": "2026-12-04T19:56:02+09:00"
+      },
+      {
+        "id": "a04c4603e6c6",
+        "title": "[4년 분급 D-1개월] 첫해 1,200%룰 ‘착시’ 주의… GA 설계사, 익월 수수료 225%p 감소에 대비해야",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34377",
+        "source": "보험저널",
+        "published_at": "2026-12-11T17:35:00+09:00"
       },
       {
         "id": "fbc1bf4b6b82",
@@ -5062,7 +5321,7 @@
         "title": "미용시술을 통증치료로, 배달기사끼리 고의사고…보험사기 잡은 숨은 주역 124명",
         "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34525",
         "source": "보험저널",
-        "published_at": "2026-12-17T11:54:00+09:00"
+        "published_at": "2026-12-17T20:54:05+09:00"
       },
       {
         "id": "1ac712eda8d5",
@@ -5156,13 +5415,6 @@
         "published_at": "2026-12-09T19:00:00+09:00"
       },
       {
-        "id": "f61bab3cb812",
-        "title": "[단독] 4년 분급 상품별 수수료·시책 지급률 윤곽…월초보험료 대비 단기납종신 700%~ 통합건강 2,390%",
-        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34463",
-        "source": "보험저널",
-        "published_at": "2026-12-15T16:30:38+09:00"
-      },
-      {
         "id": "d5fbcc74abc3",
         "title": "[기자의 눈] ‘신계약비’에서 ‘계약체결비용’으로… 보험사 영업비가 ‘소비자와 설계사의 거래 비용’ 됐다",
         "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34195",
@@ -5170,11 +5422,11 @@
         "published_at": "2026-12-01T19:28:26+09:00"
       },
       {
-        "id": "70d9eb07b663",
-        "title": "[11월 생보사 GA M/S] 영진에셋…DB생명 16.7% 선두 수성, 한화·IBK연금보험 상위권 도약",
-        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34429",
+        "id": "4fcd7abc8642",
+        "title": "[11월 생보사 GA M/S] 한화생명금융서비스…KB라이프 23.3% 나홀로 20%대 선두 유지, 메트라이프·IBK연금보험 뒤이어",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34431",
         "source": "보험저널",
-        "published_at": "2026-12-14T14:55:00+09:00"
+        "published_at": "2026-12-18T06:40:00+09:00"
       },
       {
         "id": "86f5de276dfc",
