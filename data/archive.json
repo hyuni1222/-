@@ -1,11 +1,19 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "오는 24일 4년 분급 3차 FAQ 설명회…시행 불과 8일 전, GA 수수료표 확정·전산 반영 촉박",
+    "count": 5,
+    "file": "data/editions/2026-12-19.json",
+    "backfilled": false,
+    "collected_at": "2026-12-19T10:47:54+09:00"
+  },
+  {
     "date": "2026-12-18",
-    "title": "[칼럼] 수수료 분급의 시대, 결국 고객이 다시 찾는 설계사에게 기회가 있다",
+    "title": "[11월 생보사 GA M/S] 한화생명금융서비스…KB라이프 23.3% 나홀로 20%대 선두 유지, 메트라이프·IBK연금보험 뒤이어",
     "count": 5,
     "file": "data/editions/2026-12-18.json",
-    "backfilled": false,
-    "collected_at": "2026-12-18T10:52:11+09:00"
+    "backfilled": true,
+    "collected_at": "2026-12-19T10:47:45+09:00"
   },
   {
     "date": "2026-12-17",
