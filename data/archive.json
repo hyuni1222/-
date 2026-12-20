@@ -1,11 +1,19 @@
 [
   {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "title": "오는 24일 4년 분급 3차 FAQ 설명회…시행 불과 8일 전, GA 수수료표 확정·전산 반영 촉박",
     "count": 5,
-    "file": "data/editions/2026-12-19.json",
+    "file": "data/editions/2026-12-20.json",
     "backfilled": false,
-    "collected_at": "2026-12-19T10:47:54+09:00"
+    "collected_at": "2026-12-20T10:33:31+09:00"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "오는 24일 4년 분급 3차 FAQ 설명회…시행 불과 8일 전, GA 수수료표 확정·전산 반영 촉박",
+    "count": 1,
+    "file": "data/editions/2026-12-19.json",
+    "backfilled": true,
+    "collected_at": "2026-12-20T10:33:26+09:00"
   },
   {
     "date": "2026-12-18",
