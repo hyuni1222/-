@@ -1,11 +1,19 @@
 [
   {
-    "date": "2026-12-20",
-    "title": "오는 24일 4년 분급 3차 FAQ 설명회…시행 불과 8일 전, GA 수수료표 확정·전산 반영 촉박",
+    "date": "2026-12-21",
+    "title": "GA 판매수수료 분급제 시행 임박… 계약체결비용 대체안 윤곽",
     "count": 5,
-    "file": "data/editions/2026-12-20.json",
+    "file": "data/editions/2026-12-21.json",
     "backfilled": false,
-    "collected_at": "2026-12-20T10:33:31+09:00"
+    "collected_at": "2026-12-21T10:43:07+09:00"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "내년 보험료 줄줄이 오른다···실손 8~9%·자동차보험 '촉각'",
+    "count": 4,
+    "file": "data/editions/2026-12-20.json",
+    "backfilled": true,
+    "collected_at": "2026-12-21T10:42:57+09:00"
   },
   {
     "date": "2026-12-19",

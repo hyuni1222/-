@@ -1,111 +1,116 @@
 {
   "date": "2026-12-20",
+  "updated_at": "2026-12-21T10:42:57+09:00",
+  "collected_at": "2026-12-21T10:42:57+09:00",
   "summary_version": 2,
-  "updated_at": "2026-12-20T10:33:31+09:00",
-  "title": "오는 24일 4년 분급 3차 FAQ 설명회…시행 불과 8일 전, GA 수수료표 확정·전산 반영 촉박",
+  "title": "내년 보험료 줄줄이 오른다···실손 8~9%·자동차보험 '촉각'",
   "demo": false,
   "mode": "rss",
+  "backfilled": true,
+  "collection_method": "publisher_archive_calendar_day",
+  "article_window": {
+    "start": "2026-12-20T00:00:00+09:00",
+    "end": "2026-12-21T00:00:00+09:00"
+  },
   "sources": [
-    "뉴시스",
-    "매일경제",
     "보험신보",
     "보험저널",
     "서울파이낸스",
-    "서울파이낸스",
-    "연합뉴스",
     "한국보험신문"
   ],
   "warnings": [],
   "articles": [
     {
-      "title": "오는 24일 4년 분급 3차 FAQ 설명회…시행 불과 8일 전, GA 수수료표 확정·전산 반영 촉박",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34560",
-      "source": "보험저널",
-      "published_at": "2026-12-19T01:03:58+00:00",
-      "source_group": "specialist",
-      "id": "52bccb4a8e18",
-      "category": "제도·정책",
-      "summary_parts": {
-        "intro": "2027년 1월 보험설계사 판매수수료 4년 분급제 시행을 앞두고 금융당국이 세부 적용기준을 담은 3차 FAQ 배포안을 내놨다.",
-        "body": "한국보험대리점협회(보험GA협회)는 18일 법인보험대리점(GA)에 보낸 공문에서 오는 24일 설명회를 열고 GA가 제출한 사전 질의에 대해 안내할 예정이라고 밝혔다.",
-        "conclusion": "보험사는 상품별 수수료 한도와 실제 지급표를 마련해야 한다."
-      },
-      "summary": "2027년 1월 보험설계사 판매수수료 4년 분급제 시행을 앞두고 금융당국이 세부 적용기준을 담은 3차 FAQ 배포안을 내놨다.",
-      "source_digest": "fae3c66358965b9a",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "[11월 생보사 GA M/S] 한화생명금융서비스…KB라이프 23.3% 나홀로 20%대 선두 유지, 메트라이프·IBK연금보험 뒤이어",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34431",
-      "source": "보험저널",
-      "published_at": "2026-12-18T06:40:00+00:00",
-      "source_group": "specialist",
-      "id": "4fcd7abc8642",
-      "category": "상품",
-      "summary_parts": {
-        "intro": "2026년 11월 한화생명금융서비스의 생보사 채널 신계약 실적은 약 3억 9,918만원으로 전월(약 3억 6,548만원)보다 약 3,370만원 늘었다.",
-        "body": "전체 실적이 상승세를 보인 가운데 KB라이프가 점유율 23.3%(약 9,298만원)를 기록하며 1위 자리를 지켰다.",
-        "conclusion": "KB라이프는 전월 24.6%에서 11월 23.3%로 비중이 1.3%포인트 소폭 낮아졌으나, 여전히 홀로 20%대 점유율을 유지하며 2위권과의 격차를 9%포인트 이상으로 벌리고 확고한 1위 체제를 공고히 했다."
-      },
-      "summary": "2026년 11월 한화생명금융서비스의 생보사 채널 신계약 실적은 약 3억 9,918만원으로 전월(약 3억 6,548만원)보다 약 3,370만원 늘었다.",
-      "source_digest": "27b0590228b32417",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "보험대리점협회, 대형 GA 소비자보호 책임자 워크숍 개최",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94498",
-      "source": "한국보험신문",
-      "published_at": "2026-12-17T14:25:33+00:00",
-      "source_group": "specialist",
-      "id": "894266094460",
-      "category": "채널",
-      "summary_parts": {
-        "intro": "한국보험대리점협회가 대형 법인보험대리점(GA)의 금융소비자보호 체계를 강화하고 관련 제도 변화에 대응하기 위한 논의의 장을 마련했다.",
-        "body": "한국보험대리점협회(이하 협회)는 17일 오전 서울 종로구 광화문GA인재개발센터에서 ‘2026년 대형GA 금융소비자보호 총괄책임자(CCO) 워크숍’을 개최했다고 밝혔다.",
-        "conclusion": "금융소비자보호 관련 정책과 제도 변화를 살펴보고, GA업권의 소비자보호 역량 강화와 신뢰 제고 방안을 모색하기 위해 마련됐다."
-      },
-      "summary": "한국보험대리점협회가 대형 법인보험대리점(GA)의 금융소비자보호 체계를 강화하고 관련 제도 변화에 대응하기 위한 논의의 장을 마련했다.",
-      "source_digest": "49b855d5239385a5",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "보험GA협회, 회원사 경영지원위한 법률복지 서비스 시행",
-      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73410",
-      "source": "보험신보",
-      "published_at": "2026-12-17T09:00:00+00:00",
-      "source_group": "specialist",
-      "id": "39dea0f79327",
-      "category": "채널",
-      "summary_parts": {
-        "intro": "보험GA협회는 법무법인 YK와 업무협약을 통해 ‘회원사 경영지원 및 소속 설계사 법률복지 서비스’를 시행한다고 17일 밝혔다.",
-        "body": "이번 서비스는 회원사 경영지원 및 소속 보험설계사 복지 혜택의 일환으로 설계사가 영업현장에서 마주하는 각종 법률 분쟁은 물론 일상생활 속 법적 고충까지 전문가의 조력을 받아 해소할 수 있도록 마련했다.",
-        "conclusion": "회원사 소속 우수인증설계사라면 1인당 월 1회, 회당 최대 60분간 법무법인 YK 소속 전문 변호사와 1대1 법률상담을 받을 수 있도록 했다."
-      },
-      "summary": "보험GA협회는 법무법인 YK와 업무협약을 통해 ‘회원사 경영지원 및 소속 설계사 법률복지 서비스’를 시행한다고 17일 밝혔다.",
-      "source_digest": "9541f752c07493af",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "내년 실손보험료 8∼9% 오를 듯…업계, 자동차보험도 인상 추진",
-      "url": "https://www.yna.co.kr/view/AKR20261219036100002",
-      "source": "연합뉴스",
-      "published_at": "2026-12-20T07:13:01+09:00",
+      "title": "내년 보험료 줄줄이 오른다···실손 8~9%·자동차보험 '촉각'",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646277",
+      "source": "서울파이낸스",
       "source_group": "general",
-      "id": "994588dd2b4d",
+      "published_at": "2026-12-20T10:48:00+09:00",
+      "id": "48bdcc0488a5",
       "category": "영업전략",
       "summary_parts": {
-        "intro": "(서울=연합뉴스) 배영경 기자 = 내년도 실손의료보험 보험료가 전 세대 평균 8∼9% 오를 것으로 전망된다.",
-        "body": "RSS에서 확인할 수 있는 추가 근거가 부족합니다.",
-        "conclusion": "세부 내용과 후속 전망은 기사 원문에서 확인하세요."
+        "intro": "내년 보험료 줄줄이 오른다···실손 8~9%·자동차보험 '촉각'",
+        "body": "RSS에 상세 사실·수치가 제공되지 않았습니다.",
+        "conclusion": "추가 내용과 영향은 기사 원문에서 확인하세요."
       },
-      "summary": "(서울=연합뉴스) 배영경 기자 = 내년도 실손의료보험 보험료가 전 세대 평균 8∼9% 오를 것으로 전망된다.",
-      "source_digest": "111beb658c7cc122",
+      "summary": "내년 보험료 줄줄이 오른다···실손 8~9%·자동차보험 '촉각'",
+      "source_digest": "a79f68299ed4aeb4",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "상속권 잃어도 사망보험금 받을 수 있나… 수익자 지정 따라 법 해석 엇갈려",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94531",
+      "source": "한국보험신문",
+      "source_group": "specialist",
+      "published_at": "2026-12-20T12:00:00+09:00",
+      "id": "069c880461b7",
+      "category": "영업전략",
+      "summary_parts": {
+        "intro": "상속권 잃어도 사망보험금 받을 수 있나… 수익자 지정 따라 법 해석 엇갈려",
+        "body": "RSS에 상세 사실·수치가 제공되지 않았습니다.",
+        "conclusion": "추가 내용과 영향은 기사 원문에서 확인하세요."
+      },
+      "summary": "상속권 잃어도 사망보험금 받을 수 있나… 수익자 지정 따라 법 해석 엇갈려",
+      "source_digest": "5e1015a7a403763d",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "‘구하라법’으로 상속권 잃어도 사망보험금 받을 수 있다…수익자 지정이 관건",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34541",
+      "source": "보험저널",
+      "source_group": "specialist",
+      "published_at": "2026-12-20T12:00:00+09:00",
+      "id": "fe22d52b7c4d",
+      "category": "영업전략",
+      "summary_parts": {
+        "intro": "부양의무를 저버린 가족의 재산 상속을 제한하는 이른바 ‘구하라법’이 시행됐지만, 상속권을 잃더라도 사망보험금까지 받지 못하는 것은 아니라는 분석이 나왔다.",
+        "body": "보험금청구권과 상속권의 법적 성격이 다른 데다 보험수익자 지정 방식에 따라 보험금 지급 여부와 지급 범위가 달라질 수 있어서다.",
+        "conclusion": "윤기열 보험연구원 연구위원은 보험법 리뷰 제42호 ‘상속권 상실 선고를 받은 법정상속인의 보험금 청구’ 보고서에서 구하라법 시행으로 발생할 수 있는 보험금 지급 관련 법적 쟁점과 대응 방안을 분석했다."
+      },
+      "summary": "부양의무를 저버린 가족의 재산 상속을 제한하는 이른바 ‘구하라법’이 시행됐지만, 상속권을 잃더라도 사망보험금까지 받지 못하는 것은 아니라는 분석이 나왔다.",
+      "source_digest": "f4088edfe6010ae0",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "예금보험공사, 캄코시티 자산 매각… 14년 만에 2132억원 회수",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94533",
+      "source": "한국보험신문",
+      "source_group": "specialist",
+      "published_at": "2026-12-20T11:38:00+09:00",
+      "id": "2aea4c4e081e",
+      "category": "영업전략",
+      "summary_parts": {
+        "intro": "예금보험공사, 캄코시티 자산 매각… 14년 만에 2132억원 회수",
+        "body": "RSS에 상세 사실·수치가 제공되지 않았습니다.",
+        "conclusion": "추가 내용과 영향은 기사 원문에서 확인하세요."
+      },
+      "summary": "예금보험공사, 캄코시티 자산 매각… 14년 만에 2132억원 회수",
+      "source_digest": "d460dafce5e25260",
       "summary_kind": "rss",
       "implication": ""
     }
-  ]
+  ],
+  "collection": {
+    "configured": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "succeeded": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "selected": [
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "items_received": 25
+  }
 }
