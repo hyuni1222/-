@@ -1,11 +1,19 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "보험판매전문회사 도입 논의부터 수수료 규제 대응까지…보험GA협회가 꼽은 ‘2026년 10대 뉴스’",
+    "count": 5,
+    "file": "data/editions/2026-12-22.json",
+    "backfilled": false,
+    "collected_at": "2026-12-22T12:37:43+09:00"
+  },
+  {
     "date": "2026-12-21",
-    "title": "GA 판매수수료 분급제 시행 임박… 계약체결비용 대체안 윤곽",
+    "title": "보험판매전문회사 도입 논의부터 수수료 규제 대응까지…보험GA협회가 꼽은 ‘2026년 10대 뉴스’",
     "count": 5,
     "file": "data/editions/2026-12-21.json",
-    "backfilled": false,
-    "collected_at": "2026-12-21T10:43:07+09:00"
+    "backfilled": true,
+    "collected_at": "2026-12-22T12:37:34+09:00"
   },
   {
     "date": "2026-12-20",

@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "summary_version": 2,
-  "updated_at": "2026-12-21T10:43:07+09:00",
-  "title": "GA 판매수수료 분급제 시행 임박… 계약체결비용 대체안 윤곽",
+  "updated_at": "2026-12-22T12:37:43+09:00",
+  "title": "보험판매전문회사 도입 논의부터 수수료 규제 대응까지…보험GA협회가 꼽은 ‘2026년 10대 뉴스’",
   "demo": false,
   "mode": "rss",
   "sources": [
@@ -18,6 +18,24 @@
   "warnings": [],
   "articles": [
     {
+      "title": "보험판매전문회사 도입 논의부터 수수료 규제 대응까지…보험GA협회가 꼽은 ‘2026년 10대 뉴스’",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34581",
+      "source": "보험저널",
+      "published_at": "2026-12-21T16:18:30+00:00",
+      "source_group": "specialist",
+      "id": "4974b9c5a1e1",
+      "category": "제도·정책",
+      "summary_parts": {
+        "intro": "보험GA협회가 2026년 한 해 GA업권의 주요 제도 변화와 협회 활동을 담은 ‘2026년 10대 뉴스’를 선정했다.",
+        "body": "올해는 GA업권의 18년 숙원인 보험판매전문회사 도입을 위한 여야 입법 발의와 판매수수료 제도 개편, 내부통제 및 판매책임 강화 등 굵직한 제도적 변화가 이어졌다.",
+        "conclusion": "소비자보호와 정보보안 역량 강화는 물론 판매수수료 추가 규제에 대응하기 위한 업권 차원의 활동도 주요 뉴스에 이름을 올렸다."
+      },
+      "summary": "보험GA협회가 2026년 한 해 GA업권의 주요 제도 변화와 협회 활동을 담은 ‘2026년 10대 뉴스’를 선정했다.",
+      "source_digest": "92a215d0d1cf7f81",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
       "title": "GA 판매수수료 분급제 시행 임박… 계약체결비용 대체안 윤곽",
       "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94529",
       "source": "한국보험신문",
@@ -32,24 +50,6 @@
       },
       "summary": "보험 판매수수료 분급제 시행이 열흘여 앞으로 다가온 가운데 금융당국이 보험사와 법인보험대리점(GA) 간 계약체결비용 정보 제공 방안을 담은 3차 FAQ를 배포했다.",
       "source_digest": "1010a301f4827035",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "오는 24일 4년 분급 3차 FAQ 설명회…시행 불과 8일 전, GA 수수료표 확정·전산 반영 촉박",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34560",
-      "source": "보험저널",
-      "published_at": "2026-12-19T01:03:58+00:00",
-      "source_group": "specialist",
-      "id": "52bccb4a8e18",
-      "category": "제도·정책",
-      "summary_parts": {
-        "intro": "2027년 1월 보험설계사 판매수수료 4년 분급제 시행을 앞두고 금융당국이 세부 적용기준을 담은 3차 FAQ 배포안을 내놨다.",
-        "body": "한국보험대리점협회(보험GA협회)는 18일 법인보험대리점(GA)에 보낸 공문에서 오는 24일 설명회를 열고 GA가 제출한 사전 질의에 대해 안내할 예정이라고 밝혔다.",
-        "conclusion": "보험사는 상품별 수수료 한도와 실제 지급표를 마련해야 한다."
-      },
-      "summary": "2027년 1월 보험설계사 판매수수료 4년 분급제 시행을 앞두고 금융당국이 세부 적용기준을 담은 3차 FAQ 배포안을 내놨다.",
-      "source_digest": "fae3c66358965b9a",
       "summary_kind": "rss",
       "implication": ""
     },
@@ -90,22 +90,23 @@
       "implication": ""
     },
     {
-      "title": "5년간 적자 10조 … 내년 실손보험료 8~9% 오를 듯",
-      "url": "https://www.mk.co.kr/news/economy/12238744",
+      "title": "“내 실손보험료 왜 이렇게 올랐지?”…비급여 최대 300% 할증, 5세대는?",
+      "url": "https://www.mk.co.kr/news/economy/12239245",
       "source": "매일경제",
-      "published_at": "2026-12-20T17:30:51+00:00",
+      "published_at": "2026-12-21T15:01:29+00:00",
       "source_group": "general",
-      "id": "9616a9eee75b",
+      "id": "010f96e9babc",
       "category": "영업전략",
       "summary_parts": {
-        "intro": "내년 실손의료보험 보험료가 평균 8~9% 오를 전망이다.",
-        "body": "보험업계가 실손보험에서 매년 조 단위 적자를 내면서 보험료 인상 압력이 커진 데 따른 것이다.",
-        "conclusion": "20일 보험업계와 금융당국에.."
+        "intro": "매달 1만2500원의 실손의료보험(이하 실손보험) 보험료를 내던 가입자가 1년간 비급여 보험금을 300만원 이상 받았다면 어떨까. 4세대 실손보험 가입자로 월 보험료 중 비급여 특약 보험료가 7500원이라면 갱신 시…",
+        "body": "비급여 보험금 수령액이 100만원 이상 150만원 미만이면 100%, 150만원 이상 300만원 미만이면 200%, 300만원 이상이면 300% 할증이 적용된다.",
+        "conclusion": "같은 치료를 받아도 5세대 가입자의 자기부담금이 100만원 더 많은 셈이다."
       },
-      "summary": "내년 실손의료보험 보험료가 평균 8~9% 오를 전망이다.",
-      "source_digest": "1316696cb5f85720",
+      "summary": "매달 1만2500원의 실손의료보험(이하 실손보험) 보험료를 내던 가입자가 1년간 비급여 보험금을 300만원 이상 받았다면 어떨까. 4세대 실손보험 가입자로 월 보험료 중 비급여 특약 보험료가 7500원이라면 갱신 시…",
+      "source_digest": "ad98fe46e89d9332",
       "summary_kind": "rss",
-      "implication": ""
+      "implication": "",
+      "summary_basis": "public_article_excerpt"
     }
   ]
 }
