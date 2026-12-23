@@ -1,112 +1,134 @@
 {
   "date": "2026-12-22",
+  "updated_at": "2026-12-23T11:59:46+09:00",
+  "collected_at": "2026-12-23T11:59:46+09:00",
   "summary_version": 2,
-  "updated_at": "2026-12-22T12:37:43+09:00",
-  "title": "보험판매전문회사 도입 논의부터 수수료 규제 대응까지…보험GA협회가 꼽은 ‘2026년 10대 뉴스’",
+  "title": "12월 단기납종신, 월말 GA 판매 50% 육박 예상…내년 환급률·수수료 하락 전망",
   "demo": false,
   "mode": "rss",
+  "backfilled": true,
+  "collection_method": "publisher_archive_calendar_day",
+  "article_window": {
+    "start": "2026-12-22T00:00:00+09:00",
+    "end": "2026-12-23T00:00:00+09:00"
+  },
   "sources": [
-    "뉴시스",
-    "매일경제",
     "보험신보",
     "보험저널",
     "서울파이낸스",
-    "서울파이낸스",
-    "연합뉴스",
     "한국보험신문"
   ],
   "warnings": [],
   "articles": [
     {
-      "title": "보험판매전문회사 도입 논의부터 수수료 규제 대응까지…보험GA협회가 꼽은 ‘2026년 10대 뉴스’",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34581",
+      "title": "12월 단기납종신, 월말 GA 판매 50% 육박 예상…내년 환급률·수수료 하락 전망",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34604",
       "source": "보험저널",
-      "published_at": "2026-12-21T16:18:30+00:00",
       "source_group": "specialist",
-      "id": "4974b9c5a1e1",
+      "published_at": "2026-12-22T13:33:00+09:00",
+      "id": "dba76befb92d",
       "category": "제도·정책",
       "summary_parts": {
-        "intro": "보험GA협회가 2026년 한 해 GA업권의 주요 제도 변화와 협회 활동을 담은 ‘2026년 10대 뉴스’를 선정했다.",
-        "body": "올해는 GA업권의 18년 숙원인 보험판매전문회사 도입을 위한 여야 입법 발의와 판매수수료 제도 개편, 내부통제 및 판매책임 강화 등 굵직한 제도적 변화가 이어졌다.",
-        "conclusion": "소비자보호와 정보보안 역량 강화는 물론 판매수수료 추가 규제에 대응하기 위한 업권 차원의 활동도 주요 뉴스에 이름을 올렸다."
+        "intro": "내년 상품 개편을 앞두고 12월 들어 생명보험사 GA채널에서는 기존 환급 조건을 내세운 단기납종신보험 판매가 활발하다.",
+        "body": "생보사 관계자는 21일 현재 단기납종신보험이 GA채널 보장성보험 판매의 40% 안팎을 차지하고 있다.",
+        "conclusion": "내년에는 단기납종신의 10년 시점 해약환급률과 기본수수료가 함께 낮아질 전망이다."
       },
-      "summary": "보험GA협회가 2026년 한 해 GA업권의 주요 제도 변화와 협회 활동을 담은 ‘2026년 10대 뉴스’를 선정했다.",
-      "source_digest": "92a215d0d1cf7f81",
+      "summary": "내년 상품 개편을 앞두고 12월 들어 생명보험사 GA채널에서는 기존 환급 조건을 내세운 단기납종신보험 판매가 활발하다.",
+      "source_digest": "138daa602cc33d56",
       "summary_kind": "rss",
       "implication": ""
     },
     {
-      "title": "GA 판매수수료 분급제 시행 임박… 계약체결비용 대체안 윤곽",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94529",
+      "title": "'판매수수료 추가 규제' 반대 서명 '10만명' 돌파 눈앞…GA업계 공동 대응에 힘 실린다(영상+)",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34516",
+      "source": "보험저널",
+      "source_group": "specialist",
+      "published_at": "2026-12-22T07:00:00+09:00",
+      "id": "9f93d46a4e26",
+      "category": "제도·정책",
+      "summary_parts": {
+        "intro": "금융당국의 보험 판매수수료 추가 규제에 반대하는 온라인 서명운동 참여 인원이 10만명 돌파를 눈앞에 뒀다.",
+        "body": "내년 1월 판매수수료 4년 분급제 시행을 앞두고 수수료 지급한도까지 추가로 제한되면서 시작된 법인보험대리점(GA)업계의 공동 대응에 일선 보험설계사들이 대거 동참하고 있다.",
+        "conclusion": "RSS에서 확인되는 내용은 위와 같으며, 추가 영향은 원문 확인이 필요합니다."
+      },
+      "summary": "금융당국의 보험 판매수수료 추가 규제에 반대하는 온라인 서명운동 참여 인원이 10만명 돌파를 눈앞에 뒀다.",
+      "source_digest": "dbd7944668ad9755",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "실손보험료 부담된다면… 5세대 전환 할인·선택형 특약 활용",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94597",
       "source": "한국보험신문",
-      "published_at": "2026-12-21T00:00:00+00:00",
       "source_group": "specialist",
-      "id": "50c14bd74fcc",
-      "category": "제도·정책",
-      "summary_parts": {
-        "intro": "보험 판매수수료 분급제 시행이 열흘여 앞으로 다가온 가운데 금융당국이 보험사와 법인보험대리점(GA) 간 계약체결비용 정보 제공 방안을 담은 3차 FAQ를 배포했다.",
-        "body": "금융당국은 과도한 판매수수료 경쟁을 억제하고 보험계약의 장기 유지를 유도하기 위해 내년 1월 1일부터 4년 분급제를 시행하며, 2029년부터는 7년 분급제를 적용한다.",
-        "conclusion": "수수료 산정에 필요한 세부 기준이 구체화됐지만 GA 업계가 제기한 실무 준비기간 확보와 지급한도 강화에 따른 제도 보완은 과제로 남아 있다."
-      },
-      "summary": "보험 판매수수료 분급제 시행이 열흘여 앞으로 다가온 가운데 금융당국이 보험사와 법인보험대리점(GA) 간 계약체결비용 정보 제공 방안을 담은 3차 FAQ를 배포했다.",
-      "source_digest": "1010a301f4827035",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "[11월 생보사 GA M/S] 한화생명금융서비스…KB라이프 23.3% 나홀로 20%대 선두 유지, 메트라이프·IBK연금보험 뒤이어",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34431",
-      "source": "보험저널",
-      "published_at": "2026-12-18T06:40:00+00:00",
-      "source_group": "specialist",
-      "id": "4fcd7abc8642",
-      "category": "상품",
-      "summary_parts": {
-        "intro": "2026년 11월 한화생명금융서비스의 생보사 채널 신계약 실적은 약 3억 9,918만원으로 전월(약 3억 6,548만원)보다 약 3,370만원 늘었다.",
-        "body": "전체 실적이 상승세를 보인 가운데 KB라이프가 점유율 23.3%(약 9,298만원)를 기록하며 1위 자리를 지켰다.",
-        "conclusion": "KB라이프는 전월 24.6%에서 11월 23.3%로 비중이 1.3%포인트 소폭 낮아졌으나, 여전히 홀로 20%대 점유율을 유지하며 2위권과의 격차를 9%포인트 이상으로 벌리고 확고한 1위 체제를 공고히 했다."
-      },
-      "summary": "2026년 11월 한화생명금융서비스의 생보사 채널 신계약 실적은 약 3억 9,918만원으로 전월(약 3억 6,548만원)보다 약 3,370만원 늘었다.",
-      "source_digest": "27b0590228b32417",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "특집-보험GA협회 선정 ‘2026 우수인증설계사’ CEO 격려 [김태오 카라멜에셋 대표]",
-      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73453",
-      "source": "보험신보",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "source_group": "specialist",
-      "id": "d12b548995f6",
-      "category": "채널",
-      "summary_parts": {
-        "intro": "올해 첫 우수인증설계사로 선정되신 카라멜에셋 설계사 여러분께 진심으로 축하의 말씀을 드립니다.",
-        "body": "아울러 고객의 신뢰를 최우선으로 생각하며 현장에서 최선을 다해 주시는 모든 임직원과 설계사 여러분께 깊은 감사의 마음을 전합니다.",
-        "conclusion": "우수인증설계사제도는 단순한 영업성과가 아닌 고객 중심의 가치 실현, 완전판매를 위한 책임감, 윤리적인 영업활동, 꾸준한 자기계발을 통해 보험산업의 신뢰를 높여온 전문가를 인정하는 제도입니다."
-      },
-      "summary": "올해 첫 우수인증설계사로 선정되신 카라멜에셋 설계사 여러분께 진심으로 축하의 말씀을 드립니다.",
-      "source_digest": "b191fe1d8237acec",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "“내 실손보험료 왜 이렇게 올랐지?”…비급여 최대 300% 할증, 5세대는?",
-      "url": "https://www.mk.co.kr/news/economy/12239245",
-      "source": "매일경제",
-      "published_at": "2026-12-21T15:01:29+00:00",
-      "source_group": "general",
-      "id": "010f96e9babc",
+      "published_at": "2026-12-22T19:30:00+09:00",
+      "id": "f311dc555452",
       "category": "영업전략",
       "summary_parts": {
-        "intro": "매달 1만2500원의 실손의료보험(이하 실손보험) 보험료를 내던 가입자가 1년간 비급여 보험금을 300만원 이상 받았다면 어떨까. 4세대 실손보험 가입자로 월 보험료 중 비급여 특약 보험료가 7500원이라면 갱신 시…",
-        "body": "비급여 보험금 수령액이 100만원 이상 150만원 미만이면 100%, 150만원 이상 300만원 미만이면 200%, 300만원 이상이면 300% 할증이 적용된다.",
-        "conclusion": "같은 치료를 받아도 5세대 가입자의 자기부담금이 100만원 더 많은 셈이다."
+        "intro": "실손보험료 부담된다면… 5세대 전환 할인·선택형 특약 활용",
+        "body": "RSS에 상세 사실·수치가 제공되지 않았습니다.",
+        "conclusion": "추가 내용과 영향은 기사 원문에서 확인하세요."
       },
-      "summary": "매달 1만2500원의 실손의료보험(이하 실손보험) 보험료를 내던 가입자가 1년간 비급여 보험금을 300만원 이상 받았다면 어떨까. 4세대 실손보험 가입자로 월 보험료 중 비급여 특약 보험료가 7500원이라면 갱신 시…",
-      "source_digest": "ad98fe46e89d9332",
+      "summary": "실손보험료 부담된다면… 5세대 전환 할인·선택형 특약 활용",
+      "source_digest": "b70b27fb4299cd36",
       "summary_kind": "rss",
-      "implication": "",
-      "summary_basis": "public_article_excerpt"
+      "implication": ""
+    },
+    {
+      "title": "5세대 전환·할인특약 활용···실손보험료 부담 감소",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73504",
+      "source": "보험신보",
+      "source_group": "specialist",
+      "published_at": "2026-12-22T15:10:00+09:00",
+      "id": "e39dd345b1cb",
+      "category": "영업전략",
+      "summary_parts": {
+        "intro": "5세대 전환·할인특약 활용···실손보험료 부담 감소",
+        "body": "RSS에 상세 사실·수치가 제공되지 않았습니다.",
+        "conclusion": "추가 내용과 영향은 기사 원문에서 확인하세요."
+      },
+      "summary": "5세대 전환·할인특약 활용···실손보험료 부담 감소",
+      "source_digest": "1e2eb075ae5d9827",
+      "summary_kind": "rss",
+      "implication": ""
+    },
+    {
+      "title": "예금보험공사, ‘AI 윤리’ 준수 선포… 책임 있는 AI 활용 강화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94595",
+      "source": "한국보험신문",
+      "source_group": "specialist",
+      "published_at": "2026-12-22T19:29:00+09:00",
+      "id": "997c6c93cfbe",
+      "category": "영업전략",
+      "summary_parts": {
+        "intro": "예금보험공사, ‘AI 윤리’ 준수 선포… 책임 있는 AI 활용 강화",
+        "body": "RSS에 상세 사실·수치가 제공되지 않았습니다.",
+        "conclusion": "추가 내용과 영향은 기사 원문에서 확인하세요."
+      },
+      "summary": "예금보험공사, ‘AI 윤리’ 준수 선포… 책임 있는 AI 활용 강화",
+      "source_digest": "c97bafda64cd2e48",
+      "summary_kind": "rss",
+      "implication": ""
     }
-  ]
+  ],
+  "collection": {
+    "configured": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "succeeded": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "selected": [
+      "보험신보",
+      "보험저널",
+      "한국보험신문"
+    ],
+    "items_received": 140
+  }
 }
