@@ -1,11 +1,19 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "[단독] 최종 3차 FAQ에서 4년 분급 공통비 지급 달라졌다…보험사·GA 한도 달리 규정",
+    "count": 5,
+    "file": "data/editions/2026-12-24.json",
+    "backfilled": false,
+    "collected_at": "2026-12-24T11:58:22+09:00"
+  },
+  {
     "date": "2026-12-23",
-    "title": "보험판매전문회사 도입 논의부터 수수료 규제 대응까지…보험GA협회가 꼽은 ‘2026년 10대 뉴스’",
+    "title": "[단독] 최종 3차 FAQ에서 4년 분급 공통비 지급 달라졌다…보험사·GA 한도 달리 규정",
     "count": 5,
     "file": "data/editions/2026-12-23.json",
-    "backfilled": false,
-    "collected_at": "2026-12-23T11:59:55+09:00"
+    "backfilled": true,
+    "collected_at": "2026-12-24T11:58:12+09:00"
   },
   {
     "date": "2026-12-22",
