@@ -1,11 +1,19 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "2026-12-26 · 확인된 보험 관련 기사 없음",
+    "count": 0,
+    "file": "data/editions/2026-12-26.json",
+    "backfilled": true,
+    "collected_at": "2026-12-26T11:41:58+09:00"
+  },
+  {
     "date": "2026-12-25",
-    "title": "보험대리점협회, GA 판매수수료 분급제 앞두고 지급체계 정비 주문",
-    "count": 5,
+    "title": "2026-12-25 · 확인된 보험 관련 기사 없음",
+    "count": 0,
     "file": "data/editions/2026-12-25.json",
-    "backfilled": false,
-    "collected_at": "2026-12-25T11:51:12+09:00"
+    "backfilled": true,
+    "collected_at": "2026-12-26T11:41:58+09:00"
   },
   {
     "date": "2026-12-24",

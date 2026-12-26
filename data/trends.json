@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-25T11:51:14+09:00",
+  "updated_at": "2026-12-26T11:42:04+09:00",
   "collection_start": "2026-10-01",
-  "collection_end": "2026-12-25",
-  "stored_articles": 2548,
-  "article_count": 2339,
-  "coverage_days": 86,
+  "collection_end": "2026-12-26",
+  "stored_articles": 2553,
+  "article_count": 2344,
+  "coverage_days": 87,
   "sources": {
     "보험신보": 468,
     "한국보험신문": 566,
     "보험저널": 821,
     "서울파이낸스": 221,
-    "매일경제": 127,
+    "매일경제": 132,
     "연합뉴스": 113,
     "뉴시스": 23
   },
@@ -18,12 +18,12 @@
   "weekly": [
     {
       "id": "2026-12-21",
-      "label": "12월 21일 ~ 12월 25일",
+      "label": "12월 21일 ~ 12월 26일",
       "start": "2026-12-21",
-      "end": "2026-12-25",
+      "end": "2026-12-26",
       "in_progress": true,
       "partial": true,
-      "article_count": 207,
+      "article_count": 212,
       "source_count": 7,
       "file": "data/trends/weekly/2026-12-21.json"
     },
@@ -165,10 +165,10 @@
       "id": "2026-12",
       "label": "2026년 12월",
       "start": "2026-12-01",
-      "end": "2026-12-25",
+      "end": "2026-12-26",
       "in_progress": true,
       "partial": true,
-      "article_count": 836,
+      "article_count": 841,
       "source_count": 7,
       "file": "data/trends/monthly/2026-12.json"
     },

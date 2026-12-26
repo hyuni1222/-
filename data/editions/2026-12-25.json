@@ -1,112 +1,39 @@
 {
   "date": "2026-12-25",
+  "updated_at": "2026-12-26T11:41:58+09:00",
+  "collected_at": "2026-12-26T11:41:58+09:00",
   "summary_version": 2,
-  "updated_at": "2026-12-25T11:51:12+09:00",
-  "title": "보험대리점협회, GA 판매수수료 분급제 앞두고 지급체계 정비 주문",
+  "title": "2026-12-25 · 확인된 보험 관련 기사 없음",
   "demo": false,
   "mode": "rss",
+  "backfilled": true,
+  "collection_method": "publisher_archive_calendar_day",
+  "article_window": {
+    "start": "2026-12-25T00:00:00+09:00",
+    "end": "2026-12-26T00:00:00+09:00"
+  },
   "sources": [
-    "뉴시스",
-    "매일경제",
     "보험신보",
     "보험저널",
     "서울파이낸스",
-    "서울파이낸스",
-    "연합뉴스",
     "한국보험신문"
   ],
   "warnings": [],
-  "articles": [
-    {
-      "title": "보험대리점협회, GA 판매수수료 분급제 앞두고 지급체계 정비 주문",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94661",
-      "source": "한국보험신문",
-      "published_at": "2026-12-24T16:32:07+00:00",
-      "source_group": "specialist",
-      "id": "a6d8a8e2e85b",
-      "category": "제도·정책",
-      "summary_parts": {
-        "intro": "한국보험대리점협회가 내년 1월 보험 판매수수료 분급제 시행을 앞두고 법인보험대리점(GA)의 실무 대응 방향을 제시했다.",
-        "body": "금융당국이 제도 시행 초기에는 계도 중심으로 지원할 방침인 가운데, 협회는 회원사의 수수료 지급체계 정비와 제도 안착을 지원하기로 했다.",
-        "conclusion": "한국보험대리점협회(보험GA협회, 이하 협회)는 24일 오후 서울 종로구 교원 챌린지홀에서 ‘제3차 판매 수수료 제도 설명회’를 열고 이 같은 내용을 안내했다."
-      },
-      "summary": "한국보험대리점협회가 내년 1월 보험 판매수수료 분급제 시행을 앞두고 법인보험대리점(GA)의 실무 대응 방향을 제시했다.",
-      "source_digest": "50640becce3245a3",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "단기납종신 대체재로 주목받는 '고환급률 연금보험'…1200%룰·4년 분급 제외 효과 얼마나",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34654",
-      "source": "보험저널",
-      "published_at": "2026-12-24T07:51:58+00:00",
-      "source_group": "specialist",
-      "id": "ce8c20023e0d",
-      "category": "제도·정책",
-      "summary_parts": {
-        "intro": "2027년 보험 판매수수료 4년 분급 시행과 단기납종신보험의 환급률 하락을 앞두고 고환급률 연금보험이 단기납종신보험의 대체재로 부상할지 주목된다.",
-        "body": "저축성 연금보험은 보장성보험에 적용되는 1200%룰과 신규 4년 분급 적용 대상에서 제외되는 데다 10년 시점 환급률에서도 상대적인 경쟁력을 확보할 수 있기 때문이다.",
-        "conclusion": "다만 현재 단기납종신보험의 판매 규모가 일반저축보험의 7배 수준에 달하는 만큼 실제 판매 수요가 얼마나 이동할지는 미지수이다."
-      },
-      "summary": "2027년 보험 판매수수료 4년 분급 시행과 단기납종신보험의 환급률 하락을 앞두고 고환급률 연금보험이 단기납종신보험의 대체재로 부상할지 주목된다.",
-      "source_digest": "eac7ec5ebcabf38b",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "인카금융서비스, 제5기 사내강사 공개 선발… 설계사 전문성 강화",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94624",
-      "source": "한국보험신문",
-      "published_at": "2026-12-23T17:56:55+00:00",
-      "source_group": "specialist",
-      "id": "e7498be5c964",
-      "category": "채널",
-      "summary_parts": {
-        "intro": "초대형 법인보험대리점(GA) 인카금융서비스가 보험 판매수수료 체계 개편 등 영업환경 변화에 대응해 설계사 전문성을 강화하고 내부 인재를 육성한다.",
-        "body": "인카금융서비스는 현장에 축적된 영업 경험과 노하우를 조직 전반에 공유하기 위해 ‘제5기 사내강사’ 공개 선발에 돌입했다고 23일 밝혔다.",
-        "conclusion": "이번 사내강사 선발은 지난 7월 시행된 1200%룰(Rule) 확대 적용과 내년 판매수수료 체계 개편에 선제적으로 대응하기 위한 조치다."
-      },
-      "summary": "초대형 법인보험대리점(GA) 인카금융서비스가 보험 판매수수료 체계 개편 등 영업환경 변화에 대응해 설계사 전문성을 강화하고 내부 인재를 육성한다.",
-      "source_digest": "01e1a86f0ac96b95",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "인카금융서비스, 사내강사 공개 선발···설계사 ‘내부 육성’ 강화",
-      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73496",
-      "source": "보험신보",
-      "published_at": "2026-12-23T09:01:31+00:00",
-      "source_group": "specialist",
-      "id": "86c3a2873732",
-      "category": "채널",
-      "summary_parts": {
-        "intro": "인카금융서비스는 판매수수료 개편을 앞두고 ‘제5기 사내강사’ 공개 선발에 돌입했다고 23일 밝혔다.",
-        "body": "25명 안팎의 선발할 계획인 이번 모집에는 현직 보험설계사와 관리자 등 모집 정원의 4배수가 넘는 지원자가 몰렸다.",
-        "conclusion": "인카금융서비스는 지난 7월 시행된 1200%룰 확대 적용과 2027년 판매수수료 체계 개편 등 급변하는 영업환경에 선제적으로 대응하기 내부 고성과자의 영업 노하우를 전사에 확산해 설계사 정착률과 완전판매 역량을 동시에…"
-      },
-      "summary": "인카금융서비스는 판매수수료 개편을 앞두고 ‘제5기 사내강사’ 공개 선발에 돌입했다고 23일 밝혔다.",
-      "source_digest": "3c73178f326abb83",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "NH 보험계열사 차기대표 생보 백남성·손보 김철회",
-      "url": "https://www.mk.co.kr/news/economy/12242572",
-      "source": "매일경제",
-      "published_at": "2026-12-24T17:49:12+00:00",
-      "source_group": "general",
-      "id": "e851010ed4a3",
-      "category": "영업전략",
-      "summary_parts": {
-        "intro": "NH농협금융지주가 보험 계열사 두 곳의 최고경영자(CEO)를 모두 교체한다.",
-        "body": "24일 금융권에 따르면 농협금융지주 임원후보추천위원회는 전날 NH농협생명 차기 대표이사로 백남성 농협중앙회 대외협력실장을, NH농협손해보험 차기 대표이사로 김철회 농협손보 부사장을 내정했다.",
-        "conclusion": "김 내정자는 1968년생으로 올해 농협손보 사업추진1부문장을 맡아 일반보험 상품 개발 등을 총괄해왔다."
-      },
-      "summary": "NH농협금융지주가 보험 계열사 두 곳의 최고경영자(CEO)를 모두 교체한다.",
-      "source_digest": "b79f1b20a8d8a7f2",
-      "summary_kind": "rss",
-      "implication": "",
-      "summary_basis": "public_article_excerpt"
-    }
-  ]
+  "articles": [],
+  "collection": {
+    "configured": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "succeeded": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "selected": [],
+    "items_received": 25
+  }
 }
