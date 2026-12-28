@@ -1,11 +1,19 @@
 [
   {
-    "date": "2026-12-27",
-    "title": "보험대리점협회, GA 판매수수료 분급제 앞두고 지급체계 정비 주문",
+    "date": "2026-12-28",
+    "title": "[4년 분급 필독] 3차 FAQ에도 GA 현장 궁금증 여전…실무 Q&A 5가지",
     "count": 5,
-    "file": "data/editions/2026-12-27.json",
+    "file": "data/editions/2026-12-28.json",
     "backfilled": false,
-    "collected_at": "2026-12-27T11:08:07+09:00"
+    "collected_at": "2026-12-28T11:31:55+09:00"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "[4년 분급 필독] 3차 FAQ에도 GA 현장 궁금증 여전…실무 Q&A 5가지",
+    "count": 4,
+    "file": "data/editions/2026-12-27.json",
+    "backfilled": true,
+    "collected_at": "2026-12-28T11:31:43+09:00"
   },
   {
     "date": "2026-12-26",

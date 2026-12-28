@@ -1,112 +1,115 @@
 {
   "date": "2026-12-27",
+  "updated_at": "2026-12-28T11:31:43+09:00",
+  "collected_at": "2026-12-28T11:31:43+09:00",
   "summary_version": 2,
-  "updated_at": "2026-12-27T11:08:07+09:00",
-  "title": "보험대리점협회, GA 판매수수료 분급제 앞두고 지급체계 정비 주문",
+  "title": "[4년 분급 필독] 3차 FAQ에도 GA 현장 궁금증 여전…실무 Q&A 5가지",
   "demo": false,
   "mode": "rss",
+  "backfilled": true,
+  "collection_method": "publisher_archive_calendar_day",
+  "article_window": {
+    "start": "2026-12-27T00:00:00+09:00",
+    "end": "2026-12-28T00:00:00+09:00"
+  },
   "sources": [
-    "뉴시스",
-    "매일경제",
     "보험신보",
     "보험저널",
     "서울파이낸스",
-    "서울파이낸스",
-    "연합뉴스",
     "한국보험신문"
   ],
   "warnings": [],
   "articles": [
     {
-      "title": "보험대리점협회, GA 판매수수료 분급제 앞두고 지급체계 정비 주문",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94661",
-      "source": "한국보험신문",
-      "published_at": "2026-12-24T16:32:07+00:00",
+      "title": "[4년 분급 필독] 3차 FAQ에도 GA 현장 궁금증 여전…실무 Q&A 5가지",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34684",
+      "source": "보험저널",
       "source_group": "specialist",
-      "id": "a6d8a8e2e85b",
+      "published_at": "2026-12-27T18:53:00+09:00",
+      "id": "8239dd5935f4",
       "category": "제도·정책",
       "summary_parts": {
-        "intro": "한국보험대리점협회가 내년 1월 보험 판매수수료 분급제 시행을 앞두고 법인보험대리점(GA)의 실무 대응 방향을 제시했다.",
-        "body": "금융당국이 제도 시행 초기에는 계도 중심으로 지원할 방침인 가운데, 협회는 회원사의 수수료 지급체계 정비와 제도 안착을 지원하기로 했다.",
-        "conclusion": "한국보험대리점협회(보험GA협회, 이하 협회)는 24일 오후 서울 종로구 교원 챌린지홀에서 ‘제3차 판매 수수료 제도 설명회’를 열고 이 같은 내용을 안내했다."
+        "intro": "2027년 1월 보험설계사 판매수수료 4년 분급제 시행을 앞두고 보험GA협회는 지난 24일 금융감독원의 제3차 FAQ 배포안에 대한 설명회를 열었다.",
+        "body": "이날 판매수수료 체계 개편 제3차 FAQ 설명회 자료에는 초년도 유지관리수수료 선지급, 간접적인 지원경비(공통비) 배분, 금융감독원 사전보고 주체, 분급기간 단축, 손해보험사 수금수수료 등 5가지 현장 질의가 담겼다.",
+        "conclusion": "RSS에서 확인되는 내용은 위와 같으며, 추가 영향은 원문 확인이 필요합니다."
       },
-      "summary": "한국보험대리점협회가 내년 1월 보험 판매수수료 분급제 시행을 앞두고 법인보험대리점(GA)의 실무 대응 방향을 제시했다.",
-      "source_digest": "50640becce3245a3",
+      "summary": "2027년 1월 보험설계사 판매수수료 4년 분급제 시행을 앞두고 보험GA협회는 지난 24일 금융감독원의 제3차 FAQ 배포안에 대한 설명회를 열었다.",
+      "source_digest": "0329c27e3fa51ff7",
       "summary_kind": "rss",
       "implication": ""
     },
     {
-      "title": "“보험 설계사 바뀌더니 신경을 안쓰네요”…수수료 바꾸면 ‘고아계약’ 줄어들까",
-      "url": "https://www.mk.co.kr/news/economy/12243213",
-      "source": "매일경제",
-      "published_at": "2026-12-26T17:02:45+00:00",
-      "source_group": "general",
-      "id": "17ff0c31a796",
+      "title": "보험사서 빠져나간 퇴직연금 4300억원…낮은 수수료도 못 막은 ‘수익률 격차’",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34667",
+      "source": "보험저널",
+      "source_group": "specialist",
+      "published_at": "2026-12-27T12:05:00+09:00",
+      "id": "50800a756627",
       "category": "제도·정책",
       "summary_parts": {
-        "intro": "보험에 가입한 뒤 담당 설계사가 회사를 옮기거나 일을 그만둔다면 어떨까. 보험계약은 유지되지만 제대로 관리받지 못하는 이른바 ‘고아계약’이 될 수 있다.",
-        "body": "금융위원회에 따르면 보험 판매수수료 규모는 2022년 16조원에서 2023년 19조원, 2024년 23조7000억원, 지난해 27조3000억원으로 증가했다.",
-        "conclusion": "제도 시행 이후에는 신규 계약을 얼마나 많이 체결하는지뿐 아니라 기존 계약을 얼마나 안정적으로 유지·관리하는지가 설계사의 소득과 영업 경쟁력에 중요한 요소가 될 전망이다."
+        "intro": "퇴직연금 실물이전 제도 시행 이후 보험업권에서만 4300억원의 확정기여형 퇴직연금이 순유출됐다.",
+        "body": "유출 규모는 은행보다 작았지만 적립금 대비 순유출 비율은 오히려 보험업권이 더 높았다.",
+        "conclusion": "수수료가 낮은 보험사조차 자금 유치에 어려움을 겪으면서 원리금보장상품에 치우친 연금상품의 경쟁력이 도마 위에 올랐다."
       },
-      "summary": "보험에 가입한 뒤 담당 설계사가 회사를 옮기거나 일을 그만둔다면 어떨까. 보험계약은 유지되지만 제대로 관리받지 못하는 이른바 ‘고아계약’이 될 수 있다.",
-      "source_digest": "19e54e2393e948b3",
+      "summary": "퇴직연금 실물이전 제도 시행 이후 보험업권에서만 4300억원의 확정기여형 퇴직연금이 순유출됐다.",
+      "source_digest": "b8c6241b284ed4e6",
       "summary_kind": "rss",
-      "implication": "",
-      "summary_basis": "public_article_excerpt"
+      "implication": ""
     },
     {
-      "title": "인카금융서비스, 제5기 사내강사 공개 선발… 설계사 전문성 강화",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94624",
+      "title": "생명보험 민원 잇따라… 금감원, 소비자 유의사항 안내",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94678",
       "source": "한국보험신문",
-      "published_at": "2026-12-23T17:56:55+00:00",
       "source_group": "specialist",
-      "id": "e7498be5c964",
-      "category": "채널",
+      "published_at": "2026-12-27T12:00:00+09:00",
+      "id": "67bc7441ab10",
+      "category": "제도·정책",
       "summary_parts": {
-        "intro": "초대형 법인보험대리점(GA) 인카금융서비스가 보험 판매수수료 체계 개편 등 영업환경 변화에 대응해 설계사 전문성을 강화하고 내부 인재를 육성한다.",
-        "body": "인카금융서비스는 현장에 축적된 영업 경험과 노하우를 조직 전반에 공유하기 위해 ‘제5기 사내강사’ 공개 선발에 돌입했다고 23일 밝혔다.",
-        "conclusion": "이번 사내강사 선발은 지난 7월 시행된 1200%룰(Rule) 확대 적용과 내년 판매수수료 체계 개편에 선제적으로 대응하기 위한 조치다."
+        "intro": "생명보험 민원 잇따라… 금감원, 소비자 유의사항 안내",
+        "body": "RSS에 상세 사실·수치가 제공되지 않았습니다.",
+        "conclusion": "추가 내용과 영향은 기사 원문에서 확인하세요."
       },
-      "summary": "초대형 법인보험대리점(GA) 인카금융서비스가 보험 판매수수료 체계 개편 등 영업환경 변화에 대응해 설계사 전문성을 강화하고 내부 인재를 육성한다.",
-      "source_digest": "01e1a86f0ac96b95",
+      "summary": "생명보험 민원 잇따라… 금감원, 소비자 유의사항 안내",
+      "source_digest": "6475e9fd970be57d",
       "summary_kind": "rss",
       "implication": ""
     },
     {
-      "title": "인카금융서비스, 사내강사 공개 선발···설계사 ‘내부 육성’ 강화",
-      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73496",
-      "source": "보험신보",
-      "published_at": "2026-12-23T09:01:31+00:00",
+      "title": "성년 이후 ‘우리아이자립펀드’는… 보험사 장기 운용 역량 주목해야",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94676",
+      "source": "한국보험신문",
       "source_group": "specialist",
-      "id": "86c3a2873732",
-      "category": "채널",
-      "summary_parts": {
-        "intro": "인카금융서비스는 판매수수료 개편을 앞두고 ‘제5기 사내강사’ 공개 선발에 돌입했다고 23일 밝혔다.",
-        "body": "25명 안팎의 선발할 계획인 이번 모집에는 현직 보험설계사와 관리자 등 모집 정원의 4배수가 넘는 지원자가 몰렸다.",
-        "conclusion": "인카금융서비스는 지난 7월 시행된 1200%룰 확대 적용과 2027년 판매수수료 체계 개편 등 급변하는 영업환경에 선제적으로 대응하기 내부 고성과자의 영업 노하우를 전사에 확산해 설계사 정착률과 완전판매 역량을 동시에…"
-      },
-      "summary": "인카금융서비스는 판매수수료 개편을 앞두고 ‘제5기 사내강사’ 공개 선발에 돌입했다고 23일 밝혔다.",
-      "source_digest": "3c73178f326abb83",
-      "summary_kind": "rss",
-      "implication": ""
-    },
-    {
-      "title": "3년간 보험료 반값…1·2세대 실손, 5세대로 갈아타기 늘었다",
-      "url": "https://www.yna.co.kr/view/AKR20261226024500002",
-      "source": "연합뉴스",
-      "published_at": "2026-12-27T06:45:01+09:00",
-      "source_group": "general",
-      "id": "7ad8e8766a6b",
+      "published_at": "2026-12-27T12:00:00+09:00",
+      "id": "ee951df4bf0d",
       "category": "영업전략",
       "summary_parts": {
-        "intro": "(서울=연합뉴스) 배영경 기자 = 5세대 실손의료보험으로 갈아타면 3년간 보험료를 50% 할인해주는 제도가 시행되면서 1·2세대 실손보험 가입자...",
-        "body": "RSS에서 확인할 수 있는 추가 근거가 부족합니다.",
-        "conclusion": "세부 내용과 후속 전망은 기사 원문에서 확인하세요."
+        "intro": "성년 이후 ‘우리아이자립펀드’는… 보험사 장기 운용 역량 주목해야",
+        "body": "RSS에 상세 사실·수치가 제공되지 않았습니다.",
+        "conclusion": "추가 내용과 영향은 기사 원문에서 확인하세요."
       },
-      "summary": "(서울=연합뉴스) 배영경 기자 = 5세대 실손의료보험으로 갈아타면 3년간 보험료를 50% 할인해주는 제도가 시행되면서 1·2세대 실손보험 가입자...",
-      "source_digest": "80460a9bbe3115cd",
+      "summary": "성년 이후 ‘우리아이자립펀드’는… 보험사 장기 운용 역량 주목해야",
+      "source_digest": "6a19765211b2be73",
       "summary_kind": "rss",
       "implication": ""
     }
-  ]
+  ],
+  "collection": {
+    "configured": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "succeeded": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "selected": [
+      "보험저널",
+      "한국보험신문"
+    ],
+    "items_received": 38
+  }
 }
