@@ -5,36 +5,36 @@
   "period_start": "2026-12-01",
   "period_end": "2026-12-31",
   "start": "2026-12-01",
-  "end": "2026-12-28",
+  "end": "2026-12-29",
   "in_progress": true,
   "partial": true,
-  "article_count": 914,
+  "article_count": 966,
   "source_count": 7,
   "sources": {
-    "보험저널": 270,
-    "한국보험신문": 201,
-    "보험신보": 171,
-    "매일경제": 92,
-    "연합뉴스": 80,
-    "서울파이낸스": 79,
-    "뉴시스": 21
+    "보험저널": 288,
+    "한국보험신문": 210,
+    "보험신보": 177,
+    "매일경제": 97,
+    "서울파이낸스": 88,
+    "연합뉴스": 84,
+    "뉴시스": 22
   },
-  "coverage_days": 28,
-  "expected_days": 28,
+  "coverage_days": 29,
+  "expected_days": 29,
   "warning_days": [],
   "summary_parts": {
-    "intro": "2026년 12월에는 종신·연금·상품 경쟁 · GA·설계사·영업조직 관련 보도를 중심으로 흐름을 정리했습니다. 분석 대상은 7개 매체의 914건입니다.",
-    "body": "라이나생명이 2027년 1월 달러 기준 종신보험을 출시하고, 희귀질환과 고액 수술비, 암·치아보험 보장을 대폭 확대한다. 병원 중심으로 운영되던 GA 영업조직의 인하우스 영업이 약국으로 확산되고 있다.",
+    "intro": "2026년 12월에는 종신·연금·상품 경쟁 · 소비자보호·내부통제 관련 보도를 중심으로 흐름을 정리했습니다. 분석 대상은 7개 매체의 966건입니다.",
+    "body": "(서울=연합뉴스) 옥성구 기자 = 내년부터 노동자의 고용보험 적용 기준이 현행 '월 60시간 이상 근로'에서 '월 보수 80만원 이상'으로 바뀐... 안창국 전 금융위원회 상임위원(사진)과 서재완 금융감독원 금융투자 부원장보가 금감원 신임 부원장에 각각 임명됐다.",
     "conclusion": "신상품의 가입 조건·보장 범위·유동성 기능을 비교하고, 고객 상황에 맞는 설명 포인트를 정리할 필요가 있습니다."
   },
   "themes": [
     {
       "id": "strategy",
       "title": "보험사·시장 동향",
-      "count": 418,
+      "count": 436,
       "summary_parts": {
-        "intro": "보험사의 경영과 시장 대응 관련 보도가 25일에 걸쳐 418건 수집됐습니다.",
-        "body": "12/01 금소법상 과태료·업무정지 조치 “상품설명서·약관 잘 살펴야”보험설계사 자격을 갖췄지만 보험사나 보험대리점 소속으로 등록하지 않은 채 유튜브를 통해 보험 광고를 한 유튜버가 금융당국.. 12/28 하태경 보험연수원장이 서민금융진흥원이 주관하는 ‘사람 살리는 금융’ 릴레이 캠페인에 동참하며, AI·디지털 금융 교육을 통한 금융취약계층 지원 확대를 약속했다.",
+        "intro": "보험사의 경영과 시장 대응 관련 보도가 26일에 걸쳐 436건 수집됐습니다.",
+        "body": "12/01 금소법상 과태료·업무정지 조치 “상품설명서·약관 잘 살펴야”보험설계사 자격을 갖췄지만 보험사나 보험대리점 소속으로 등록하지 않은 채 유튜브를 통해 보험 광고를 한 유튜버가 금융당국.. 12/29 금융당국이 28일 해약환급금준비금(해준금) 부담을 38조 8,000억 원가량 줄이는 개편안을 내놓으면서, 그 빈자리를 메울 보완 장치로 ‘표준보험부채(가칭)’ 도입 검토를 예고했다.",
         "conclusion": "보험사의 경영·서비스 변화가 상담과 고객관리 과정에 어떤 영향을 주는지 확인할 필요가 있습니다."
       },
       "evidence": [
@@ -55,12 +55,12 @@
           "fact": "[서울=뉴시스]박정영 기자 = 플랫폼 노동자와 프리랜서 10명 중 7명 이상이 고용보험과 산재보험에 모두 가입돼 있지 않다는 조사 결과가 나왔다."
         },
         {
-          "id": "dd91e08babdd",
-          "title": "하태경 보험연수원장, ‘사람 살리는 금융’ 바통 터치…다문화가정까지 AI·디지털 금융 교육 넓힌다",
-          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34695",
+          "id": "aa46c327a7d9",
+          "title": "해준금 푸는 대신 ‘표준보험부채’ 꺼낸 당국… ‘그림자 결산’ 강제하는 옥상옥 규제",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34724",
           "source": "보험저널",
-          "published_at": "2026-12-28T10:34:00+09:00",
-          "fact": "하태경 보험연수원장이 서민금융진흥원이 주관하는 ‘사람 살리는 금융’ 릴레이 캠페인에 동참하며, AI·디지털 금융 교육을 통한 금융취약계층 지원 확대를 약속했다."
+          "published_at": "2026-12-29T13:05:00+09:00",
+          "fact": "금융당국이 28일 해약환급금준비금(해준금) 부담을 38조 8,000억 원가량 줄이는 개편안을 내놓으면서, 그 빈자리를 메울 보완 장치로 ‘표준보험부채(가칭)’ 도입 검토를 예고했다."
         }
       ],
       "sources": [
@@ -76,10 +76,10 @@
     {
       "id": "product",
       "title": "종신·연금·상품 경쟁",
-      "count": 172,
+      "count": 188,
       "summary_parts": {
-        "intro": "상품 구성과 고객 보장 수요 관련 보도가 27일에 걸쳐 172건 수집됐습니다.",
-        "body": "12/01 금감원·서울보증 안내 강화 12월부터 미환급 보험료 찾기금융당국이 전세계약 등 보증 대상 계약이 조기에 종료됐을 때 소비자가 남은 보험료를 돌려받을 수 있도록 안내 절차를 강화한다. 12/28 라이나생명이 2027년 1월 달러 기준 종신보험을 출시하고, 희귀질환과 고액 수술비, 암·치아보험 보장을 대폭 확대한다.",
+        "intro": "상품 구성과 고객 보장 수요 관련 보도가 28일에 걸쳐 188건 수집됐습니다.",
+        "body": "12/01 금감원·서울보증 안내 강화 12월부터 미환급 보험료 찾기금융당국이 전세계약 등 보증 대상 계약이 조기에 종료됐을 때 소비자가 남은 보험료를 돌려받을 수 있도록 안내 절차를 강화한다. 12/29 (서울=연합뉴스) 옥성구 기자 = 내년부터 노동자의 고용보험 적용 기준이 현행 '월 60시간 이상 근로'에서 '월 보수 80만원 이상'으로 바뀐...",
         "conclusion": "신상품의 가입 조건·보장 범위·유동성 기능을 비교하고, 고객 상황에 맞는 설명 포인트를 정리할 필요가 있습니다."
       },
       "evidence": [
@@ -100,12 +100,12 @@
           "fact": "[세종=뉴시스]임하은 기자 = 공정거래위원회가 대형 증권사 6곳의 퇴직연금 수익률 담합 의혹과 관련해 사흘째 현장조사를 이어가고 있다."
         },
         {
-          "id": "72979c64cf4a",
-          "title": "라이나생명, 새해 상품 라인업 대폭 강화…‘환급률 130%’ 달러종신 첫선·건강·치아 동시 개편",
-          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34694",
-          "source": "보험저널",
-          "published_at": "2026-12-28T10:47:00+09:00",
-          "fact": "라이나생명이 2027년 1월 달러 기준 종신보험을 출시하고, 희귀질환과 고액 수술비, 암·치아보험 보장을 대폭 확대한다."
+          "id": "779ffed4b299",
+          "title": "고용보험 기준 '시간'→'소득' 개편…실업급여 보험료율 인상",
+          "url": "https://www.yna.co.kr/view/AKR20261229064100530",
+          "source": "연합뉴스",
+          "published_at": "2026-12-29T12:35:02+09:00",
+          "fact": "(서울=연합뉴스) 옥성구 기자 = 내년부터 노동자의 고용보험 적용 기준이 현행 '월 60시간 이상 근로'에서 '월 보수 80만원 이상'으로 바뀐..."
         }
       ],
       "sources": [
@@ -119,56 +119,12 @@
       ]
     },
     {
-      "id": "channel",
-      "title": "GA·설계사·영업조직",
-      "count": 134,
-      "summary_parts": {
-        "intro": "판매채널과 영업조직의 운영 관련 보도가 22일에 걸쳐 134건 수집됐습니다.",
-        "body": "12/01 (서울=연합뉴스) 강수련 기자 = 한화생명에서도 해킹 공격으로 고객과 보험설계사 288명의 개인정보가 유출된 것으로 확인됐다. 12/28 병원 중심으로 운영되던 GA 영업조직의 인하우스 영업이 약국으로 확산되고 있다.",
-        "conclusion": "조직 규모와 인당 생산성, 계약 유지 수준을 함께 확인해 교육·활동관리의 우선순위를 정할 필요가 있습니다."
-      },
-      "evidence": [
-        {
-          "id": "08181516e961",
-          "title": "한화생명도 해킹당했다…고객·설계사 288명 개인정보 유출",
-          "url": "https://www.yna.co.kr/view/AKR20261201161300002",
-          "source": "연합뉴스",
-          "published_at": "2026-12-01T16:50:20+09:00",
-          "fact": "(서울=연합뉴스) 강수련 기자 = 한화생명에서도 해킹 공격으로 고객과 보험설계사 288명의 개인정보가 유출된 것으로 확인됐다."
-        },
-        {
-          "id": "faa9d86f93e8",
-          "title": "iM라이프, GA 영업조직 강화… 한수현 총괄이사 선임",
-          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94141",
-          "source": "한국보험신문",
-          "published_at": "2026-12-01T19:19:30+09:00",
-          "fact": "iM라이프가 법인보험대리점(GA) 채널의 현장 대응력을 높이기 위해 영업전문조직 운영을 강화한다."
-        },
-        {
-          "id": "900b89958082",
-          "title": "▨본지 취재기사로 본 2026년 현장이슈[4]GA 인하우스영업 ‘이제는 약국으로’ 확산세",
-          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73562",
-          "source": "보험신보",
-          "published_at": "2026-12-28T09:00:00+09:00",
-          "fact": "병원 중심으로 운영되던 GA 영업조직의 인하우스 영업이 약국으로 확산되고 있다."
-        }
-      ],
-      "sources": [
-        "매일경제",
-        "보험신보",
-        "보험저널",
-        "서울파이낸스",
-        "연합뉴스",
-        "한국보험신문"
-      ]
-    },
-    {
       "id": "control",
       "title": "소비자보호·내부통제",
-      "count": 132,
+      "count": 142,
       "summary_parts": {
-        "intro": "판매 과정의 설명 책임과 관리 기준 관련 보도가 23일에 걸쳐 132건 수집됐습니다.",
-        "body": "12/01 금융감독원 노동조합이 역대 처음으로 금융위원회에 직접 단체교섭을 요구하고 나섰다. 12/28 ‘금감원, 금융투자 부원장보에 김형순···회계 전문심의위원 김은순’ 소식이 보도됐습니다.",
+        "intro": "판매 과정의 설명 책임과 관리 기준 관련 보도가 24일에 걸쳐 142건 수집됐습니다.",
+        "body": "12/01 금융감독원 노동조합이 역대 처음으로 금융위원회에 직접 단체교섭을 요구하고 나섰다. 12/29 안창국 전 금융위원회 상임위원(사진)과 서재완 금융감독원 금융투자 부원장보가 금감원 신임 부원장에 각각 임명됐다.",
         "conclusion": "모집·광고·계약관리 단계의 준수 항목을 점검하고, 고객 안내와 현장 교육을 함께 보완할 필요가 있습니다."
       },
       "evidence": [
@@ -189,12 +145,12 @@
           "fact": "[서울=뉴시스]김민수 기자 = 공정거래위원회와 금융위원회, 국세청, 금융감독원이 불법사금융 등 민생침해 불법행위 근절을 위해 공동 대응에 나선다."
         },
         {
-          "id": "400fe76caf23",
-          "title": "금감원, 금융투자 부원장보에 김형순···회계 전문심의위원 김은순",
-          "url": "https://www.seoulfn.com/news/articleView.html?idxno=646955",
-          "source": "서울파이낸스",
-          "published_at": "2026-12-28T11:03:00+09:00",
-          "fact": "‘금감원, 금융투자 부원장보에 김형순···회계 전문심의위원 김은순’ 소식이 보도됐습니다."
+          "id": "c30ca76ade2b",
+          "title": "금감원 수석부원장 안창국",
+          "url": "https://www.mk.co.kr/news/economy/12244400",
+          "source": "매일경제",
+          "published_at": "2026-12-29T02:38:16+09:00",
+          "fact": "안창국 전 금융위원회 상임위원(사진)과 서재완 금융감독원 금융투자 부원장보가 금감원 신임 부원장에 각각 임명됐다."
         }
       ],
       "sources": [
@@ -208,12 +164,56 @@
       ]
     },
     {
+      "id": "channel",
+      "title": "GA·설계사·영업조직",
+      "count": 138,
+      "summary_parts": {
+        "intro": "판매채널과 영업조직의 운영 관련 보도가 23일에 걸쳐 138건 수집됐습니다.",
+        "body": "12/01 (서울=연합뉴스) 강수련 기자 = 한화생명에서도 해킹 공격으로 고객과 보험설계사 288명의 개인정보가 유출된 것으로 확인됐다. 12/29 어느 월요일, 한 GA 본사 법무팀에 서류 세 통이 도착했다.",
+        "conclusion": "조직 규모와 인당 생산성, 계약 유지 수준을 함께 확인해 교육·활동관리의 우선순위를 정할 필요가 있습니다."
+      },
+      "evidence": [
+        {
+          "id": "08181516e961",
+          "title": "한화생명도 해킹당했다…고객·설계사 288명 개인정보 유출",
+          "url": "https://www.yna.co.kr/view/AKR20261201161300002",
+          "source": "연합뉴스",
+          "published_at": "2026-12-01T16:50:20+09:00",
+          "fact": "(서울=연합뉴스) 강수련 기자 = 한화생명에서도 해킹 공격으로 고객과 보험설계사 288명의 개인정보가 유출된 것으로 확인됐다."
+        },
+        {
+          "id": "f335e9b81bce",
+          "title": "내년 판매채널 책임성 강화 규제 보험업권 대응준비 분주",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73423",
+          "source": "보험신보",
+          "published_at": "2026-12-21T09:00:00+09:00",
+          "fact": "다른 사안에 밀려 늦춰졌던 판매채널 책임성 강화 규제가 오는 2027년에도 이어진다."
+        },
+        {
+          "id": "8f26aed6cb4f",
+          "title": "[기획칼럼 - GA와 법률] ⑧지점에 맡긴 권한, 본사는 어디까지 책임지는가",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34696",
+          "source": "보험저널",
+          "published_at": "2026-12-29T09:31:00+09:00",
+          "fact": "어느 월요일, 한 GA 본사 법무팀에 서류 세 통이 도착했다."
+        }
+      ],
+      "sources": [
+        "매일경제",
+        "보험신보",
+        "보험저널",
+        "서울파이낸스",
+        "연합뉴스",
+        "한국보험신문"
+      ]
+    },
+    {
       "id": "fees",
       "title": "수수료·제도 변화",
-      "count": 40,
+      "count": 43,
       "summary_parts": {
-        "intro": "수수료 체계와 판매 제도의 변화 관련 보도가 18일에 걸쳐 40건 수집됐습니다.",
-        "body": "12/01 보험 판매수수료 분급제 시행을 불과 한 달 앞두고 금융당국이 수수료 지급한도 산정 기준을 추가로 강화하자 법인보험대리점(GA) 업계가 전면 대응에 나서기로 했다. 12/28 김용태 보험GA협회 회장은 이달 들어 열린 ‘2026 대형GA 준법감시인협의회 워크숍’에서 “GA업권을 둘러싼 환경이 어느 때보다 엄중한 시기”라고 밝혔다.",
+        "intro": "수수료 체계와 판매 제도의 변화 관련 보도가 19일에 걸쳐 43건 수집됐습니다.",
+        "body": "12/01 보험 판매수수료 분급제 시행을 불과 한 달 앞두고 금융당국이 수수료 지급한도 산정 기준을 추가로 강화하자 법인보험대리점(GA) 업계가 전면 대응에 나서기로 했다. 12/29 김용태 한국보험대리점협회(보험GA협회) 회장이 2027년 정미년(丁未年) 새해를 맞아 GA(법인보험대리점) 업계의 패러다임을 ‘양적 성장’에서 ‘질적 성장’으로 전환하겠다고 선언했다.",
         "conclusion": "적용 시점·대상 채널·환수 조건을 나눠 확인하고, 설계사 교육과 보상 안내에 반영할 필요가 있습니다."
       },
       "evidence": [
@@ -234,12 +234,12 @@
           "fact": "법인보험대리점(GA)의 과도한 수수료 경쟁과 불건전 영업행위를 방지하고 보험소비자 보호를 강화하기 위한 입법이 추진된다."
         },
         {
-          "id": "155155b27d61",
-          "title": "창간 40주년 특집-‘2027, 보험산업 규제 패러다임 바뀌어야 한다’[8]-판매수수료·보험판매전문회사·제3자 리스크관리",
-          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73523",
-          "source": "보험신보",
-          "published_at": "2026-12-28T09:00:00+09:00",
-          "fact": "김용태 보험GA협회 회장은 이달 들어 열린 ‘2026 대형GA 준법감시인협의회 워크숍’에서 “GA업권을 둘러싼 환경이 어느 때보다 엄중한 시기”라고 밝혔다."
+          "id": "9b44850a7924",
+          "title": "김용태 보험GA협회장 “질적 성장 원년”···분급제 안착·판매전문회사 법제화 총력",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34716",
+          "source": "보험저널",
+          "published_at": "2026-12-29T09:40:00+09:00",
+          "fact": "김용태 한국보험대리점협회(보험GA협회) 회장이 2027년 정미년(丁未年) 새해를 맞아 GA(법인보험대리점) 업계의 패러다임을 ‘양적 성장’에서 ‘질적 성장’으로 전환하겠다고 선언했다."
         }
       ],
       "sources": [
@@ -253,10 +253,10 @@
     {
       "id": "results",
       "title": "보험사 실적·건전성",
-      "count": 18,
+      "count": 19,
       "summary_parts": {
-        "intro": "보험사의 수익성과 자본 관리 관련 보도가 7일에 걸쳐 18건 수집됐습니다.",
-        "body": "12/03 강병관(49) 신한EZ손해보험 대표가 만성적인 실적 부진에도 임기를 1년 연장했다. 12/28 손해보험업계에서 위기라는 목소리가 커지고 있다.",
+        "intro": "보험사의 수익성과 자본 관리 관련 보도가 8일에 걸쳐 19건 수집됐습니다.",
+        "body": "12/03 강병관(49) 신한EZ손해보험 대표가 만성적인 실적 부진에도 임기를 1년 연장했다. 12/29 생명보험사들이 실제 손해율 악화에도 미래 예상손해율을 오히려 낮춘 것으로 나타났다.",
         "conclusion": "판매 확대와 수익성·건전성 지표를 함께 살펴보고, 기사 속 실적 수치의 기준 기간과 산정 범위를 구분할 필요가 있습니다."
       },
       "evidence": [
@@ -277,12 +277,12 @@
           "fact": "기후변화와 저탄소 전환 과정에서 2030년까지 국내 금융회사에 약 31조4000억원의 추가 손실이 발생할 수 있다는 분석이 나왔다."
         },
         {
-          "id": "74bcccf0f544",
-          "title": "▨본지 취재기사로 본 2026년 현장이슈[7]장기보험까지 손보 수익성 관리 ‘빨간 불’",
-          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73559",
-          "source": "보험신보",
-          "published_at": "2026-12-28T09:00:00+09:00",
-          "fact": "손해보험업계에서 위기라는 목소리가 커지고 있다."
+          "id": "e1df5aecdfea",
+          "title": "실제와 거꾸로 가는 미래 손해율 가정…생보사 CSM 과대평가 경고등",
+          "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34719",
+          "source": "보험저널",
+          "published_at": "2026-12-29T09:58:00+09:00",
+          "fact": "생명보험사들이 실제 손해율 악화에도 미래 예상손해율을 오히려 낮춘 것으로 나타났다."
         }
       ],
       "sources": [
@@ -295,6 +295,412 @@
     }
   ],
   "articles": [
+    {
+      "id": "aa46c327a7d9",
+      "title": "해준금 푸는 대신 ‘표준보험부채’ 꺼낸 당국… ‘그림자 결산’ 강제하는 옥상옥 규제",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34724",
+      "source": "보험저널",
+      "published_at": "2026-12-29T13:05:00+09:00"
+    },
+    {
+      "id": "c050069969df",
+      "title": "AI가 결과를 쉽게 만들수록, 보험사는 ‘과정’을 증명해야 한다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34725",
+      "source": "보험저널",
+      "published_at": "2026-12-29T13:00:00+09:00"
+    },
+    {
+      "id": "779ffed4b299",
+      "title": "고용보험 기준 '시간'→'소득' 개편…실업급여 보험료율 인상",
+      "url": "https://www.yna.co.kr/view/AKR20261229064100530",
+      "source": "연합뉴스",
+      "published_at": "2026-12-29T12:35:02+09:00"
+    },
+    {
+      "id": "729d64bf179a",
+      "title": "'월 80만원' 고용보험 가입…노사 실업급여 보험료율 0.1%p씩↑",
+      "url": "https://www.newsis.com/view/NISX20261229_0003927061",
+      "source": "뉴시스",
+      "published_at": "2026-12-29T12:25:18+09:00"
+    },
+    {
+      "id": "6e086fe9b6aa",
+      "title": "군 운전병 경력 미인정 1천110명, 보험료 6천만원 돌려받아",
+      "url": "https://www.yna.co.kr/view/AKR20261229091900002",
+      "source": "연합뉴스",
+      "published_at": "2026-12-29T12:18:44+09:00"
+    },
+    {
+      "id": "0ae70fb9a905",
+      "title": "내년 3월부터 보험사 상급종합병원 진단 의료자문 제한된다",
+      "url": "https://www.yna.co.kr/view/AKR20261229068100002",
+      "source": "연합뉴스",
+      "published_at": "2026-12-29T12:00:08+09:00"
+    },
+    {
+      "id": "38f9bb16fb79",
+      "title": "보험개발원, ‘자동차보험 과납보험료 및 휴면보험금 통합조회서비스’ 안내",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73582",
+      "source": "보험신보",
+      "published_at": "2026-12-29T12:00:00+09:00"
+    },
+    {
+      "id": "bfa76d9e62c5",
+      "title": "더 낸 자동차보험료 돌려받을 수 있다… 휴면보험금도 통합 조회",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94714",
+      "source": "한국보험신문",
+      "published_at": "2026-12-29T12:00:00+09:00"
+    },
+    {
+      "id": "6b6b95785473",
+      "title": "“운전병·장기렌터카 경력 깜빡했다가 60만 원 환급”···잠자는 자동차보험금 99.6억 원 찾는 법",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34718",
+      "source": "보험저널",
+      "published_at": "2026-12-29T12:00:00+09:00"
+    },
+    {
+      "id": "0e7833640a88",
+      "title": "보험연수원, 2027년 ‘독립경영 원년’ 선언···AI·해외·디지털자산 3대 혁신 가동",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34727",
+      "source": "보험저널",
+      "published_at": "2026-12-29T11:36:00+09:00"
+    },
+    {
+      "id": "1e32f6d1106b",
+      "title": "같은 2조 원, 엇갈린 보험 M&A 성적표… ‘분할 수혈’ 푸본현대와 ‘정면 승부’ KB라이프",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34723",
+      "source": "보험저널",
+      "published_at": "2026-12-29T11:06:00+09:00"
+    },
+    {
+      "id": "6c7f3eae5653",
+      "title": "DB손해보험, ‘올라! 펫보험’ 온라인 채널 론칭",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73581",
+      "source": "보험신보",
+      "published_at": "2026-12-29T10:13:00+09:00"
+    },
+    {
+      "id": "e1df5aecdfea",
+      "title": "실제와 거꾸로 가는 미래 손해율 가정…생보사 CSM 과대평가 경고등",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34719",
+      "source": "보험저널",
+      "published_at": "2026-12-29T09:58:00+09:00"
+    },
+    {
+      "id": "9b44850a7924",
+      "title": "김용태 보험GA협회장 “질적 성장 원년”···분급제 안착·판매전문회사 법제화 총력",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34716",
+      "source": "보험저널",
+      "published_at": "2026-12-29T09:40:00+09:00"
+    },
+    {
+      "id": "8f26aed6cb4f",
+      "title": "[기획칼럼 - GA와 법률] ⑧지점에 맡긴 권한, 본사는 어디까지 책임지는가",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34696",
+      "source": "보험저널",
+      "published_at": "2026-12-29T09:31:00+09:00"
+    },
+    {
+      "id": "4890013cdf73",
+      "title": "삼성생명, 연금계좌 활용 최대 148만5000원 세액공제",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73583",
+      "source": "보험신보",
+      "published_at": "2026-12-29T09:30:00+09:00"
+    },
+    {
+      "id": "908f2d702076",
+      "title": "DB손보, 이마트 전용 ‘올라! 펫보험’ 온라인 가입 서비스 선보여",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94711",
+      "source": "한국보험신문",
+      "published_at": "2026-12-29T09:25:00+09:00"
+    },
+    {
+      "id": "3c3ec27291b3",
+      "title": "삼성생명 “연금계좌 세제 혜택, 미리 확인하세요”",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94709",
+      "source": "한국보험신문",
+      "published_at": "2026-12-29T09:07:00+09:00"
+    },
+    {
+      "id": "52796756295c",
+      "title": "[전문가 기고] 퇴직연금 500조원 시대, 쌓는 것보다 운용이 중요",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=647037",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-29T09:00:00+09:00"
+    },
+    {
+      "id": "5977284082eb",
+      "title": "연금계좌 세액공제 최대 148만 5천원…삼성생명, 연말정산 D-2 점검",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34715",
+      "source": "보험저널",
+      "published_at": "2026-12-29T08:59:00+09:00"
+    },
+    {
+      "id": "eacd38695502",
+      "title": "한투증권 \"보험사 적립 부담 완화 최대 수혜주는 메리츠금융\"",
+      "url": "https://www.yna.co.kr/view/AKR20261229032700008",
+      "source": "연합뉴스",
+      "published_at": "2026-12-29T08:56:33+09:00"
+    },
+    {
+      "id": "039c0f7861f1",
+      "title": "DB손보, 이마트 '올라! 펫보험' 온라인 가입 개시…최대 20세 보장",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34713",
+      "source": "보험저널",
+      "published_at": "2026-12-29T08:47:00+09:00"
+    },
+    {
+      "id": "7257971cc5b3",
+      "title": "[안치홍 칼럼] ②‘분권형 GA’ 성장 공식의 변곡점… 해법은 ‘지배구조와 판매·사후 프로세스’ 재설계",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34693",
+      "source": "보험저널",
+      "published_at": "2026-12-29T08:00:00+09:00"
+    },
+    {
+      "id": "440b6c1a4927",
+      "title": "내년 1월 단기납종신 120% 환급률 무너져…GA 판매경쟁력은 시책비가 좌우할 듯",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34711",
+      "source": "보험저널",
+      "published_at": "2026-12-29T07:29:00+09:00"
+    },
+    {
+      "id": "32d28a005665",
+      "title": "보험사 준비금 39조 축소 … 배당 숨통",
+      "url": "https://www.mk.co.kr/news/economy/12244445",
+      "source": "매일경제",
+      "published_at": "2026-12-29T02:46:07+09:00"
+    },
+    {
+      "id": "345f96a5f0b9",
+      "title": "외환당국·국민연금 외환스왑 1년 연장",
+      "url": "https://www.mk.co.kr/news/economy/12244427",
+      "source": "매일경제",
+      "published_at": "2026-12-29T02:42:40+09:00"
+    },
+    {
+      "id": "e1c01cd210f3",
+      "title": "보험사 배당여력 높여주고…과당경쟁 제동",
+      "url": "https://www.mk.co.kr/news/economy/12244409",
+      "source": "매일경제",
+      "published_at": "2026-12-29T02:39:01+09:00"
+    },
+    {
+      "id": "c30ca76ade2b",
+      "title": "금감원 수석부원장 안창국",
+      "url": "https://www.mk.co.kr/news/economy/12244400",
+      "source": "매일경제",
+      "published_at": "2026-12-29T02:38:16+09:00"
+    },
+    {
+      "id": "c3f55e6d3767",
+      "title": "국민연금공단, 한국세무사회와 맞춤형 노후준비 지원 업무협약",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646983",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-28T23:46:36+09:00"
+    },
+    {
+      "id": "abe727e3b6fd",
+      "title": "교보생명, 스테이블코인 보험금지급 안전성·내부통제 검증",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73579",
+      "source": "보험신보",
+      "published_at": "2026-12-28T23:41:46+09:00"
+    },
+    {
+      "id": "c262e413e166",
+      "title": "비행기 3시간 늦어도 보험금은 제각각…해외여행보험 ‘2시간·4시간’의 차이",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34702",
+      "source": "보험저널",
+      "published_at": "2026-12-28T23:37:36+09:00"
+    },
+    {
+      "id": "c220bc051fe9",
+      "title": "‘깜깜이’ 보험사별 계약체결비용…선지급·유지관리수수료 역산법",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34701",
+      "source": "보험저널",
+      "published_at": "2026-12-28T23:09:03+09:00"
+    },
+    {
+      "id": "329ef2bc593d",
+      "title": "화재보험협회, AI·데이터 기반 위험관리 강화 조직개편",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73574",
+      "source": "보험신보",
+      "published_at": "2026-12-28T23:05:49+09:00"
+    },
+    {
+      "id": "b8bd3d87281a",
+      "title": "화재보험협회 인사",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73573",
+      "source": "보험신보",
+      "published_at": "2026-12-28T23:05:49+09:00"
+    },
+    {
+      "id": "8c524b22de08",
+      "title": "대형 GA 내부통제 실태평가 종합 ‘4등급’…양호 8.6%, 보통 17.1%, 취약·위험 74.3%",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34698",
+      "source": "보험저널",
+      "published_at": "2026-12-28T21:43:41+09:00"
+    },
+    {
+      "id": "a51ddb349cd2",
+      "title": "금감원 수석부원장에 안창국… 임원 인사 단행",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94693",
+      "source": "한국보험신문",
+      "published_at": "2026-12-28T21:03:01+09:00"
+    },
+    {
+      "id": "b65c50fb9af3",
+      "title": "대형 GA 10곳 중 7곳 내부통제 미흡… ‘우수’ 등급 전무",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94691",
+      "source": "한국보험신문",
+      "published_at": "2026-12-28T21:00:00+09:00"
+    },
+    {
+      "id": "048977942892",
+      "title": "금감원 수석부원장에 안창국...자본시장 부원장 서재완 임명",
+      "url": "https://www.mk.co.kr/news/economy/12244034",
+      "source": "매일경제",
+      "published_at": "2026-12-28T20:30:59+09:00"
+    },
+    {
+      "id": "72979c64cf4a",
+      "title": "라이나생명, 새해 상품 라인업 대폭 강화…‘환급률 130%’ 달러종신 첫선·건강·치아 동시 개편",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34694",
+      "source": "보험저널",
+      "published_at": "2026-12-28T19:47:30+09:00"
+    },
+    {
+      "id": "dd91e08babdd",
+      "title": "하태경 보험연수원장, ‘사람 살리는 금융’ 바통 터치…다문화가정까지 AI·디지털 금융 교육 넓힌다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34695",
+      "source": "보험저널",
+      "published_at": "2026-12-28T19:34:24+09:00"
+    },
+    {
+      "id": "3b37c7859f86",
+      "title": "교보생명, 스테이블코인 보험금 지급 보안·내부통제 기술 검증 완료",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94685",
+      "source": "한국보험신문",
+      "published_at": "2026-12-28T19:25:44+09:00"
+    },
+    {
+      "id": "39fa4e2a739f",
+      "title": "교보생명, 스테이블코인 활용 보험금 지급 기술 넘어 '안정성'까지 검증",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34692",
+      "source": "보험저널",
+      "published_at": "2026-12-28T19:10:08+09:00"
+    },
+    {
+      "id": "a08223d7551a",
+      "title": "‘목돈 마련’이라더니 종신보험…보험료 버겁자 ‘대출 납입’까지 권했다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34689",
+      "source": "보험저널",
+      "published_at": "2026-12-28T18:24:04+09:00"
+    },
+    {
+      "id": "19af6541d1d8",
+      "title": "금융보안원, AI 침해 대응체계 재편… GA·수탁사 보안 지원 강화",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94705",
+      "source": "한국보험신문",
+      "published_at": "2026-12-28T18:12:00+09:00"
+    },
+    {
+      "id": "fe4eb6805975",
+      "title": "[안치홍 칼럼] ①중국이 먼저 밟은 '수수료 규제 3종 세트'… 한국 GA 시장, 구조적 생존위기 맞았다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34685",
+      "source": "보험저널",
+      "published_at": "2026-12-28T17:51:27+09:00"
+    },
+    {
+      "id": "9d5dda4c342c",
+      "title": "내년 풍수해·지진재해보험 주택 보장한도 25% 상향… 전통시장 적치물도 보상",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94704",
+      "source": "한국보험신문",
+      "published_at": "2026-12-28T17:36:00+09:00"
+    },
+    {
+      "id": "5ebe182c2d20",
+      "title": "해약환급금준비금 67조원 돌파 … 보험사 적립 부담 낮춘다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94703",
+      "source": "한국보험신문",
+      "published_at": "2026-12-28T16:18:00+09:00"
+    },
+    {
+      "id": "a478fc69ef3e",
+      "title": "[발행인 칼럼] 짜여진 수수료 틀에 갇힌 GA… 이제는 ‘정책·기획력’이 생존 가른다",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34709",
+      "source": "보험저널",
+      "published_at": "2026-12-28T16:07:00+09:00"
+    },
+    {
+      "id": "1a40275f4e67",
+      "title": "화재보험협회, AI·데이터 기반 위험관리 강화… 조직개편 단행",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94698",
+      "source": "한국보험신문",
+      "published_at": "2026-12-28T15:57:00+09:00"
+    },
+    {
+      "id": "1f63e80ca05e",
+      "title": "체감납입 종신 첫선·더블종신 ‘중증치매’ 추가…ABL생명, 새해 종신보험 5종 재편",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34706",
+      "source": "보험저널",
+      "published_at": "2026-12-28T15:47:00+09:00"
+    },
+    {
+      "id": "024bae341def",
+      "title": "‘67.6조’ 해약환급금준비금 족쇄 푼다…음의 부채·변액 제외, ‘표준보험부채’ 도입 검토",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34707",
+      "source": "보험저널",
+      "published_at": "2026-12-28T15:39:00+09:00"
+    },
+    {
+      "id": "ebed36d24214",
+      "title": "외환당국-국민연금, 650억달러 한도 외환스와프 1년 연장",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646996",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-28T15:04:00+09:00"
+    },
+    {
+      "id": "9f78291402ce",
+      "title": "[프로필] 서재완 금감원 부원장···공채 1기 출신 자본시장 감독 전문가",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646993",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-28T14:52:00+09:00"
+    },
+    {
+      "id": "8093023b5e2c",
+      "title": "[프로필] 안창국 금감원 수석부원장···자본시장·금융산업 두루 거친 정통 관료",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646992",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-28T14:47:00+09:00"
+    },
+    {
+      "id": "56745d67bc5a",
+      "title": "대구시, 저소득 어르신 기초연금 지원 확대 ···내년 1조4448억 편성",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=647006",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-28T14:45:00+09:00"
+    },
+    {
+      "id": "42134d598695",
+      "title": "금융위, 금감원 수석부원장에 안창국·자본시장 부원장에 서재완 임명",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646985",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-28T14:42:00+09:00"
+    },
+    {
+      "id": "479903d32fe5",
+      "title": "보험사 이익잉여금 절반 묶었던 해약환급금준비금···39조원 줄인다",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646979",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-28T14:24:00+09:00"
+    },
+    {
+      "id": "e4a3e6222c7d",
+      "title": "금감원 노조, 안창국 수석부원장 임명 반발···\"금융당국 엇박자 조율 의문\"",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646966",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-28T13:27:00+09:00"
+    },
     {
       "id": "400fe76caf23",
       "title": "금감원, 금융투자 부원장보에 김형순···회계 전문심의위원 김은순",
@@ -315,41 +721,6 @@
       "url": "https://www.yna.co.kr/view/AKR20261228064700002",
       "source": "연합뉴스",
       "published_at": "2026-12-28T10:48:54+09:00"
-    },
-    {
-      "id": "72979c64cf4a",
-      "title": "라이나생명, 새해 상품 라인업 대폭 강화…‘환급률 130%’ 달러종신 첫선·건강·치아 동시 개편",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34694",
-      "source": "보험저널",
-      "published_at": "2026-12-28T10:47:00+09:00"
-    },
-    {
-      "id": "dd91e08babdd",
-      "title": "하태경 보험연수원장, ‘사람 살리는 금융’ 바통 터치…다문화가정까지 AI·디지털 금융 교육 넓힌다",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34695",
-      "source": "보험저널",
-      "published_at": "2026-12-28T10:34:00+09:00"
-    },
-    {
-      "id": "3b37c7859f86",
-      "title": "교보생명, 스테이블코인 보험금 지급 보안·내부통제 기술 검증 완료",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94685",
-      "source": "한국보험신문",
-      "published_at": "2026-12-28T10:25:00+09:00"
-    },
-    {
-      "id": "39fa4e2a739f",
-      "title": "교보생명, 스테이블코인 활용 보험금 지급 기술 넘어 '안정성'까지 검증",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34692",
-      "source": "보험저널",
-      "published_at": "2026-12-28T10:10:00+09:00"
-    },
-    {
-      "id": "a08223d7551a",
-      "title": "‘목돈 마련’이라더니 종신보험…보험료 버겁자 ‘대출 납입’까지 권했다",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34689",
-      "source": "보험저널",
-      "published_at": "2026-12-28T09:24:00+09:00"
     },
     {
       "id": "27e2523fcc17",
@@ -569,13 +940,6 @@
       "published_at": "2026-12-28T09:00:00+09:00"
     },
     {
-      "id": "afc915ca0667",
-      "title": "2027년 보험산업 규제 패러다임 “혁신적 선진화 최우선”",
-      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73510",
-      "source": "보험신보",
-      "published_at": "2026-12-28T09:00:00+09:00"
-    },
-    {
       "id": "d34445788841",
       "title": "[기고] IFRS17 도입 이후 보험사 공시이율과 상품 정책 변화",
       "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94647",
@@ -667,41 +1031,6 @@
       "published_at": "2026-12-28T09:00:00+09:00"
     },
     {
-      "id": "65f66731f825",
-      "title": "[김진호의 판례로 배우는 보험상식] 버스에서 미리 일어나다 넘어지면 누구 책임일까",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94577",
-      "source": "한국보험신문",
-      "published_at": "2026-12-28T09:00:00+09:00"
-    },
-    {
-      "id": "6e0bb084fb15",
-      "title": "일본 정부, 해상보험 이행 확보 특별조치법 공포… 원유·LNG 안정적 수송 도모",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94561",
-      "source": "한국보험신문",
-      "published_at": "2026-12-28T09:00:00+09:00"
-    },
-    {
-      "id": "59d69af2c451",
-      "title": "[이하진의 보험을 워딩하다] 시차는 있지만 오차는 없다",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94545",
-      "source": "한국보험신문",
-      "published_at": "2026-12-28T09:00:00+09:00"
-    },
-    {
-      "id": "8bdd03a35ec1",
-      "title": "[메타리치 MRC의 보험 라운지] 설계사의 SNS 영업, 광고심의부터 챙겨야",
-      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94544",
-      "source": "한국보험신문",
-      "published_at": "2026-12-28T09:00:00+09:00"
-    },
-    {
-      "id": "fe4eb6805975",
-      "title": "[ 안치홍 칼럼] ①중국이 먼저 밟은 '수수료 규제 3종 세트'… 한국 GA 시장, 구조적 생존위기 맞았다",
-      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34685",
-      "source": "보험저널",
-      "published_at": "2026-12-28T08:51:00+09:00"
-    },
-    {
       "id": "7eaec2d50f15",
       "title": "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축",
       "url": "https://www.yna.co.kr/view/AKR20261224146500002",
@@ -728,6 +1057,41 @@
       "url": "https://www.mk.co.kr/news/economy/12243737",
       "source": "매일경제",
       "published_at": "2026-12-28T02:17:59+09:00"
+    },
+    {
+      "id": "afc915ca0667",
+      "title": "2027년 보험산업 규제 패러다임 “혁신적 선진화 최우선”",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73510",
+      "source": "보험신보",
+      "published_at": "2026-12-28T00:00:00+09:00"
+    },
+    {
+      "id": "65f66731f825",
+      "title": "[김진호의 판례로 배우는 보험상식] 버스에서 미리 일어나다 넘어지면 누구 책임일까",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94577",
+      "source": "한국보험신문",
+      "published_at": "2026-12-28T00:00:00+09:00"
+    },
+    {
+      "id": "6e0bb084fb15",
+      "title": "일본 정부, 해상보험 이행 확보 특별조치법 공포… 원유·LNG 안정적 수송 도모",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94561",
+      "source": "한국보험신문",
+      "published_at": "2026-12-28T00:00:00+09:00"
+    },
+    {
+      "id": "59d69af2c451",
+      "title": "[이하진의 보험을 워딩하다] 시차는 있지만 오차는 없다",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94545",
+      "source": "한국보험신문",
+      "published_at": "2026-12-28T00:00:00+09:00"
+    },
+    {
+      "id": "8bdd03a35ec1",
+      "title": "[메타리치 MRC의 보험 라운지] 설계사의 SNS 영업, 광고심의부터 챙겨야",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94544",
+      "source": "한국보험신문",
+      "published_at": "2026-12-28T00:00:00+09:00"
     },
     {
       "id": "50800a756627",
@@ -6718,9 +7082,9 @@
         "kind": "fact_and_interpretation"
       },
       {
-        "text": "보험 판매수수료 분급제 시행이 열흘여 앞으로 다가온 가운데 금융당국이 보험사와 법인보험대리점(GA) 간 계약체결비용 정보 제공 방안을 담은 3차 FAQ를 배포했다. 금융당국은 과도한 판매수수료 경쟁을 억제하고 보험계약의 장기 유지를 유도하기 위해 내년 1월 1일부터 4년 분급제를 시행하며, 2029년부터는 7년 분급제를 적용한다. 제휴 협의에서는 총 보상 수준뿐 아니라 비용의 정의와 공개 단위도 쟁점이 될 수 있습니다. 서로 다른 기준의 수치를 비교하면 협상이 어긋날 수 있습니다.",
+        "text": "내년 1월 적용될 선지급수수료와 유지관리수수료 테이블이 GA 현장에 전달되면서 보험사별 계약체결비용과 수수료 지급 구조를 비교하는 방법에 관심이 쏠리고 있다. 일부 보험사의 선지급수수료와 유지관리수수료 테이블이 GA 현장에 전달되면서, 보험사별 계약체결비용과 실제 수수료 지급 여력을 둘러싼 분석이 시작됐다. 제휴 협의에서는 총 보상 수준뿐 아니라 비용의 정의와 공개 단위도 쟁점이 될 수 있습니다. 서로 다른 기준의 수치를 비교하면 협상이 어긋날 수 있습니다.",
         "source_ids": [
-          "50c14bd74fcc"
+          "c220bc051fe9"
         ],
         "kind": "fact_and_interpretation"
       }
@@ -6729,7 +7093,7 @@
       {
         "id": "channel",
         "title": "GA·설계사·영업조직",
-        "article_count": 134,
+        "article_count": 138,
         "angle": "주력 종신상품 공백과 대체 판매 · GA 실적의 상품·조직별 기여",
         "developments": [
           {
@@ -6827,7 +7191,7 @@
       {
         "id": "fees",
         "title": "수수료·제도 변화",
-        "article_count": 40,
+        "article_count": 43,
         "angle": "보상 구조 변화와 장기 계약관리 · 상품별 비용 공개와 제휴 협의",
         "developments": [
           {
@@ -6850,6 +7214,13 @@
               "50c14bd74fcc"
             ],
             "kind": "fact"
+          },
+          {
+            "text": "내년 1월 적용될 선지급수수료와 유지관리수수료 테이블이 GA 현장에 전달되면서 보험사별 계약체결비용과 수수료 지급 구조를 비교하는 방법에 관심이 쏠리고 있다. 일부 보험사의 선지급수수료와 유지관리수수료 테이블이 GA 현장에 전달되면서, 보험사별 계약체결비용과 실제 수수료 지급 여력을 둘러싼 분석이 시작됐다.",
+            "source_ids": [
+              "c220bc051fe9"
+            ],
+            "kind": "fact"
           }
         ],
         "interpretation": [
@@ -6864,7 +7235,8 @@
           {
             "text": "제휴 협의에서는 총 보상 수준뿐 아니라 비용의 정의와 공개 단위도 쟁점이 될 수 있습니다. 서로 다른 기준의 수치를 비교하면 협상이 어긋날 수 있습니다.",
             "source_ids": [
-              "50c14bd74fcc"
+              "50c14bd74fcc",
+              "c220bc051fe9"
             ],
             "kind": "interpretation"
           }
@@ -6893,7 +7265,8 @@
               "지급 시점"
             ],
             "source_ids": [
-              "50c14bd74fcc"
+              "50c14bd74fcc",
+              "c220bc051fe9"
             ]
           }
         ],
@@ -6918,13 +7291,20 @@
             "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94529",
             "source": "한국보험신문",
             "published_at": "2026-12-21T09:00:00+09:00"
+          },
+          {
+            "id": "c220bc051fe9",
+            "title": "‘깜깜이’ 보험사별 계약체결비용…선지급·유지관리수수료 역산법",
+            "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34701",
+            "source": "보험저널",
+            "published_at": "2026-12-28T23:09:03+09:00"
           }
         ]
       },
       {
         "id": "product",
         "title": "종신·연금·상품 경쟁",
-        "article_count": 172,
+        "article_count": 188,
         "angle": "GA 규모와 생산성의 분리 · 판매 성장과 자본 부담의 균형",
         "developments": [
           {
@@ -7022,7 +7402,7 @@
       {
         "id": "strategy",
         "title": "보험사·시장 동향",
-        "article_count": 418,
+        "article_count": 436,
         "angle": "GA 규모와 생산성의 분리 · 노후소득 설계와 비교 기준",
         "developments": [
           {
@@ -7120,7 +7500,7 @@
       {
         "id": "control",
         "title": "소비자보호·내부통제",
-        "article_count": 132,
+        "article_count": 142,
         "angle": "모집 품질과 사후관리 책임 · 사기 대응과 고객 접점의 안내",
         "developments": [
           {
@@ -7145,9 +7525,9 @@
             "kind": "fact"
           },
           {
-            "text": "배달기사들이 사전에 짜고 교통사고를 일으켜 보험금을 타내거나 미용시술을 통증치료로 둔갑시켜 실손보험금을 청구하는 등 갈수록 교묘해지는 보험사기에 맞서 범죄 적발과 예방에 기여한 경찰 수사관과 보험업계 조사자 124명이 공로를 인정받았다. 손해보험협회(회장 이병래)와 생명보험협회(회장 김철주)는 17일 서울 은행회관 국제회의실에서 ‘2026년 보험범죄방지 유공자 시상식’을 열고 보험범죄 근절에 기여한 경찰 수사관과 보험업계 보험범죄 특별조사팀(SIU) 조사자 등 124명에게 상을 수여했다.",
+            "text": "보험업계가 국민건강보험공단에 특별사법경찰권을 부여하는 법안이 국회 통과를 앞두고 있어 주목하고 있다. 실제로 서울경찰청 광역수사단 금융범죄수사대는 지난달 병원 브로커 2명과 환자 모집책 37명, 환자를 알선받은 병원 관계자 19명 등 58명을 의료법위반(영리 목적 환자 알선) 혐의로 검거해 불구속 송치했다.",
             "source_ids": [
-              "cb28a0c5e185"
+              "e9bf421331a1"
             ],
             "kind": "fact"
           }
@@ -7165,7 +7545,7 @@
             "text": "사기 관련 보도는 상품 판매와 별개로 사고 접점의 안내 품질이 고객 신뢰에 영향을 준다는 점을 보여줍니다. 현장은 사실관계 확인과 공식 대응 경로 안내에 집중할 필요가 있습니다.",
             "source_ids": [
               "e42c5e5bc027",
-              "cb28a0c5e185"
+              "e9bf421331a1"
             ],
             "kind": "interpretation"
           }
@@ -7195,7 +7575,7 @@
             ],
             "source_ids": [
               "e42c5e5bc027",
-              "cb28a0c5e185"
+              "e9bf421331a1"
             ]
           }
         ],
@@ -7222,18 +7602,18 @@
             "published_at": "2026-12-15T21:01:00+09:00"
           },
           {
-            "id": "cb28a0c5e185",
-            "title": "미용시술을 통증치료로, 배달기사끼리 고의사고…보험사기 잡은 숨은 주역 124명",
-            "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34525",
-            "source": "보험저널",
-            "published_at": "2026-12-17T20:54:05+09:00"
+            "id": "e9bf421331a1",
+            "title": "‘건보공단 특사경 부여’ 법안 통과되나 보험사기 방지 효과 주목",
+            "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73517",
+            "source": "보험신보",
+            "published_at": "2026-12-28T09:00:00+09:00"
           }
         ]
       },
       {
         "id": "results",
         "title": "보험사 실적·건전성",
-        "article_count": 18,
+        "article_count": 19,
         "angle": "판매 성장과 자본 부담의 균형 · 실적의 규모와 이익의 구성",
         "developments": [
           {
@@ -7258,9 +7638,9 @@
             "kind": "fact"
           },
           {
-            "text": "한국보험신문 선정 올해의 금융권 뉴스2026년 금융권은 급변하는 대내외 경제환경과 불확실성 속에서 다양한 위험과 새로운 도전에 직면했다. 금융시장 변동성과 지정학적 불안, 디지털 전환에 따른 보안 위협 등 새로운 리스크가 부상했으며, 정책 변화와 산업 재편도 금융회사의 경영 전략과 사업구조에 영향을 미쳤다.",
+            "text": "생명보험사들이 실제 손해율 악화에도 미래 예상손해율을 오히려 낮춘 것으로 나타났다. 2025년 대규모 음(-)의 경험조정(예실차)이 발생했음에도 2024년 말보다 미래 예상손해율을 하향 조정하면서 보험부채 과소평가와 보험계약마진(CSM) 과대평가에 대한 우려가 제기된다.",
             "source_ids": [
-              "e8f17ff40a29"
+              "e1df5aecdfea"
             ],
             "kind": "fact"
           }
@@ -7278,7 +7658,7 @@
             "text": "실적의 규모와 이익의 구성은 구분해서 봐야 합니다. 보험 본업과 투자손익이 다른 방향이면 한 가지 지표만으로 판매 경쟁력을 평가하기 어렵습니다.",
             "source_ids": [
               "1ac391993aee",
-              "e8f17ff40a29"
+              "e1df5aecdfea"
             ],
             "kind": "interpretation"
           }
@@ -7309,7 +7689,7 @@
             ],
             "source_ids": [
               "1ac391993aee",
-              "e8f17ff40a29"
+              "e1df5aecdfea"
             ]
           }
         ],
@@ -7336,11 +7716,11 @@
             "published_at": "2026-12-14T09:00:00+09:00"
           },
           {
-            "id": "e8f17ff40a29",
-            "title": "[올해의 금융권 주요 뉴스 ⑥] 車보험 6년 만에 상반기 적자… 8주룰 효과 주목",
-            "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94581",
-            "source": "한국보험신문",
-            "published_at": "2026-12-28T09:00:00+09:00"
+            "id": "e1df5aecdfea",
+            "title": "실제와 거꾸로 가는 미래 손해율 가정…생보사 CSM 과대평가 경고등",
+            "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34719",
+            "source": "보험저널",
+            "published_at": "2026-12-29T09:58:00+09:00"
           }
         ]
       }
@@ -7469,11 +7849,11 @@
       },
       {
         "start": "2026-12-28",
-        "end": "2026-12-28",
-        "title": "모집 품질과 사후관리 책임",
-        "text": "보험상품 비교·설명 제도란 법인보험대리점이 보험계약 체결을 대리할 때 소비자의 합리적인 상품 선택을 지원하고 불완전판매를 방지하기 위해 서로 다른 보험사의 동종 또는 유사한 보험상품 3개 이상을 비교·설명하고 이에 대해 고객 확인을 받도록 하는 제도다. 소속 보험설계사 수가 500인 이상인 대형GA는 보험업감독규정에 따라 의무적으로 이행해야 한다.",
+        "end": "2026-12-29",
+        "title": "상품별 비용 공개와 제휴 협의",
+        "text": "내년 1월 적용될 선지급수수료와 유지관리수수료 테이블이 GA 현장에 전달되면서 보험사별 계약체결비용과 수수료 지급 구조를 비교하는 방법에 관심이 쏠리고 있다. 일부 보험사의 선지급수수료와 유지관리수수료 테이블이 GA 현장에 전달되면서, 보험사별 계약체결비용과 실제 수수료 지급 여력을 둘러싼 분석이 시작됐다.",
         "source_ids": [
-          "9b5db9021d03"
+          "c220bc051fe9"
         ],
         "kind": "fact"
       }
@@ -7499,11 +7879,11 @@
         "published_at": "2026-12-02T17:18:04+09:00"
       },
       {
-        "id": "50c14bd74fcc",
-        "title": "GA 판매수수료 분급제 시행 임박… 계약체결비용 대체안 윤곽",
-        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94529",
-        "source": "한국보험신문",
-        "published_at": "2026-12-21T09:00:00+09:00"
+        "id": "c220bc051fe9",
+        "title": "‘깜깜이’ 보험사별 계약체결비용…선지급·유지관리수수료 역산법",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34701",
+        "source": "보험저널",
+        "published_at": "2026-12-28T23:09:03+09:00"
       },
       {
         "id": "72f1f5c00138",
@@ -7518,6 +7898,13 @@
         "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34377",
         "source": "보험저널",
         "published_at": "2026-12-11T17:35:00+09:00"
+      },
+      {
+        "id": "50c14bd74fcc",
+        "title": "GA 판매수수료 분급제 시행 임박… 계약체결비용 대체안 윤곽",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94529",
+        "source": "한국보험신문",
+        "published_at": "2026-12-21T09:00:00+09:00"
       },
       {
         "id": "8cf3a7048f07",
@@ -7541,11 +7928,11 @@
         "published_at": "2026-12-15T21:01:00+09:00"
       },
       {
-        "id": "cb28a0c5e185",
-        "title": "미용시술을 통증치료로, 배달기사끼리 고의사고…보험사기 잡은 숨은 주역 124명",
-        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34525",
-        "source": "보험저널",
-        "published_at": "2026-12-17T20:54:05+09:00"
+        "id": "e9bf421331a1",
+        "title": "‘건보공단 특사경 부여’ 법안 통과되나 보험사기 방지 효과 주목",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73517",
+        "source": "보험신보",
+        "published_at": "2026-12-28T09:00:00+09:00"
       },
       {
         "id": "1ac712eda8d5",
@@ -7604,11 +7991,11 @@
         "published_at": "2026-12-14T09:00:00+09:00"
       },
       {
-        "id": "e8f17ff40a29",
-        "title": "[올해의 금융권 주요 뉴스 ⑥] 車보험 6년 만에 상반기 적자… 8주룰 효과 주목",
-        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94581",
-        "source": "한국보험신문",
-        "published_at": "2026-12-28T09:00:00+09:00"
+        "id": "e1df5aecdfea",
+        "title": "실제와 거꾸로 가는 미래 손해율 가정…생보사 CSM 과대평가 경고등",
+        "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34719",
+        "source": "보험저널",
+        "published_at": "2026-12-29T09:58:00+09:00"
       },
       {
         "id": "7b25e5ecb069",
@@ -7637,13 +8024,6 @@
         "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34560",
         "source": "보험저널",
         "published_at": "2026-12-19T10:03:58+09:00"
-      },
-      {
-        "id": "9b5db9021d03",
-        "title": "▨보험GA 준법·내부통제 체크리스트 북▨-보험상품 비교·설명",
-        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73566",
-        "source": "보험신보",
-        "published_at": "2026-12-28T09:00:00+09:00"
       },
       {
         "id": "fbc1bf4b6b82",

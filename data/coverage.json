@@ -6703,9 +6703,9 @@
   },
   "2026-12-28": {
     "date": "2026-12-28",
-    "candidates": 131,
+    "candidates": 211,
     "verified_articles": 5,
-    "stored_articles": 57,
+    "stored_articles": 84,
     "coverage": [
       {
         "source": "보험저널",
@@ -6724,11 +6724,11 @@
         "success": true,
         "complete": true,
         "collector_version": 5,
-        "listed_total": 42,
+        "listed_total": 53,
         "listing_urls": [
           "https://www.insnews.co.kr/news/articleList.html?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=1",
-          "https://www.insnews.co.kr/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=2&total=42&list_per_page=20&page_per_page=10&box_idxno=0",
-          "https://www.insnews.co.kr/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=3&total=42&list_per_page=20&page_per_page=10&box_idxno=0"
+          "https://www.insnews.co.kr/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=2&total=53&list_per_page=20&page_per_page=10&box_idxno=0",
+          "https://www.insnews.co.kr/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=3&total=53&list_per_page=20&page_per_page=10&box_idxno=0"
         ]
       },
       {
@@ -6737,10 +6737,13 @@
         "success": true,
         "complete": true,
         "collector_version": 5,
-        "listed_total": 36,
+        "listed_total": 93,
         "listing_urls": [
           "https://www.seoulfn.com/news/articleList.html?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=1",
-          "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=2&total=36&list_per_page=20&page_per_page=10&box_idxno=0"
+          "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=2&total=93&list_per_page=20&page_per_page=10&box_idxno=0",
+          "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=3&total=93&list_per_page=20&page_per_page=10&box_idxno=0",
+          "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=4&total=93&list_per_page=20&page_per_page=10&box_idxno=0",
+          "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=5&total=93&list_per_page=20&page_per_page=10&box_idxno=0"
         ]
       },
       {
@@ -6749,11 +6752,15 @@
         "success": true,
         "complete": true,
         "collector_version": 5,
-        "listed_total": 46,
+        "listed_total": 50,
         "listing_urls": [
           "https://www.insweek.co.kr/news/articleList.html?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=1",
-          "https://www.insweek.co.kr/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=2&total=46&list_per_page=20&page_per_page=10&box_idxno=0",
-          "https://www.insweek.co.kr/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=3&total=46&list_per_page=20&page_per_page=10&box_idxno=0",
+          "https://www.insweek.co.kr/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=2&total=50&list_per_page=20&page_per_page=10&box_idxno=0",
+          "https://www.insweek.co.kr/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=3&total=50&list_per_page=20&page_per_page=10&box_idxno=0",
+          "https://www.insweek.co.kr/news/articleView.html?idxno=73518",
+          "https://www.insweek.co.kr/news/articleView.html?idxno=73517",
+          "https://www.insweek.co.kr/news/articleView.html?idxno=73515",
+          "https://www.insweek.co.kr/news/articleView.html?idxno=73514",
           "https://www.insweek.co.kr/news/articleView.html?idxno=73513",
           "https://www.insweek.co.kr/news/articleView.html?idxno=73512",
           "https://www.insweek.co.kr/news/articleView.html?idxno=73511",
@@ -6773,19 +6780,97 @@
     "listing_urls": [
       "https://www.insjournal.co.kr/news/articleList.html?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=1",
       "https://www.insnews.co.kr/news/articleList.html?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=1",
-      "https://www.insnews.co.kr/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=2&total=42&list_per_page=20&page_per_page=10&box_idxno=0",
-      "https://www.insnews.co.kr/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=3&total=42&list_per_page=20&page_per_page=10&box_idxno=0",
+      "https://www.insnews.co.kr/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=2&total=53&list_per_page=20&page_per_page=10&box_idxno=0",
+      "https://www.insnews.co.kr/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=3&total=53&list_per_page=20&page_per_page=10&box_idxno=0",
       "https://www.seoulfn.com/news/articleList.html?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=1",
-      "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=2&total=36&list_per_page=20&page_per_page=10&box_idxno=0",
+      "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=2&total=93&list_per_page=20&page_per_page=10&box_idxno=0",
+      "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=3&total=93&list_per_page=20&page_per_page=10&box_idxno=0",
+      "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=4&total=93&list_per_page=20&page_per_page=10&box_idxno=0",
+      "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=5&total=93&list_per_page=20&page_per_page=10&box_idxno=0",
       "https://www.insweek.co.kr/news/articleList.html?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=1",
-      "https://www.insweek.co.kr/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=2&total=46&list_per_page=20&page_per_page=10&box_idxno=0",
-      "https://www.insweek.co.kr/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=3&total=46&list_per_page=20&page_per_page=10&box_idxno=0",
+      "https://www.insweek.co.kr/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=2&total=50&list_per_page=20&page_per_page=10&box_idxno=0",
+      "https://www.insweek.co.kr/news/ajaxArticlePaging.php?sc_sdate=2026-12-28&sc_edate=2026-12-28&view_type=sm&page=3&total=50&list_per_page=20&page_per_page=10&box_idxno=0",
+      "https://www.insweek.co.kr/news/articleView.html?idxno=73518",
+      "https://www.insweek.co.kr/news/articleView.html?idxno=73517",
+      "https://www.insweek.co.kr/news/articleView.html?idxno=73515",
+      "https://www.insweek.co.kr/news/articleView.html?idxno=73514",
       "https://www.insweek.co.kr/news/articleView.html?idxno=73513",
       "https://www.insweek.co.kr/news/articleView.html?idxno=73512",
       "https://www.insweek.co.kr/news/articleView.html?idxno=73511",
       "https://www.insweek.co.kr/news/articleView.html?idxno=73510",
       "https://www.insweek.co.kr/news/articleView.html?idxno=73509",
       "https://www.insweek.co.kr/news/articleView.html?idxno=73508"
+    ],
+    "displayed_articles": 5,
+    "display_mode": "backfilled"
+  },
+  "2026-12-29": {
+    "date": "2026-12-29",
+    "candidates": 79,
+    "verified_articles": 5,
+    "stored_articles": 19,
+    "coverage": [
+      {
+        "source": "보험저널",
+        "day": "2026-12-29",
+        "success": true,
+        "complete": true,
+        "collector_version": 3,
+        "listed_total": null,
+        "listing_urls": [
+          "https://www.insjournal.co.kr/news/articleList.html?sc_sdate=2026-12-29&sc_edate=2026-12-29&view_type=sm&page=1"
+        ]
+      },
+      {
+        "source": "한국보험신문",
+        "day": "2026-12-29",
+        "success": true,
+        "complete": true,
+        "collector_version": 5,
+        "listed_total": 9,
+        "listing_urls": [
+          "https://www.insnews.co.kr/news/articleList.html?sc_sdate=2026-12-29&sc_edate=2026-12-29&view_type=sm&page=1"
+        ]
+      },
+      {
+        "source": "보험신보",
+        "day": "2026-12-29",
+        "success": true,
+        "complete": true,
+        "collector_version": 5,
+        "listed_total": 3,
+        "listing_urls": [
+          "https://www.insweek.co.kr/news/articleList.html?sc_sdate=2026-12-29&sc_edate=2026-12-29&view_type=sm&page=1"
+        ]
+      },
+      {
+        "source": "서울파이낸스",
+        "day": "2026-12-29",
+        "success": true,
+        "complete": true,
+        "collector_version": 5,
+        "listed_total": 49,
+        "listing_urls": [
+          "https://www.seoulfn.com/news/articleList.html?sc_sdate=2026-12-29&sc_edate=2026-12-29&view_type=sm&page=1",
+          "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-29&sc_edate=2026-12-29&view_type=sm&page=2&total=49&list_per_page=20&page_per_page=10&box_idxno=0",
+          "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-29&sc_edate=2026-12-29&view_type=sm&page=3&total=49&list_per_page=20&page_per_page=10&box_idxno=0"
+        ]
+      }
+    ],
+    "successful_sources": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "warnings": [],
+    "listing_urls": [
+      "https://www.insjournal.co.kr/news/articleList.html?sc_sdate=2026-12-29&sc_edate=2026-12-29&view_type=sm&page=1",
+      "https://www.insnews.co.kr/news/articleList.html?sc_sdate=2026-12-29&sc_edate=2026-12-29&view_type=sm&page=1",
+      "https://www.insweek.co.kr/news/articleList.html?sc_sdate=2026-12-29&sc_edate=2026-12-29&view_type=sm&page=1",
+      "https://www.seoulfn.com/news/articleList.html?sc_sdate=2026-12-29&sc_edate=2026-12-29&view_type=sm&page=1",
+      "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-29&sc_edate=2026-12-29&view_type=sm&page=2&total=49&list_per_page=20&page_per_page=10&box_idxno=0",
+      "https://www.seoulfn.com/news/ajaxArticlePaging.php?sc_sdate=2026-12-29&sc_edate=2026-12-29&view_type=sm&page=3&total=49&list_per_page=20&page_per_page=10&box_idxno=0"
     ],
     "displayed_articles": 5,
     "display_mode": "backfilled"

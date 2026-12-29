@@ -1,11 +1,19 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "[발행인 칼럼] 짜여진 수수료 틀에 갇힌 GA… 이제는 ‘정책·기획력’이 생존 가른다",
+    "count": 5,
+    "file": "data/editions/2026-12-29.json",
+    "backfilled": false,
+    "collected_at": "2026-12-29T13:30:26+09:00"
+  },
+  {
     "date": "2026-12-28",
-    "title": "[4년 분급 필독] 3차 FAQ에도 GA 현장 궁금증 여전…실무 Q&A 5가지",
+    "title": "[발행인 칼럼] 짜여진 수수료 틀에 갇힌 GA… 이제는 ‘정책·기획력’이 생존 가른다",
     "count": 5,
     "file": "data/editions/2026-12-28.json",
-    "backfilled": false,
-    "collected_at": "2026-12-28T11:31:55+09:00"
+    "backfilled": true,
+    "collected_at": "2026-12-29T13:30:15+09:00"
   },
   {
     "date": "2026-12-27",
