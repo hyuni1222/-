@@ -1,11 +1,19 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "4년 분급시행 D-2, 수수료·시책도 모르고 새해 영업할 판…보험사·GA 우왕좌왕",
+    "count": 5,
+    "file": "data/editions/2026-12-31.json",
+    "backfilled": false,
+    "collected_at": "2026-12-31T12:15:24+09:00"
+  },
+  {
     "date": "2026-12-30",
-    "title": "새해부터 보험설계사 수수료 4년 분급…계약 유지율 높인다",
+    "title": "4년 분급시행 D-2, 수수료·시책도 모르고 새해 영업할 판…보험사·GA 우왕좌왕",
     "count": 5,
     "file": "data/editions/2026-12-30.json",
-    "backfilled": false,
-    "collected_at": "2026-12-30T12:10:09+09:00"
+    "backfilled": true,
+    "collected_at": "2026-12-31T12:15:14+09:00"
   },
   {
     "date": "2026-12-29",
