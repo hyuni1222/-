@@ -1,0 +1,543 @@
+{
+  "id": "2027-01",
+  "kind": "monthly",
+  "label": "2027년 1월",
+  "period_start": "2027-01-01",
+  "period_end": "2027-01-31",
+  "start": "2027-01-01",
+  "end": "2027-01-01",
+  "in_progress": true,
+  "partial": true,
+  "article_count": 11,
+  "source_count": 2,
+  "sources": {
+    "한국보험신문": 9,
+    "보험신보": 2
+  },
+  "coverage_days": 1,
+  "expected_days": 1,
+  "warning_days": [],
+  "summary_parts": {
+    "intro": "2027년 1월에는 보험사 실적·건전성 · GA·설계사·영업조직 관련 보도를 중심으로 흐름을 정리했습니다. 분석 대상은 2개 매체의 11건입니다.",
+    "body": "김철회 NH농협손해보험 신임 대표이사가 현장경영과 수익성 중심의 사업 성장을 앞세워 조직 경쟁력 강화에 나선다. 2027년 정미년(丁未年) 새해가 밝았습니다.",
+    "conclusion": "판매 확대와 수익성·건전성 지표를 함께 살펴보고, 기사 속 실적 수치의 기준 기간과 산정 범위를 구분할 필요가 있습니다."
+  },
+  "themes": [
+    {
+      "id": "strategy",
+      "title": "보험사·시장 동향",
+      "count": 8,
+      "summary_parts": {
+        "intro": "보험사의 경영과 시장 대응 관련 보도가 1일에 걸쳐 8건 수집됐습니다.",
+        "body": "01/01 NH농협손해보험은 서울 서대문구에 위치한 본사에서 김철회 신임 대표의 취임식을 개최했다고 31일 밝혔다. 01/01 한국보험신문 독자 여러분, 정미년(丁未年) 새해가 밝았습니다.",
+        "conclusion": "보험사의 경영·서비스 변화가 상담과 고객관리 과정에 어떤 영향을 주는지 확인할 필요가 있습니다."
+      },
+      "evidence": [
+        {
+          "id": "97440f244f9a",
+          "title": "김철회 NH농협손해보험 신임 대표 취임",
+          "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73602",
+          "source": "보험신보",
+          "published_at": "2027-01-01T01:40:39+09:00",
+          "fact": "NH농협손해보험은 서울 서대문구에 위치한 본사에서 김철회 신임 대표의 취임식을 개최했다고 31일 밝혔다."
+        },
+        {
+          "id": "ffde4e53c8a1",
+          "title": "[2027 신년사/김철주 생명보험협회 회장] “신뢰와 혁신으로 생명보험 산업의 새로운 도약을”(전문)",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94795",
+          "source": "한국보험신문",
+          "published_at": "2027-01-01T03:14:17+09:00",
+          "fact": "2027년 정미년(丁未年) ‘붉은 양(羊)’의 해가 밝았습니다."
+        },
+        {
+          "id": "c703603fcfad",
+          "title": "[2027 신년사/유재훈 보험개발원 원장] 작은 데이터부터 미래 위험까지… 산업 변화 대응(전문)",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94789",
+          "source": "한국보험신문",
+          "published_at": "2027-01-01T09:00:00+09:00",
+          "fact": "한국보험신문 독자 여러분, 정미년(丁未年) 새해가 밝았습니다."
+        }
+      ],
+      "sources": [
+        "보험신보",
+        "한국보험신문"
+      ]
+    },
+    {
+      "id": "results",
+      "title": "보험사 실적·건전성",
+      "count": 2,
+      "summary_parts": {
+        "intro": "보험사의 수익성과 자본 관리 관련 보도가 1일에 걸쳐 2건 수집됐습니다.",
+        "body": "01/01 롯데손해보험이 기본자본 지급여력(K-ICS)비율 개선을 위해 추진하는 90% 무상감자 안건을 임시주주총회에서 승인받았다. 01/01 김철회 NH농협손해보험 신임 대표이사가 현장경영과 수익성 중심의 사업 성장을 앞세워 조직 경쟁력 강화에 나선다.",
+        "conclusion": "판매 확대와 수익성·건전성 지표를 함께 살펴보고, 기사 속 실적 수치의 기준 기간과 산정 범위를 구분할 필요가 있습니다."
+      },
+      "evidence": [
+        {
+          "id": "ebfccfd974f6",
+          "title": "롯데손보, 90% 무상감자 주총 승인… 자본금 2793억원 감소",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94801",
+          "source": "한국보험신문",
+          "published_at": "2027-01-01T00:44:43+09:00",
+          "fact": "롯데손해보험이 기본자본 지급여력(K-ICS)비율 개선을 위해 추진하는 90% 무상감자 안건을 임시주주총회에서 승인받았다."
+        },
+        {
+          "id": "03b985087586",
+          "title": "김철회 농협손보 대표 취임… 현장경영·수익성 강화 추진",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94804",
+          "source": "한국보험신문",
+          "published_at": "2027-01-01T01:20:39+09:00",
+          "fact": "김철회 NH농협손해보험 신임 대표이사가 현장경영과 수익성 중심의 사업 성장을 앞세워 조직 경쟁력 강화에 나선다."
+        }
+      ],
+      "sources": [
+        "한국보험신문"
+      ]
+    },
+    {
+      "id": "channel",
+      "title": "GA·설계사·영업조직",
+      "count": 1,
+      "summary_parts": {
+        "intro": "판매채널과 영업조직의 운영 관련 보도가 1일에 걸쳐 1건 수집됐습니다.",
+        "body": "01/01 2027년 정미년(丁未年) 새해가 밝았습니다.",
+        "conclusion": "조직 규모와 인당 생산성, 계약 유지 수준을 함께 확인해 교육·활동관리의 우선순위를 정할 필요가 있습니다."
+      },
+      "evidence": [
+        {
+          "id": "4d4b1d2e978a",
+          "title": "[2027 신년사/김용태 한국보험대리점협회 회장] “GA의 새로운 도약과 발전 시작”(전문)",
+          "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94735",
+          "source": "한국보험신문",
+          "published_at": "2027-01-01T03:16:15+09:00",
+          "fact": "2027년 정미년(丁未年) 새해가 밝았습니다."
+        }
+      ],
+      "sources": [
+        "한국보험신문"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "c703603fcfad",
+      "title": "[2027 신년사/유재훈 보험개발원 원장] 작은 데이터부터 미래 위험까지… 산업 변화 대응(전문)",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94789",
+      "source": "한국보험신문",
+      "published_at": "2027-01-01T09:00:00+09:00"
+    },
+    {
+      "id": "c9c94c63297e",
+      "title": "[2027 신년사/이준섭 한국보험계리사회 회장] 국제 경쟁력과 계리 전문성 강화로 새로운 도약(전문)",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94788",
+      "source": "한국보험신문",
+      "published_at": "2027-01-01T09:00:00+09:00"
+    },
+    {
+      "id": "46df14c49857",
+      "title": "[2027 신년사/남상욱 한국보험학회 회장] 설렘이 가득한 새해맞이(전문)",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94783",
+      "source": "한국보험신문",
+      "published_at": "2027-01-01T09:00:00+09:00"
+    },
+    {
+      "id": "14140131845f",
+      "title": "[2027 신년사/하태경 보험연수원 원장] “2027년 독립경영의 원년, 글로벌 AI 보험연수원으로 도약하겠습니다”(전문)",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94740",
+      "source": "한국보험신문",
+      "published_at": "2027-01-01T03:17:42+09:00"
+    },
+    {
+      "id": "4d4b1d2e978a",
+      "title": "[2027 신년사/김용태 한국보험대리점협회 회장] “GA의 새로운 도약과 발전 시작”(전문)",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94735",
+      "source": "한국보험신문",
+      "published_at": "2027-01-01T03:16:15+09:00"
+    },
+    {
+      "id": "10e6f3165966",
+      "title": "[2027 신년사/이병래 손해보험협회 회장] “거센 변화의 파도 넘어 미래 경쟁력 확보”(전문)",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94772",
+      "source": "한국보험신문",
+      "published_at": "2027-01-01T03:15:15+09:00"
+    },
+    {
+      "id": "ffde4e53c8a1",
+      "title": "[2027 신년사/김철주 생명보험협회 회장] “신뢰와 혁신으로 생명보험 산업의 새로운 도약을”(전문)",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94795",
+      "source": "한국보험신문",
+      "published_at": "2027-01-01T03:14:17+09:00"
+    },
+    {
+      "id": "c5a065e274c3",
+      "title": "롯데손해보험, 임시주총서 2793억원 규모 무상감자 의결",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73603",
+      "source": "보험신보",
+      "published_at": "2027-01-01T01:48:10+09:00"
+    },
+    {
+      "id": "97440f244f9a",
+      "title": "김철회 NH농협손해보험 신임 대표 취임",
+      "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73602",
+      "source": "보험신보",
+      "published_at": "2027-01-01T01:40:39+09:00"
+    },
+    {
+      "id": "03b985087586",
+      "title": "김철회 농협손보 대표 취임… 현장경영·수익성 강화 추진",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94804",
+      "source": "한국보험신문",
+      "published_at": "2027-01-01T01:20:39+09:00"
+    },
+    {
+      "id": "ebfccfd974f6",
+      "title": "롯데손보, 90% 무상감자 주총 승인… 자본금 2793억원 감소",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94801",
+      "source": "한국보험신문",
+      "published_at": "2027-01-01T00:44:43+09:00"
+    }
+  ],
+  "report": {
+    "version": 1,
+    "title": "보험영업 월간 리포트",
+    "executive_summary": [
+      {
+        "text": "이번 달 보험영업에서 우선 점검할 쟁점은 교육 참여와 현장 실행의 연결 · 시장 변화의 현장 적용입니다. 아래 분석은 해당 기간에 확인된 보도와 원문 근거를 묶어 정리했습니다.",
+        "source_ids": [],
+        "kind": "overview"
+      },
+      {
+        "text": "2027년 정미년(丁未年) 새해가 밝았습니다. 여러분의 가정에 건강과 행복이 가득하기를 기원합니다. 교육의 효과는 참석 인원보다 실제 상담·활동의 변화로 확인해야 합니다. 제도·상품 지식이 현장 설명과 고객관리 행동으로 이어지는지가 핵심입니다.",
+        "source_ids": [
+          "14140131845f"
+        ],
+        "kind": "fact_and_interpretation"
+      },
+      {
+        "text": "2027년 정미년(丁未年) 새해가 밝았습니다. 희망찬 새해를 맞아 여러분의 가정에 건강과 행복이 가득하고, 소망하시는 모든 일이 이루어지기를 진심으로 기원합니다. 이 보도의 현장 의미는 실제로 달라지는 고객 접점과 운영 조건을 확인해야 판단할 수 있습니다.",
+        "source_ids": [
+          "4d4b1d2e978a"
+        ],
+        "kind": "fact_and_interpretation"
+      }
+    ],
+    "sections": [
+      {
+        "id": "strategy",
+        "title": "보험사·시장 동향",
+        "article_count": 8,
+        "angle": "교육 참여와 현장 실행의 연결 · 시장 변화의 현장 적용",
+        "developments": [
+          {
+            "text": "2027년 정미년(丁未年) 새해가 밝았습니다. 여러분의 가정에 건강과 행복이 가득하기를 기원합니다.",
+            "source_ids": [
+              "14140131845f"
+            ],
+            "kind": "fact"
+          },
+          {
+            "text": "NH농협손해보험은 서울 서대문구에 위치한 본사에서 김철회 신임 대표의 취임식을 개최했다고 31일 밝혔다. 김 신임 대표는 지난 1993년 농협중앙회에 입사한 뒤 상호금융마케팅추진국 국장과 상호금융기획부 부장 등 핵심 보직을 거쳤으며 2025년부터 2년간 농협손보 부사장을 역임하며 농협 조직 전반과 보험 현장을 아우르는 경력을 쌓았다.",
+            "source_ids": [
+              "97440f244f9a"
+            ],
+            "kind": "fact"
+          },
+          {
+            "text": "생명보험업계 가족 여러분! 2027년 정미년(丁未年) ‘붉은 양(羊)’의 해가 밝았습니다.",
+            "source_ids": [
+              "ffde4e53c8a1"
+            ],
+            "kind": "fact"
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "교육의 효과는 참석 인원보다 실제 상담·활동의 변화로 확인해야 합니다. 제도·상품 지식이 현장 설명과 고객관리 행동으로 이어지는지가 핵심입니다.",
+            "source_ids": [
+              "14140131845f"
+            ],
+            "kind": "interpretation"
+          },
+          {
+            "text": "이 보도의 현장 의미는 실제로 달라지는 고객 접점과 운영 조건을 확인해야 판단할 수 있습니다.",
+            "source_ids": [
+              "97440f244f9a",
+              "ffde4e53c8a1"
+            ],
+            "kind": "interpretation"
+          }
+        ],
+        "actions": [
+          {
+            "owner": "영업교육·지점 관리자",
+            "task": "교육 주제별로 상담 사례와 확인 문항을 만들고, 교육 전후 가동인원·상담 건수·반복 오류를 같은 기준으로 비교하세요.",
+            "metrics": [
+              "교육 전후 가동",
+              "상담 건수",
+              "설명 오류",
+              "고객관리 이행"
+            ],
+            "source_ids": [
+              "14140131845f"
+            ]
+          },
+          {
+            "owner": "영업관리 담당",
+            "task": "원문에서 변화 주체와 적용 범위를 확인하고, 담당 채널의 상담·계약관리 과정 중 바뀌는 항목을 정리하세요.",
+            "metrics": [
+              "변경 항목",
+              "대상 고객",
+              "후속 발표"
+            ],
+            "source_ids": [
+              "97440f244f9a",
+              "ffde4e53c8a1"
+            ]
+          }
+        ],
+        "references": [
+          {
+            "id": "14140131845f",
+            "title": "[2027 신년사/하태경 보험연수원 원장] “2027년 독립경영의 원년, 글로벌 AI 보험연수원으로 도약하겠습니다”(전문)",
+            "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94740",
+            "source": "한국보험신문",
+            "published_at": "2027-01-01T03:17:42+09:00"
+          },
+          {
+            "id": "97440f244f9a",
+            "title": "김철회 NH농협손해보험 신임 대표 취임",
+            "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73602",
+            "source": "보험신보",
+            "published_at": "2027-01-01T01:40:39+09:00"
+          },
+          {
+            "id": "ffde4e53c8a1",
+            "title": "[2027 신년사/김철주 생명보험협회 회장] “신뢰와 혁신으로 생명보험 산업의 새로운 도약을”(전문)",
+            "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94795",
+            "source": "한국보험신문",
+            "published_at": "2027-01-01T03:14:17+09:00"
+          }
+        ]
+      },
+      {
+        "id": "channel",
+        "title": "GA·설계사·영업조직",
+        "article_count": 1,
+        "angle": "시장 변화의 현장 적용",
+        "developments": [
+          {
+            "text": "2027년 정미년(丁未年) 새해가 밝았습니다. 희망찬 새해를 맞아 여러분의 가정에 건강과 행복이 가득하고, 소망하시는 모든 일이 이루어지기를 진심으로 기원합니다.",
+            "source_ids": [
+              "4d4b1d2e978a"
+            ],
+            "kind": "fact"
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "이 보도의 현장 의미는 실제로 달라지는 고객 접점과 운영 조건을 확인해야 판단할 수 있습니다.",
+            "source_ids": [
+              "4d4b1d2e978a"
+            ],
+            "kind": "interpretation"
+          }
+        ],
+        "actions": [
+          {
+            "owner": "영업관리 담당",
+            "task": "원문에서 변화 주체와 적용 범위를 확인하고, 담당 채널의 상담·계약관리 과정 중 바뀌는 항목을 정리하세요.",
+            "metrics": [
+              "변경 항목",
+              "대상 고객",
+              "후속 발표"
+            ],
+            "source_ids": [
+              "4d4b1d2e978a"
+            ]
+          }
+        ],
+        "references": [
+          {
+            "id": "4d4b1d2e978a",
+            "title": "[2027 신년사/김용태 한국보험대리점협회 회장] “GA의 새로운 도약과 발전 시작”(전문)",
+            "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94735",
+            "source": "한국보험신문",
+            "published_at": "2027-01-01T03:16:15+09:00"
+          }
+        ]
+      },
+      {
+        "id": "results",
+        "title": "보험사 실적·건전성",
+        "article_count": 2,
+        "angle": "시장 변화의 현장 적용",
+        "developments": [
+          {
+            "text": "롯데손해보험이 기본자본 지급여력(K-ICS)비율 개선을 위해 추진하는 90% 무상감자 안건을 임시주주총회에서 승인받았다. 이번 주주총회 승인에 따라 롯데손보는 보통주 1주당 액면가를 기존 1000원에서 100원으로 낮추는 액면감액 방식의 무상감자를 실시한다.",
+            "source_ids": [
+              "ebfccfd974f6"
+            ],
+            "kind": "fact"
+          },
+          {
+            "text": "김철회 NH농협손해보험 신임 대표이사가 현장경영과 수익성 중심의 사업 성장을 앞세워 조직 경쟁력 강화에 나선다. 김 대표이사는 1968년생으로 1993년 농협중앙회에 입사했다.",
+            "source_ids": [
+              "03b985087586"
+            ],
+            "kind": "fact"
+          }
+        ],
+        "interpretation": [
+          {
+            "text": "이 보도의 현장 의미는 실제로 달라지는 고객 접점과 운영 조건을 확인해야 판단할 수 있습니다.",
+            "source_ids": [
+              "ebfccfd974f6",
+              "03b985087586"
+            ],
+            "kind": "interpretation"
+          }
+        ],
+        "actions": [
+          {
+            "owner": "영업관리 담당",
+            "task": "원문에서 변화 주체와 적용 범위를 확인하고, 담당 채널의 상담·계약관리 과정 중 바뀌는 항목을 정리하세요.",
+            "metrics": [
+              "변경 항목",
+              "대상 고객",
+              "후속 발표"
+            ],
+            "source_ids": [
+              "ebfccfd974f6",
+              "03b985087586"
+            ]
+          }
+        ],
+        "references": [
+          {
+            "id": "ebfccfd974f6",
+            "title": "롯데손보, 90% 무상감자 주총 승인… 자본금 2793억원 감소",
+            "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94801",
+            "source": "한국보험신문",
+            "published_at": "2027-01-01T00:44:43+09:00"
+          },
+          {
+            "id": "03b985087586",
+            "title": "김철회 농협손보 대표 취임… 현장경영·수익성 강화 추진",
+            "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94804",
+            "source": "한국보험신문",
+            "published_at": "2027-01-01T01:20:39+09:00"
+          }
+        ]
+      }
+    ],
+    "management": [
+      {
+        "title": "교육 참여와 현장 실행의 연결",
+        "text": "교육의 효과는 참석 인원보다 실제 상담·활동의 변화로 확인해야 합니다. 제도·상품 지식이 현장 설명과 고객관리 행동으로 이어지는지가 핵심입니다. 교육 주제별로 상담 사례와 확인 문항을 만들고, 교육 전후 가동인원·상담 건수·반복 오류를 같은 기준으로 비교하세요.",
+        "source_ids": [
+          "14140131845f"
+        ],
+        "kind": "interpretation"
+      },
+      {
+        "title": "시장 변화의 현장 적용",
+        "text": "이 보도의 현장 의미는 실제로 달라지는 고객 접점과 운영 조건을 확인해야 판단할 수 있습니다. 원문에서 변화 주체와 적용 범위를 확인하고, 담당 채널의 상담·계약관리 과정 중 바뀌는 항목을 정리하세요.",
+        "source_ids": [
+          "4d4b1d2e978a"
+        ],
+        "kind": "interpretation"
+      }
+    ],
+    "agenda": [
+      {
+        "issue": "교육 참여와 현장 실행의 연결",
+        "owner": "영업교육·지점 관리자",
+        "task": "교육 주제별로 상담 사례와 확인 문항을 만들고, 교육 전후 가동인원·상담 건수·반복 오류를 같은 기준으로 비교하세요.",
+        "watch": "교육 이후 활동과 설명 품질의 변화",
+        "metrics": [
+          "교육 전후 가동",
+          "상담 건수",
+          "설명 오류",
+          "고객관리 이행"
+        ],
+        "source_ids": [
+          "14140131845f"
+        ]
+      },
+      {
+        "issue": "시장 변화의 현장 적용",
+        "owner": "영업관리 담당",
+        "task": "원문에서 변화 주체와 적용 범위를 확인하고, 담당 채널의 상담·계약관리 과정 중 바뀌는 항목을 정리하세요.",
+        "watch": "후속 발표와 실제 현장 적용 범위",
+        "metrics": [
+          "변경 항목",
+          "대상 고객",
+          "후속 발표"
+        ],
+        "source_ids": [
+          "4d4b1d2e978a"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "title": "교육 참여와 현장 실행의 연결",
+        "text": "2027년 정미년(丁未年) 새해가 밝았습니다. 여러분의 가정에 건강과 행복이 가득하기를 기원합니다.",
+        "source_ids": [
+          "14140131845f"
+        ],
+        "kind": "fact"
+      }
+    ],
+    "continuity": [
+      "교육 참여와 현장 실행의 연결",
+      "시장 변화의 현장 적용"
+    ],
+    "references": [
+      {
+        "id": "14140131845f",
+        "title": "[2027 신년사/하태경 보험연수원 원장] “2027년 독립경영의 원년, 글로벌 AI 보험연수원으로 도약하겠습니다”(전문)",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94740",
+        "source": "한국보험신문",
+        "published_at": "2027-01-01T03:17:42+09:00"
+      },
+      {
+        "id": "4d4b1d2e978a",
+        "title": "[2027 신년사/김용태 한국보험대리점협회 회장] “GA의 새로운 도약과 발전 시작”(전문)",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94735",
+        "source": "한국보험신문",
+        "published_at": "2027-01-01T03:16:15+09:00"
+      },
+      {
+        "id": "ebfccfd974f6",
+        "title": "롯데손보, 90% 무상감자 주총 승인… 자본금 2793억원 감소",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94801",
+        "source": "한국보험신문",
+        "published_at": "2027-01-01T00:44:43+09:00"
+      },
+      {
+        "id": "03b985087586",
+        "title": "김철회 농협손보 대표 취임… 현장경영·수익성 강화 추진",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94804",
+        "source": "한국보험신문",
+        "published_at": "2027-01-01T01:20:39+09:00"
+      },
+      {
+        "id": "97440f244f9a",
+        "title": "김철회 NH농협손해보험 신임 대표 취임",
+        "url": "https://www.insweek.co.kr/news/articleView.html?idxno=73602",
+        "source": "보험신보",
+        "published_at": "2027-01-01T01:40:39+09:00"
+      },
+      {
+        "id": "ffde4e53c8a1",
+        "title": "[2027 신년사/김철주 생명보험협회 회장] “신뢰와 혁신으로 생명보험 산업의 새로운 도약을”(전문)",
+        "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94795",
+        "source": "한국보험신문",
+        "published_at": "2027-01-01T03:14:17+09:00"
+      }
+    ]
+  }
+}

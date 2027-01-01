@@ -1,11 +1,19 @@
 [
   {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "title": "4년 분급시행 D-2, 수수료·시책도 모르고 새해 영업할 판…보험사·GA 우왕좌왕",
     "count": 5,
-    "file": "data/editions/2026-12-31.json",
+    "file": "data/editions/2027-01-01.json",
     "backfilled": false,
-    "collected_at": "2026-12-31T12:15:24+09:00"
+    "collected_at": "2027-01-01T12:25:20+09:00"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "4년 분급 맞는 보험설계사…새해 프리랜서 원천세 인하에도 수수료 원천징수율은 ‘3.3%’ 유지",
+    "count": 2,
+    "file": "data/editions/2026-12-31.json",
+    "backfilled": true,
+    "collected_at": "2027-01-01T12:25:15+09:00"
   },
   {
     "date": "2026-12-30",
