@@ -1,7 +1,7 @@
 {
-  "checked_at": "2027-01-01T12:25:20+09:00",
+  "checked_at": "2027-01-02T11:59:45+09:00",
   "warnings": [],
-  "new_edition": true,
+  "new_edition": false,
   "collection": {
     "configured": [
       "뉴시스",
@@ -27,6 +27,6 @@
       "서울파이낸스",
       "한국보험신문"
     ],
-    "items_received": 490
+    "items_received": 443
   }
 }

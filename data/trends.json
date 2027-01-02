@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01T12:25:25+09:00",
+  "updated_at": "2027-01-02T11:59:49+09:00",
   "collection_start": "2026-10-01",
-  "collection_end": "2027-01-01",
-  "stored_articles": 2823,
-  "article_count": 2598,
-  "coverage_days": 93,
+  "collection_end": "2027-01-02",
+  "stored_articles": 2824,
+  "article_count": 2599,
+  "coverage_days": 94,
   "sources": {
     "보험신보": 517,
     "한국보험신문": 623,
-    "보험저널": 892,
+    "보험저널": 893,
     "서울파이낸스": 238,
     "매일경제": 163,
     "연합뉴스": 138,
@@ -18,12 +18,12 @@
   "weekly": [
     {
       "id": "2026-12-28",
-      "label": "12월 28일 ~ 1월 1일",
+      "label": "12월 28일 ~ 1월 2일",
       "start": "2026-12-28",
-      "end": "2027-01-01",
+      "end": "2027-01-02",
       "in_progress": true,
       "partial": true,
-      "article_count": 243,
+      "article_count": 244,
       "source_count": 7,
       "file": "data/trends/weekly/2026-12-28.json"
     },
@@ -176,11 +176,11 @@
       "id": "2027-01",
       "label": "2027년 1월",
       "start": "2027-01-01",
-      "end": "2027-01-01",
+      "end": "2027-01-02",
       "in_progress": true,
       "partial": true,
-      "article_count": 11,
-      "source_count": 2,
+      "article_count": 12,
+      "source_count": 3,
       "file": "data/trends/monthly/2027-01.json"
     },
     {

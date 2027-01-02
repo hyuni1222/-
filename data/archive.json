@@ -1,11 +1,19 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "메트라이프, 한화생명 제쳤다…변액보험 순자산 3위 등극",
+    "count": 1,
+    "file": "data/editions/2027-01-02.json",
+    "backfilled": true,
+    "collected_at": "2027-01-02T11:59:40+09:00"
+  },
+  {
     "date": "2027-01-01",
-    "title": "4년 분급시행 D-2, 수수료·시책도 모르고 새해 영업할 판…보험사·GA 우왕좌왕",
-    "count": 5,
+    "title": "[2027 신년사/유재훈 보험개발원 원장] 작은 데이터부터 미래 위험까지… 산업 변화 대응(전문)",
+    "count": 2,
     "file": "data/editions/2027-01-01.json",
-    "backfilled": false,
-    "collected_at": "2027-01-01T12:25:20+09:00"
+    "backfilled": true,
+    "collected_at": "2027-01-02T11:59:40+09:00"
   },
   {
     "date": "2026-12-31",

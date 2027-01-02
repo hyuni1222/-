@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T11:59:40+09:00",
+  "collected_at": "2027-01-02T11:59:40+09:00",
+  "summary_version": 2,
+  "title": "메트라이프, 한화생명 제쳤다…변액보험 순자산 3위 등극",
+  "demo": false,
+  "mode": "rss",
+  "backfilled": true,
+  "collection_method": "publisher_archive_calendar_day",
+  "article_window": {
+    "start": "2027-01-02T00:00:00+09:00",
+    "end": "2027-01-02T11:59:40.595705+09:00"
+  },
+  "sources": [
+    "보험신보",
+    "보험저널",
+    "서울파이낸스",
+    "한국보험신문"
+  ],
+  "warnings": [],
+  "articles": [
+    {
+      "title": "메트라이프, 한화생명 제쳤다…변액보험 순자산 3위 등극",
+      "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34806",
+      "source": "보험저널",
+      "source_group": "specialist",
+      "published_at": "2027-01-02T08:34:00+09:00",
+      "id": "624c1156cca8",
+      "category": "영업전략",
+      "summary_parts": {
+        "intro": "변액보험 시장의 순자산 순위가 뒤바뀌었다.",
+        "body": "메트라이프생명이 20%에 육박하는 가중평균 연환산수익률을 기록하며 한화생명을 제치고 변액보험 순자산 3위로 올라섰다.",
+        "conclusion": "펀드유형별로도 국내 주식형 펀드를 제외하면 전체 시장이 역성장하는 등 보험사별·펀드유형별 성장 편중 현상이 뚜렷했다."
+      },
+      "summary": "변액보험 시장의 순자산 순위가 뒤바뀌었다.",
+      "source_digest": "09d8ce145803cd96",
+      "summary_kind": "rss",
+      "implication": ""
+    }
+  ],
+  "collection": {
+    "configured": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "succeeded": [
+      "보험신보",
+      "보험저널",
+      "서울파이낸스",
+      "한국보험신문"
+    ],
+    "selected": [
+      "보험저널"
+    ],
+    "items_received": 9
+  }
+}
